@@ -1,0 +1,1311 @@
+{
+ "tasks": 120,
+ "features": {
+  "separator": {
+   "tasks_with": 38,
+   "pool_nofacts": {
+    "keys_with": 56,
+    "p_with": 0.397,
+    "p_without": 0.386
+   },
+   "exp069_facts": {
+    "keys_with": 12,
+    "p_with": 0.292,
+    "p_without": 0.404
+   }
+  },
+  "thin_lines": {
+   "tasks_with": 73,
+   "pool_nofacts": {
+    "keys_with": 105,
+    "p_with": 0.369,
+    "p_without": 0.427
+   },
+   "exp069_facts": {
+    "keys_with": 26,
+    "p_with": 0.317,
+    "p_without": 0.45
+   }
+  },
+  "enclosed": {
+   "tasks_with": 74,
+   "pool_nofacts": {
+    "keys_with": 106,
+    "p_with": 0.329,
+    "p_without": 0.497
+   },
+   "exp069_facts": {
+    "keys_with": 32,
+    "p_with": 0.336,
+    "p_without": 0.464
+   }
+  },
+  "d4_match": {
+   "tasks_with": 26,
+   "pool_nofacts": {
+    "keys_with": 37,
+    "p_with": 0.195,
+    "p_without": 0.446
+   },
+   "exp069_facts": {
+    "keys_with": 7,
+    "p_with": 0.214,
+    "p_without": 0.404
+   }
+  },
+  "moved": {
+   "tasks_with": 66,
+   "pool_nofacts": {
+    "keys_with": 93,
+    "p_with": 0.39,
+    "p_without": 0.39
+   },
+   "exp069_facts": {
+    "keys_with": 24,
+    "p_with": 0.479,
+    "p_without": 0.261
+   }
+  },
+  "recolor_only": {
+   "tasks_with": 9,
+   "pool_nofacts": {
+    "keys_with": 9,
+    "p_with": 0.455,
+    "p_without": 0.386
+   },
+   "exp069_facts": {
+    "keys_with": 2,
+    "p_with": 0.125,
+    "p_without": 0.386
+   }
+  },
+  "symmetric_out": {
+   "tasks_with": 8,
+   "pool_nofacts": {
+    "keys_with": 9,
+    "p_with": 0.347,
+    "p_without": 0.392
+   },
+   "exp069_facts": {
+    "keys_with": 1,
+    "p_with": 1.0,
+    "p_without": 0.361
+   }
+  },
+  "size_change": {
+   "tasks_with": 39,
+   "pool_nofacts": {
+    "keys_with": 53,
+    "p_with": 0.389,
+    "p_without": 0.39
+   },
+   "exp069_facts": {
+    "keys_with": 14,
+    "p_with": 0.25,
+    "p_without": 0.43
+   }
+  }
+ },
+ "per_task": {
+  "0934a4d8": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "135a2760": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "136b0064": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "13e47133": {
+   "separator": true,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "142ca369": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "16b78196": {
+   "separator": true,
+   "thin_lines": false,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "16de56c4": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "1818057f": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": true,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "195c6913": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "1ae2feb7": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "20270e3b": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "20a9e565": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "21897d95": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "221dfab4": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "247ef758": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "269e22fb": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "271d71e2": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": true,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "28a6681f": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "291dc1e1": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "2b83f449": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "2ba387bc": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "2c181942": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "2d0172a1": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "31f7f899": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": true,
+   "size_change": false
+  },
+  "332f06d7": {
+   "separator": true,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": true,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "35ab12c3": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "36a08778": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "38007db0": {
+   "separator": true,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "3a25b0d8": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": true,
+   "size_change": true
+  },
+  "3dc255db": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "3e6067c3": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "409aa875": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "446ef5d2": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "45a5af55": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": true,
+   "size_change": true
+  },
+  "4a21e3da": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "4c3d4a41": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "4c416de3": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "4c7dc4dd": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "4e34c42c": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": true,
+   "size_change": true
+  },
+  "53fb4810": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "5545f144": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "581f7754": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "58490d8a": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "58f5dbd5": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "5961cc34": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "5dbc8537": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "62593bfd": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "64efde09": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "65b59efc": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "67e490f4": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": true,
+   "size_change": true
+  },
+  "6e453dd6": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "6e4f6532": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "6ffbe589": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "71e489b6": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "7491f3cf": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": true,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "7666fa5d": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "78332cb0": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "7b0280bc": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": true,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "7b3084d4": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": false,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "7b5033c1": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": true,
+   "size_change": true
+  },
+  "7b80bb43": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "7c66cb00": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "7ed72f31": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "800d221b": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": true,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "80a900e0": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": true,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "8698868d": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "88bcf3b4": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "88e364bc": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "89565ca0": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "898e7135": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "8b7bacbf": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "8b9c3697": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "8e5c0c38": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "8f215267": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "8f3a5a89": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "9385bd28": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "97d7923e": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": true,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "981571dc": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "9aaea919": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "9bbf930d": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "a251c730": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "a25697e4": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": true,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "a32d8b75": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "a395ee82": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "a47bf94d": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "a6f40cea": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "aa4ec2a5": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "abc82100": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "b0039139": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "b10624e5": {
+   "separator": true,
+   "thin_lines": false,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "b5ca7ac4": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "b6f77b65": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "b99e7126": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": true,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "b9e38dc0": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "bf45cf4b": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "c4d067a0": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "c7f57c3e": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": true,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "cb2d8a2c": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "cbebaa4b": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "d35bdbdc": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "d59b0160": {
+   "separator": true,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "d8e07eb2": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "da515329": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "db0c5428": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "db695cfb": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "dbff022c": {
+   "separator": true,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "dd6b8c4b": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "de809cff": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "dfadab01": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "e12f9a14": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "e3721c99": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "e376de54": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "e8686506": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": true,
+   "size_change": true
+  },
+  "e87109e9": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "edb79dae": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "eee78d87": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": false,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": true,
+   "size_change": true
+  },
+  "f560132c": {
+   "separator": false,
+   "thin_lines": false,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "f931b4a8": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": false,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  },
+  "faa9f03d": {
+   "separator": false,
+   "thin_lines": true,
+   "enclosed": true,
+   "d4_match": true,
+   "moved": true,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": false
+  },
+  "fc7cae8d": {
+   "separator": true,
+   "thin_lines": true,
+   "enclosed": false,
+   "d4_match": true,
+   "moved": false,
+   "recolor_only": false,
+   "symmetric_out": false,
+   "size_change": true
+  }
+ }
+}

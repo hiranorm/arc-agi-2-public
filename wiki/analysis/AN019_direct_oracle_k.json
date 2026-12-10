@@ -1,0 +1,122 @@
+{
+ "over61k_as_wrong": {
+  "1": {
+   "eval_pct": 38.66,
+   "keys_with_n_ge_k": 172,
+   "keys": 172
+  },
+  "2": {
+   "eval_pct": 49.1,
+   "keys_with_n_ge_k": 146,
+   "keys": 172
+  },
+  "3": {
+   "eval_pct": 53.38,
+   "keys_with_n_ge_k": 130,
+   "keys": 172
+  },
+  "4": {
+   "eval_pct": 56.23,
+   "keys_with_n_ge_k": 122,
+   "keys": 172
+  },
+  "6": {
+   "eval_pct": 56.99,
+   "keys_with_n_ge_k": 73,
+   "keys": 172
+  },
+  "8": {
+   "eval_pct": 57.76,
+   "keys_with_n_ge_k": 33,
+   "keys": 172
+  },
+  "16": {
+   "eval_pct": 58.93,
+   "keys_with_n_ge_k": 1,
+   "keys": 172
+  }
+ },
+ "over61k_dropped": {
+  "1": {
+   "eval_pct": 39.4,
+   "keys_with_n_ge_k": 166,
+   "keys": 172
+  },
+  "2": {
+   "eval_pct": 49.47,
+   "keys_with_n_ge_k": 140,
+   "keys": 172
+  },
+  "3": {
+   "eval_pct": 53.66,
+   "keys_with_n_ge_k": 124,
+   "keys": 172
+  },
+  "4": {
+   "eval_pct": 56.09,
+   "keys_with_n_ge_k": 115,
+   "keys": 172
+  },
+  "6": {
+   "eval_pct": 57.06,
+   "keys_with_n_ge_k": 73,
+   "keys": 172
+  },
+  "8": {
+   "eval_pct": 57.81,
+   "keys_with_n_ge_k": 31,
+   "keys": 172
+  },
+  "16": {
+   "eval_pct": 58.93,
+   "keys_with_n_ge_k": 1,
+   "keys": 172
+  }
+ },
+ "colab_only_over_as_wrong": {
+  "1": {
+   "eval_pct": 38.42,
+   "keys_with_n_ge_k": 172,
+   "keys": 172
+  },
+  "2": {
+   "eval_pct": 47.56,
+   "keys_with_n_ge_k": 117,
+   "keys": 172
+  },
+  "3": {
+   "eval_pct": 51.46,
+   "keys_with_n_ge_k": 117,
+   "keys": 172
+  },
+  "4": {
+   "eval_pct": 53.71,
+   "keys_with_n_ge_k": 109,
+   "keys": 172
+  },
+  "6": {
+   "eval_pct": 54.09,
+   "keys_with_n_ge_k": 67,
+   "keys": 172
+  },
+  "8": {
+   "eval_pct": 54.57,
+   "keys_with_n_ge_k": 21,
+   "keys": 172
+  },
+  "16": {
+   "eval_pct": 55.38,
+   "keys_with_n_ge_k": 0,
+   "keys": 172
+  }
+ },
+ "keys_sampled": 166,
+ "keys_ever_correct": 99,
+ "p_hist_ever_correct": {
+  "0-0.25": 18,
+  "0.25-0.5": 23,
+  "0.5-0.75": 20,
+  "0.75-1": 38
+ },
+ "keys_never_correct_with_n_ge_4": 31
+}

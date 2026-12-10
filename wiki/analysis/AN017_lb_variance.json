@@ -1,0 +1,52 @@
+{
+ "coverage": {
+  "keys": 172,
+  "keys_n0": 0,
+  "keys_n1": 0,
+  "keys_n2plus": 172,
+  "samples": 1475,
+  "by_src": {
+   "colab": 1357,
+   "kaggle": 118
+  },
+  "n_median": 8
+ },
+ "mean_score_raw_pct": 31.98,
+ "sd_1sample_unbiased_pct": 2.85,
+ "sd_1sample_plugin_pct": 2.64,
+ "beta_prior": {
+  "a": 0.269,
+  "b": 0.626,
+  "mu": 0.301
+ },
+ "mc": {
+  "rounds1": {
+   "sd_median": 2.75,
+   "sd_p10_p90": [
+    2.55,
+    2.92
+   ],
+   "mean_median": 31.84
+  },
+  "rounds2": {
+   "sd_median": 2.6,
+   "sd_p10_p90": [
+    2.42,
+    2.77
+   ],
+   "mean_median": 43.07
+  }
+ },
+ "p_bins_n2plus": {
+  "[0.25,0.75]": 55,
+  "(0,0.25)": 25,
+  "1": 8,
+  "0": 69,
+  "(0.75,1)": 15
+ },
+ "pair_diff_sd_from_sd1": 4.03,
+ "observed": {
+  "exp037_vs_exp046_rerun": 8.89,
+  "exp017_pair": 2.5
+ }
+}

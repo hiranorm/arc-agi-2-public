@@ -1,0 +1,1156 @@
+{
+ "n_attempts": 184,
+ "near_miss": 24,
+ "systematic": 15,
+ "unique": 9,
+ "rows": [
+  {
+   "task": "4c3d4a41",
+   "j": 0,
+   "k": 1,
+   "run": "rand30a",
+   "n_wrong": 3,
+   "cells": 160,
+   "wrong": [
+    [
+     1,
+     13
+    ],
+    [
+     1,
+     15
+    ],
+    [
+     3,
+     17
+    ]
+   ],
+   "kinds": {
+    "omit": 2,
+    "spurious": 1,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    1,
+    3
+   ],
+   "gold_row_in_think": 1,
+   "rects_gold": 17,
+   "rects_pred": 15,
+   "changed_gold": 33,
+   "systematic": true
+  },
+  {
+   "task": "4c3d4a41",
+   "j": 1,
+   "k": 1,
+   "run": "rand30a",
+   "n_wrong": 3,
+   "cells": 160,
+   "wrong": [
+    [
+     1,
+     17
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     3,
+     17
+    ]
+   ],
+   "kinds": {
+    "omit": 0,
+    "spurious": 3,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    1,
+    3
+   ],
+   "gold_row_in_think": 1,
+   "rects_gold": 15,
+   "rects_pred": 18,
+   "changed_gold": 23,
+   "systematic": false
+  },
+  {
+   "task": "4c3d4a41",
+   "j": 0,
+   "k": 3,
+   "run": "rand30a",
+   "n_wrong": 3,
+   "cells": 160,
+   "wrong": [
+    [
+     1,
+     13
+    ],
+    [
+     1,
+     15
+    ],
+    [
+     3,
+     17
+    ]
+   ],
+   "kinds": {
+    "omit": 2,
+    "spurious": 1,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    1,
+    3
+   ],
+   "gold_row_in_think": 1,
+   "rects_gold": 17,
+   "rects_pred": 16,
+   "changed_gold": 33,
+   "systematic": true
+  },
+  {
+   "task": "58490d8a",
+   "j": 0,
+   "k": 3,
+   "run": "rand30a",
+   "n_wrong": 4,
+   "cells": 99,
+   "wrong": [
+    [
+     1,
+     3
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     9
+    ]
+   ],
+   "kinds": {
+    "omit": 0,
+    "spurious": 0,
+    "value": 4
+   },
+   "adj_swaps": 0,
+   "rows": [
+    1,
+    5,
+    7
+   ],
+   "gold_row_in_think": 0,
+   "rects_gold": null,
+   "rects_pred": null,
+   "changed_gold": null,
+   "systematic": false
+  },
+  {
+   "task": "7ed72f31",
+   "j": 1,
+   "k": 0,
+   "run": "rand30a",
+   "n_wrong": 2,
+   "cells": 784,
+   "wrong": [
+    [
+     20,
+     22
+    ],
+    [
+     20,
+     23
+    ]
+   ],
+   "kinds": {
+    "omit": 0,
+    "spurious": 2,
+    "value": 0
+   },
+   "adj_swaps": 1,
+   "rows": [
+    20
+   ],
+   "gold_row_in_think": 0,
+   "rects_gold": 25,
+   "rects_pred": 27,
+   "changed_gold": 45,
+   "systematic": true
+  },
+  {
+   "task": "7ed72f31",
+   "j": 0,
+   "k": 2,
+   "run": "rand30a",
+   "n_wrong": 1,
+   "cells": 324,
+   "wrong": [
+    [
+     5,
+     8
+    ]
+   ],
+   "kinds": {
+    "omit": 1,
+    "spurious": 0,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    5
+   ],
+   "gold_row_in_think": 0,
+   "rects_gold": 11,
+   "rects_pred": 11,
+   "changed_gold": 25,
+   "systematic": false
+  },
+  {
+   "task": "7ed72f31",
+   "j": 1,
+   "k": 2,
+   "run": "rand30a",
+   "n_wrong": 2,
+   "cells": 784,
+   "wrong": [
+    [
+     20,
+     22
+    ],
+    [
+     20,
+     23
+    ]
+   ],
+   "kinds": {
+    "omit": 0,
+    "spurious": 2,
+    "value": 0
+   },
+   "adj_swaps": 1,
+   "rows": [
+    20
+   ],
+   "gold_row_in_think": 1,
+   "rects_gold": 25,
+   "rects_pred": 27,
+   "changed_gold": 45,
+   "systematic": true
+  },
+  {
+   "task": "88e364bc",
+   "j": 0,
+   "k": 0,
+   "run": "rand30a",
+   "n_wrong": 2,
+   "cells": 400,
+   "wrong": [
+    [
+     4,
+     12
+    ],
+    [
+     8,
+     16
+    ]
+   ],
+   "kinds": {
+    "omit": 1,
+    "spurious": 1,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    4,
+    8
+   ],
+   "gold_row_in_think": 1,
+   "rects_gold": 10,
+   "rects_pred": 10,
+   "changed_gold": 10,
+   "systematic": true
+  },
+  {
+   "task": "88e364bc",
+   "j": 0,
+   "k": 1,
+   "run": "rand30a",
+   "n_wrong": 2,
+   "cells": 400,
+   "wrong": [
+    [
+     4,
+     12
+    ],
+    [
+     8,
+     16
+    ]
+   ],
+   "kinds": {
+    "omit": 1,
+    "spurious": 1,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    4,
+    8
+   ],
+   "gold_row_in_think": 1,
+   "rects_gold": 10,
+   "rects_pred": 10,
+   "changed_gold": 10,
+   "systematic": true
+  },
+  {
+   "task": "88e364bc",
+   "j": 0,
+   "k": 2,
+   "run": "rand30a",
+   "n_wrong": 2,
+   "cells": 400,
+   "wrong": [
+    [
+     4,
+     12
+    ],
+    [
+     8,
+     16
+    ]
+   ],
+   "kinds": {
+    "omit": 1,
+    "spurious": 1,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    4,
+    8
+   ],
+   "gold_row_in_think": 1,
+   "rects_gold": 10,
+   "rects_pred": 10,
+   "changed_gold": 10,
+   "systematic": true
+  },
+  {
+   "task": "88e364bc",
+   "j": 0,
+   "k": 3,
+   "run": "rand30a",
+   "n_wrong": 8,
+   "cells": 400,
+   "wrong": [
+    [
+     4,
+     12
+    ],
+    [
+     8,
+     16
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     13,
+     9
+    ],
+    [
+     14,
+     16
+    ],
+    [
+     16,
+     11
+    ],
+    [
+     17,
+     16
+    ],
+    [
+     18,
+     11
+    ]
+   ],
+   "kinds": {
+    "omit": 6,
+    "spurious": 2,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    4,
+    8,
+    11,
+    13,
+    14,
+    16,
+    17,
+    18
+   ],
+   "gold_row_in_think": 2,
+   "rects_gold": 10,
+   "rects_pred": 6,
+   "changed_gold": 10,
+   "systematic": true
+  },
+  {
+   "task": "c7f57c3e",
+   "j": 0,
+   "k": 2,
+   "run": "rand30a",
+   "n_wrong": 24,
+   "cells": 784,
+   "wrong": [
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     17,
+     5
+    ],
+    [
+     17,
+     6
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     17,
+     8
+    ],
+    [
+     17,
+     9
+    ],
+    [
+     17,
+     10
+    ],
+    [
+     18,
+     5
+    ],
+    [
+     18,
+     6
+    ],
+    [
+     18,
+     7
+    ],
+    [
+     18,
+     8
+    ],
+    [
+     18,
+     9
+    ],
+    [
+     18,
+     10
+    ],
+    [
+     18,
+     20
+    ],
+    [
+     18,
+     21
+    ],
+    [
+     19,
+     5
+    ],
+    [
+     19,
+     6
+    ],
+    [
+     19,
+     7
+    ],
+    [
+     19,
+     8
+    ],
+    [
+     19,
+     9
+    ],
+    [
+     19,
+     10
+    ]
+   ],
+   "kinds": {
+    "omit": 24,
+    "spurious": 0,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    3,
+    7,
+    17,
+    18,
+    19
+   ],
+   "gold_row_in_think": 0,
+   "rects_gold": 12,
+   "rects_pred": 8,
+   "changed_gold": 72,
+   "systematic": false
+  },
+  {
+   "task": "d8e07eb2",
+   "j": 0,
+   "k": 2,
+   "run": "rand30a",
+   "n_wrong": 2,
+   "cells": 660,
+   "wrong": [
+    [
+     14,
+     13
+    ],
+    [
+     14,
+     14
+    ]
+   ],
+   "kinds": {
+    "omit": 0,
+    "spurious": 2,
+    "value": 0
+   },
+   "adj_swaps": 1,
+   "rows": [
+    14
+   ],
+   "gold_row_in_think": 0,
+   "rects_gold": 32,
+   "rects_pred": 34,
+   "changed_gold": 194,
+   "systematic": false
+  },
+  {
+   "task": "e376de54",
+   "j": 0,
+   "k": 0,
+   "run": "rand30a",
+   "n_wrong": 6,
+   "cells": 256,
+   "wrong": [
+    [
+     3,
+     8
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     9,
+     12
+    ],
+    [
+     11,
+     14
+    ],
+    [
+     13,
+     8
+    ],
+    [
+     15,
+     10
+    ]
+   ],
+   "kinds": {
+    "omit": 3,
+    "spurious": 3,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    3,
+    7,
+    9,
+    11,
+    13,
+    15
+   ],
+   "gold_row_in_think": 1,
+   "rects_gold": 3,
+   "rects_pred": 3,
+   "changed_gold": 3,
+   "systematic": true
+  },
+  {
+   "task": "e376de54",
+   "j": 0,
+   "k": 1,
+   "run": "rand30a",
+   "n_wrong": 2,
+   "cells": 256,
+   "wrong": [
+    [
+     12,
+     12
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "kinds": {
+    "omit": 0,
+    "spurious": 2,
+    "value": 0
+   },
+   "adj_swaps": 1,
+   "rows": [
+    12
+   ],
+   "gold_row_in_think": 0,
+   "rects_gold": 3,
+   "rects_pred": 5,
+   "changed_gold": 3,
+   "systematic": false
+  },
+  {
+   "task": "e376de54",
+   "j": 0,
+   "k": 2,
+   "run": "rand30a",
+   "n_wrong": 6,
+   "cells": 256,
+   "wrong": [
+    [
+     3,
+     8
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     9,
+     12
+    ],
+    [
+     11,
+     14
+    ],
+    [
+     13,
+     8
+    ],
+    [
+     15,
+     10
+    ]
+   ],
+   "kinds": {
+    "omit": 3,
+    "spurious": 3,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    3,
+    7,
+    9,
+    11,
+    13,
+    15
+   ],
+   "gold_row_in_think": 1,
+   "rects_gold": 3,
+   "rects_pred": 3,
+   "changed_gold": 3,
+   "systematic": true
+  },
+  {
+   "task": "e376de54",
+   "j": 0,
+   "k": 3,
+   "run": "rand30a",
+   "n_wrong": 6,
+   "cells": 256,
+   "wrong": [
+    [
+     3,
+     8
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     9,
+     12
+    ],
+    [
+     11,
+     14
+    ],
+    [
+     13,
+     8
+    ],
+    [
+     15,
+     10
+    ]
+   ],
+   "kinds": {
+    "omit": 3,
+    "spurious": 3,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    3,
+    7,
+    9,
+    11,
+    13,
+    15
+   ],
+   "gold_row_in_think": 1,
+   "rects_gold": 3,
+   "rects_pred": 3,
+   "changed_gold": 3,
+   "systematic": true
+  },
+  {
+   "task": "6e453dd6",
+   "j": 0,
+   "k": 0,
+   "run": "rand30b",
+   "n_wrong": 9,
+   "cells": 300,
+   "wrong": [
+    [
+     5,
+     9
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     6,
+     10
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "kinds": {
+    "omit": 0,
+    "spurious": 9,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    5,
+    6,
+    9
+   ],
+   "gold_row_in_think": 0,
+   "rects_gold": 32,
+   "rects_pred": 34,
+   "changed_gold": 68,
+   "systematic": true
+  },
+  {
+   "task": "6e453dd6",
+   "j": 0,
+   "k": 1,
+   "run": "rand30b",
+   "n_wrong": 9,
+   "cells": 300,
+   "wrong": [
+    [
+     5,
+     9
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     6,
+     10
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "kinds": {
+    "omit": 0,
+    "spurious": 9,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    5,
+    6,
+    9
+   ],
+   "gold_row_in_think": 0,
+   "rects_gold": 32,
+   "rects_pred": 34,
+   "changed_gold": 68,
+   "systematic": true
+  },
+  {
+   "task": "7b0280bc",
+   "j": 0,
+   "k": 1,
+   "run": "rand30b",
+   "n_wrong": 9,
+   "cells": 900,
+   "wrong": [
+    [
+     11,
+     24
+    ],
+    [
+     11,
+     26
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     12,
+     15
+    ],
+    [
+     12,
+     16
+    ],
+    [
+     13,
+     12
+    ],
+    [
+     13,
+     15
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     14,
+     15
+    ]
+   ],
+   "kinds": {
+    "omit": 0,
+    "spurious": 9,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "gold_row_in_think": 0,
+   "rects_gold": 14,
+   "rects_pred": 20,
+   "changed_gold": 56,
+   "systematic": false
+  },
+  {
+   "task": "7b0280bc",
+   "j": 0,
+   "k": 2,
+   "run": "rand30b",
+   "n_wrong": 2,
+   "cells": 900,
+   "wrong": [
+    [
+     15,
+     23
+    ],
+    [
+     15,
+     25
+    ]
+   ],
+   "kinds": {
+    "omit": 0,
+    "spurious": 2,
+    "value": 0
+   },
+   "adj_swaps": 0,
+   "rows": [
+    15
+   ],
+   "gold_row_in_think": 0,
+   "rects_gold": 14,
+   "rects_pred": 16,
+   "changed_gold": 56,
+   "systematic": false
+  },
+  {
+   "task": "9385bd28",
+   "j": 0,
+   "k": 0,
+   "run": "rand30b",
+   "n_wrong": 12,
+   "cells": 247,
+   "wrong": [
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     10,
+     7
+    ],
+    [
+     10,
+     8
+    ]
+   ],
+   "kinds": {
+    "omit": 8,
+    "spurious": 0,
+    "value": 4
+   },
+   "adj_swaps": 0,
+   "rows": [
+    3,
+    4,
+    6,
+    7,
+    9,
+    10
+   ],
+   "gold_row_in_think": 0,
+   "rects_gold": 12,
+   "rects_pred": 14,
+   "changed_gold": 66,
+   "systematic": false
+  },
+  {
+   "task": "b5ca7ac4",
+   "j": 0,
+   "k": 0,
+   "run": "rand30b",
+   "n_wrong": 3,
+   "cells": 484,
+   "wrong": [
+    [
+     4,
+     13
+    ],
+    [
+     4,
+     14
+    ],
+    [
+     4,
+     15
+    ]
+   ],
+   "kinds": {
+    "omit": 0,
+    "spurious": 1,
+    "value": 2
+   },
+   "adj_swaps": 0,
+   "rows": [
+    4
+   ],
+   "gold_row_in_think": 0,
+   "rects_gold": 53,
+   "rects_pred": 51,
+   "changed_gold": 301,
+   "systematic": true
+  },
+  {
+   "task": "b5ca7ac4",
+   "j": 0,
+   "k": 2,
+   "run": "rand30b",
+   "n_wrong": 9,
+   "cells": 484,
+   "wrong": [
+    [
+     2,
+     13
+    ],
+    [
+     2,
+     14
+    ],
+    [
+     2,
+     15
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     4,
+     14
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     8
+    ]
+   ],
+   "kinds": {
+    "omit": 2,
+    "spurious": 1,
+    "value": 6
+   },
+   "adj_swaps": 0,
+   "rows": [
+    2,
+    4,
+    6
+   ],
+   "gold_row_in_think": 0,
+   "rects_gold": 53,
+   "rects_pred": 54,
+   "changed_gold": 301,
+   "systematic": true
+  }
+ ]
+}

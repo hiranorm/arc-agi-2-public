@@ -1,0 +1,29 @@
+{
+  "id": "hiranorm/arc-agi2-exp157-merged-l4",
+  "title": "arc-agi2-exp157-merged-l4",
+  "code_file": "arc-agi2-exp157-merged-l4.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "hiranorm/vllm032-cp312-wheelhouse",
+    "hiranorm/arc2-exp126-sft126-adapter"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "arc-prize-2026-arc-agi-2"
+  ],
+  "model_sources": [
+    "mikedan7/qwen3-8-27b-fp8-official/PyTorch/hf-fp8/1",
+    "hiranorm/arc2-exp157-q27b-sft126-merged-fp8/PyTorch/merged-a/1",
+    "hiranorm/arc2-exp157-q27b-sft126-merged-fp8/PyTorch/merged-b/1"
+  ],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:57e612b484cf3df5026ee4dcc3cb176974b22b2bc0937fb1e16132a8be4cb13c",
+  "machine_shape": "NvidiaL4"
+}

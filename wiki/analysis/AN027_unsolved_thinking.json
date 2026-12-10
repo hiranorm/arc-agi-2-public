@@ -1,0 +1,2072 @@
+{
+ "note": "AN027: 事実あり（exp069 rand30 / exp044 hit33 / exp072 memo31 ctrl）で全試行が外れ、検算（exp076/077）でも取れていない 29 キーの思考の診断（文脈なしの agent 8 本・引用は offset で照合済み）。metrics = 試行数 n・上限に当たった本数 forced・大きさの一致数・最良のセルの一致率",
+ "unsolved_all": [
+  {
+   "task": "13e47133",
+   "j": 0,
+   "n": 4,
+   "forced": 4,
+   "size_ok": 4,
+   "best": 0.9288888888888889,
+   "in_hw": "30x30",
+   "out_hw": "30x30",
+   "ntrain": 3,
+   "check_rec": false
+  },
+  {
+   "task": "13e47133",
+   "j": 1,
+   "n": 4,
+   "forced": 3,
+   "size_ok": 1,
+   "best": 0.9722222222222222,
+   "in_hw": "30x30",
+   "out_hw": "30x30",
+   "ntrain": 3,
+   "check_rec": false
+  },
+  {
+   "task": "20a9e565",
+   "j": 1,
+   "n": 4,
+   "forced": 4,
+   "size_ok": 3,
+   "best": 0.8529411764705882,
+   "in_hw": "29x29",
+   "out_hw": "8x17",
+   "ntrain": 3,
+   "check_rec": false
+  },
+  {
+   "task": "269e22fb",
+   "j": 0,
+   "n": 4,
+   "forced": 4,
+   "size_ok": 4,
+   "best": 0.545,
+   "in_hw": "10x10",
+   "out_hw": "20x20",
+   "ntrain": 5,
+   "check_rec": false
+  },
+  {
+   "task": "269e22fb",
+   "j": 1,
+   "n": 4,
+   "forced": 4,
+   "size_ok": 4,
+   "best": 0.5725,
+   "in_hw": "11x10",
+   "out_hw": "20x20",
+   "ntrain": 5,
+   "check_rec": false
+  },
+  {
+   "task": "28a6681f",
+   "j": 0,
+   "n": 2,
+   "forced": 2,
+   "size_ok": 2,
+   "best": 0.96,
+   "in_hw": "10x10",
+   "out_hw": "10x10",
+   "ntrain": 3,
+   "check_rec": false
+  },
+  {
+   "task": "291dc1e1",
+   "j": 0,
+   "n": 1,
+   "forced": 0,
+   "size_ok": 1,
+   "best": 0.9027777777777778,
+   "in_hw": "28x8",
+   "out_hw": "18x8",
+   "ntrain": 4,
+   "check_rec": false
+  },
+  {
+   "task": "36a08778",
+   "j": 1,
+   "n": 1,
+   "forced": 0,
+   "size_ok": 0,
+   "best": null,
+   "in_hw": "30x30",
+   "out_hw": "30x30",
+   "ntrain": 6,
+   "check_rec": true
+  },
+  {
+   "task": "38007db0",
+   "j": 0,
+   "n": 1,
+   "forced": 0,
+   "size_ok": 1,
+   "best": 0.9956896551724138,
+   "in_hw": "29x29",
+   "out_hw": "29x8",
+   "ntrain": 2,
+   "check_rec": false
+  },
+  {
+   "task": "446ef5d2",
+   "j": 0,
+   "n": 4,
+   "forced": 4,
+   "size_ok": 3,
+   "best": 0.7248520710059172,
+   "in_hw": "26x26",
+   "out_hw": "26x26",
+   "ntrain": 2,
+   "check_rec": false
+  },
+  {
+   "task": "5545f144",
+   "j": 0,
+   "n": 4,
+   "forced": 1,
+   "size_ok": 4,
+   "best": 0.9733333333333334,
+   "in_hw": "15x15",
+   "out_hw": "15x15",
+   "ntrain": 3,
+   "check_rec": false
+  },
+  {
+   "task": "581f7754",
+   "j": 0,
+   "n": 1,
+   "forced": 1,
+   "size_ok": 1,
+   "best": 0.7392857142857143,
+   "in_hw": "14x20",
+   "out_hw": "14x20",
+   "ntrain": 3,
+   "check_rec": true
+  },
+  {
+   "task": "6e4f6532",
+   "j": 0,
+   "n": 1,
+   "forced": 1,
+   "size_ok": 0,
+   "best": null,
+   "in_hw": "30x28",
+   "out_hw": "30x28",
+   "ntrain": 2,
+   "check_rec": false
+  },
+  {
+   "task": "6e4f6532",
+   "j": 1,
+   "n": 1,
+   "forced": 1,
+   "size_ok": 1,
+   "best": 0.9916666666666667,
+   "in_hw": "30x16",
+   "out_hw": "30x16",
+   "ntrain": 2,
+   "check_rec": false
+  },
+  {
+   "task": "7666fa5d",
+   "j": 0,
+   "n": 1,
+   "forced": 1,
+   "size_ok": 1,
+   "best": 0.79296875,
+   "in_hw": "16x16",
+   "out_hw": "16x16",
+   "ntrain": 2,
+   "check_rec": false
+  },
+  {
+   "task": "78332cb0",
+   "j": 0,
+   "n": 5,
+   "forced": 3,
+   "size_ok": 0,
+   "best": null,
+   "in_hw": "11x11",
+   "out_hw": "5x23",
+   "ntrain": 3,
+   "check_rec": false
+  },
+  {
+   "task": "7b0280bc",
+   "j": 0,
+   "n": 4,
+   "forced": 2,
+   "size_ok": 4,
+   "best": 0.9977777777777778,
+   "in_hw": "30x30",
+   "out_hw": "30x30",
+   "ntrain": 3,
+   "check_rec": true
+  },
+  {
+   "task": "7b5033c1",
+   "j": 0,
+   "n": 1,
+   "forced": 0,
+   "size_ok": 1,
+   "best": 0.84,
+   "in_hw": "16x16",
+   "out_hw": "25x1",
+   "ntrain": 2,
+   "check_rec": false
+  },
+  {
+   "task": "800d221b",
+   "j": 0,
+   "n": 1,
+   "forced": 1,
+   "size_ok": 0,
+   "best": null,
+   "in_hw": "30x30",
+   "out_hw": "30x30",
+   "ntrain": 3,
+   "check_rec": false
+  },
+  {
+   "task": "80a900e0",
+   "j": 0,
+   "n": 1,
+   "forced": 0,
+   "size_ok": 1,
+   "best": 0.9956709956709957,
+   "in_hw": "22x21",
+   "out_hw": "22x21",
+   "ntrain": 2,
+   "check_rec": true
+  },
+  {
+   "task": "88bcf3b4",
+   "j": 0,
+   "n": 4,
+   "forced": 4,
+   "size_ok": 4,
+   "best": 0.9917355371900827,
+   "in_hw": "22x22",
+   "out_hw": "22x22",
+   "ntrain": 5,
+   "check_rec": true
+  },
+  {
+   "task": "88bcf3b4",
+   "j": 1,
+   "n": 4,
+   "forced": 4,
+   "size_ok": 3,
+   "best": 0.9615912208504801,
+   "in_hw": "27x27",
+   "out_hw": "27x27",
+   "ntrain": 5,
+   "check_rec": true
+  },
+  {
+   "task": "88e364bc",
+   "j": 0,
+   "n": 5,
+   "forced": 0,
+   "size_ok": 5,
+   "best": 0.995,
+   "in_hw": "20x20",
+   "out_hw": "20x20",
+   "ntrain": 3,
+   "check_rec": false
+  },
+  {
+   "task": "89565ca0",
+   "j": 0,
+   "n": 1,
+   "forced": 0,
+   "size_ok": 0,
+   "best": null,
+   "in_hw": "29x30",
+   "out_hw": "5x6",
+   "ntrain": 3,
+   "check_rec": false
+  },
+  {
+   "task": "8b7bacbf",
+   "j": 0,
+   "n": 4,
+   "forced": 4,
+   "size_ok": 3,
+   "best": 0.9533333333333334,
+   "in_hw": "30x30",
+   "out_hw": "30x30",
+   "ntrain": 4,
+   "check_rec": false
+  },
+  {
+   "task": "8b7bacbf",
+   "j": 1,
+   "n": 4,
+   "forced": 4,
+   "size_ok": 1,
+   "best": 0.9458041958041958,
+   "in_hw": "22x26",
+   "out_hw": "22x26",
+   "ntrain": 4,
+   "check_rec": true
+  },
+  {
+   "task": "9385bd28",
+   "j": 0,
+   "n": 4,
+   "forced": 3,
+   "size_ok": 4,
+   "best": 0.951417004048583,
+   "in_hw": "19x13",
+   "out_hw": "19x13",
+   "ntrain": 4,
+   "check_rec": false
+  },
+  {
+   "task": "a47bf94d",
+   "j": 0,
+   "n": 4,
+   "forced": 4,
+   "size_ok": 3,
+   "best": 0.9911242603550295,
+   "in_hw": "26x26",
+   "out_hw": "26x26",
+   "ntrain": 3,
+   "check_rec": true
+  },
+  {
+   "task": "d35bdbdc",
+   "j": 0,
+   "n": 1,
+   "forced": 0,
+   "size_ok": 1,
+   "best": 0.9,
+   "in_hw": "10x10",
+   "out_hw": "10x10",
+   "ntrain": 3,
+   "check_rec": false
+  },
+  {
+   "task": "d35bdbdc",
+   "j": 1,
+   "n": 1,
+   "forced": 0,
+   "size_ok": 1,
+   "best": 0.82,
+   "in_hw": "10x10",
+   "out_hw": "10x10",
+   "ntrain": 3,
+   "check_rec": false
+  },
+  {
+   "task": "da515329",
+   "j": 0,
+   "n": 2,
+   "forced": 2,
+   "size_ok": 1,
+   "best": 0.6553254437869822,
+   "in_hw": "26x26",
+   "out_hw": "26x26",
+   "ntrain": 3,
+   "check_rec": false
+  },
+  {
+   "task": "dbff022c",
+   "j": 0,
+   "n": 2,
+   "forced": 1,
+   "size_ok": 2,
+   "best": 0.9585798816568047,
+   "in_hw": "13x13",
+   "out_hw": "13x13",
+   "ntrain": 3,
+   "check_rec": false
+  },
+  {
+   "task": "dd6b8c4b",
+   "j": 0,
+   "n": 4,
+   "forced": 4,
+   "size_ok": 4,
+   "best": 0.9421487603305785,
+   "in_hw": "11x11",
+   "out_hw": "11x11",
+   "ntrain": 3,
+   "check_rec": false
+  },
+  {
+   "task": "e12f9a14",
+   "j": 0,
+   "n": 2,
+   "forced": 2,
+   "size_ok": 2,
+   "best": 0.8344444444444444,
+   "in_hw": "30x30",
+   "out_hw": "30x30",
+   "ntrain": 4,
+   "check_rec": false
+  },
+  {
+   "task": "e12f9a14",
+   "j": 1,
+   "n": 2,
+   "forced": 2,
+   "size_ok": 2,
+   "best": 0.8222222222222222,
+   "in_hw": "30x30",
+   "out_hw": "30x30",
+   "ntrain": 4,
+   "check_rec": false
+  },
+  {
+   "task": "f560132c",
+   "j": 0,
+   "n": 4,
+   "forced": 4,
+   "size_ok": 4,
+   "best": 0.4711111111111111,
+   "in_hw": "30x30",
+   "out_hw": "15x15",
+   "ntrain": 2,
+   "check_rec": false
+  },
+  {
+   "task": "f931b4a8",
+   "j": 1,
+   "n": 1,
+   "forced": 0,
+   "size_ok": 1,
+   "best": 0.75,
+   "in_hw": "4x4",
+   "out_hw": "4x4",
+   "ntrain": 5,
+   "check_rec": false
+  }
+ ],
+ "diag": [
+  {
+   "task": "13e47133",
+   "j": 0,
+   "true_rule": "Wall-colored lines split the grid into regions. In each region, the seed cells lie on a diagonal running in from one corner; their colors, read from the corner inward (with the background color filling in when the corner cell itself is empty), form a cycle. Every non-wall cell gets cycle[(Chebyshev distance to the nearest wall cell or grid edge, minus 1) mod len]. A region with one seed is filled solid, and a region with no seeds stays background. The test has non-rectangular L-shaped regions, so concave wall corners act through diagonal distance. One region (the bottom box, seed 4 at the corner's diagonal neighbor) has the cycle [3 (background), 4].",
+   "samples_read": [
+    "13e47133_0_exp069a_k2.txt",
+    "13e47133_0_exp069a_k3.txt"
+   ],
+   "failure_type": "rule_ok_execution",
+   "secondary": "rule_ok_no_converge",
+   "correct_rule_first_pos": 0.23,
+   "phase_split": {
+    "understanding_train": 33,
+    "applying_to_test_constructing_grid": 50,
+    "reverifying_rewriting_test_grid": 17,
+    "other_meta": 0
+   },
+   "wait_count": 60,
+   "facts_use": "cited_helpful",
+   "facts_quote": "Precomputed objects: color 8 size 47 rows 0-29 cols 6-19 (one object) and color 8 size 39 rows 0-14 cols 17-29 (another  [k2 @22938, used to confirm the two wall components]",
+   "lever": "program_execution",
+   "lever_note": "Both samples stated the correct rule early: per-region seed cycle indexed by Chebyshev distance to the walls. Every error comes from computing that distance transform by hand on 30x30 L-shaped regions: dropped concave-corner terms, coloring by column parity, and the bottom box drawn as 4 where it should be 3. A few lines of BFS/distance-transform code run on the test would give the exact answer.",
+   "lever_confidence": "high",
+   "narrative_ja": "k2（cell_acc 0.929）は 0.11 付近で「壁/外枠までの距離で環が決まる」に到達し、0.23 付近で『対角に並ぶ seed 色を周期的に使う』まで正しく定式化した。さらに 85k で『壁色セルまでの Chebyshev 距離 −1』という test にも通用する一般形を自分で導いた。その後 30x30 の L 字領域を行ごとに手計算した結果、凹角 (25,6)・(7,17) の斜め距離を見落とした。124k 以降で自ら『I missed row25 wall diagonal influence』と気づいて修正中に cap に達し、強制出力には修正前の行（row3 の色付け誤り、rows20-28 の L 字部、下部箱 G 全体の 4 塗り）が残った。k3（0.67）も同じ規則を得たが、不規則領域で 4 近傍 BFS（Manhattan 的）距離に切り替えて計算量が膨らみ、rows25-29 を計算中に cap に達した。",
+   "quotes": [
+    {
+     "file": "13e47133_0_exp069a_k2.txt",
+     "offset": 15968,
+     "text": "So right region frames are determined by distance to region boundary (walls and outer edges), with layer0=8, layer1=4"
+    },
+    {
+     "file": "13e47133_0_exp069a_k2.txt",
+     "offset": 85227,
+     "text": "So global distance to wall color works."
+    },
+    {
+     "file": "13e47133_0_exp069a_k2.txt",
+     "offset": 124420,
+     "text": "I missed row25 wall diagonal influence on A c0-5 for rows above row24."
+    },
+    {
+     "file": "13e47133_0_exp069a_k3.txt",
+     "offset": 107070,
+     "text": "So distance = min(r, c, 29-r, maybe 10-c? via right)."
+    }
+   ],
+   "metrics": {
+    "task": "13e47133",
+    "j": 0,
+    "n": 4,
+    "forced": 4,
+    "size_ok": 4,
+    "best": 0.9288888888888889,
+    "in_hw": "30x30",
+    "out_hw": "30x30",
+    "ntrain": 3,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "13e47133",
+   "j": 1,
+   "true_rule": "Same rule as key 0. Wall color 1 splits the grid into six regions. Each region's seeds lie on a diagonal from one of its corners: (0,6)4/(1,5)3, (7,8)2/(6,9)3/(5,10)4, (14,15)2/(13,14)7, (9,6)6/(10,5)5/(11,4)4, (16,8)4/(17,9)9/(18,10)2, and (24,22)9/(25,23)2. Each region's cells get cycle[(Chebyshev distance to the nearest wall cell or grid edge, minus 1) mod len]. The big region (cycle 4,9,2) is irregular: a notch above the 1-wall at rows 9-15 / col 16, and the walled box in the bottom-right.",
+   "samples_read": [
+    "13e47133_1_exp069a_k3.txt",
+    "13e47133_1_exp069a_k1.txt"
+   ],
+   "failure_type": "rule_ok_no_converge",
+   "secondary": "wrong_rule_committed",
+   "correct_rule_first_pos": 0.14,
+   "phase_split": {
+    "understanding_train": 42,
+    "applying_to_test_constructing_grid": 51,
+    "reverifying_rewriting_test_grid": 7,
+    "other_meta": 0
+   },
+   "wait_count": 58,
+   "facts_use": "cited_helpful",
+   "facts_quote": "Precomputed objects: color 1 size 74 rows0-29 cols0-29 (large connected) plus color1 size15 rows23-29 cols21-29.  [k3 @36569, used to identify the two barrier components]",
+   "lever": "more_think_budget",
+   "lever_note": "In k3 the colors for every row, including rows 17-20, had already been derived correctly in the thinking (~128k). The cap hit while the model was writing out row 17 in full. The forced answer then dropped or shifted cells in rows 17-20 (25 errors, all copy shifts). A few thousand more tokens would very likely have produced the correct grid. program_execution would also fix it, and more robustly.",
+   "lever_confidence": "med",
+   "narrative_ja": "k3（0.972）は 0.14 付近で『seed 色を層ごとに周期で使う』規則を掴み、不規則な大領域（rows9-29 の凹型）も壁セルへの Chebyshev 距離で正しく層を求めた。128k の色リストでは r17〜r20 も正解と一致していた。全行を書き下している途中（Row17 の途中）で cap に達し、強制出力では r17〜r20 に 1 セルずれ（9 の脱落と右端の過剰）が入った。規則の誤りではなく、出力の打ち切りによる転記崩れである。k1（解析不能・行長不正）は大領域 E を bbox 距離 min(r-9,29-r,c-8,29-c) で塗り、内部壁を無視した。この規則は train ex0 の右領域（row16 col10 が 8）と矛盾するのに検証されず、さらに行の長さも崩れた。",
+   "quotes": [
+    {
+     "file": "13e47133_1_exp069a_k3.txt",
+     "offset": 21307,
+     "text": "So sequence repeats period 2"
+    },
+    {
+     "file": "13e47133_1_exp069a_k3.txt",
+     "offset": 128740,
+     "text": "r17: c8 4,c9-18 9 (10 cells c9-18), c19 2"
+    },
+    {
+     "file": "13e47133_1_exp069a_k1.txt",
+     "offset": 75326,
+     "text": "For E: seq [4,9,2] period3. d_E = min(r-9, 29-r, c-8, 29-c)."
+    }
+   ],
+   "metrics": {
+    "task": "13e47133",
+    "j": 1,
+    "n": 4,
+    "forced": 3,
+    "size_ok": 1,
+    "best": 0.9722222222222222,
+    "in_hw": "30x30",
+    "out_hw": "30x30",
+    "ntrain": 3,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "20a9e565",
+   "j": 1,
+   "true_rule": "The non-marker objects form a sequence of items; the two 5-colored L markers give the bbox (location and size, 8x17) of the next item, and the output is that item. In the test, the items are stacked pyramids separated by blank rows: item1 = rows 0-1 (width-5 cap, color 3); item2 = rows 3-6 (cap 2 + a width-9 tier 3/2); item3 = rows 8-13 (cap 3, a width-9 tier 2/3, a width-13 tier 3/2). The next item has 4 tiers, from top to bottom: width-5 cap 2, width-9 tier 3 (inner legs 2), width-13 tier 2 (inner 3), width-17 tier 3 (inner 2). Colors alternate tier by tier, starting opposite to the previous item's cap.",
+   "samples_read": [
+    "20a9e565_1_exp069b_k3.txt",
+    "20a9e565_1_exp069b_k1.txt"
+   ],
+   "failure_type": "rule_ok_test_extension",
+   "secondary": "wrong_rule_committed",
+   "correct_rule_first_pos": 0.56,
+   "phase_split": {
+    "understanding_train": 74,
+    "applying_to_test_constructing_grid": 26,
+    "reverifying_rewriting_test_grid": 0,
+    "other_meta": 0
+   },
+   "wait_count": 42,
+   "facts_use": "cited_neutral",
+   "facts_quote": "Precomputed: 17 objects total including 2 color5.  [k3 @122223; the 8-connected object list fragments each pyramid level into many small pieces, so it did not reveal the item grouping]",
+   "lever": "fact_sequence_item_grouping",
+   "lever_note": "k3 found the meta-rule from train (output = the next item of the sequence at the marker bbox) and got the size (8x17) and the tier widths 5/9/13/17 right. It misgrouped the test into bands (B1 | B2-B3 | B4-B6) instead of the items rows 0-1 / 3-6 / 8-13 (1, 2, 3 tiers), so it extrapolated the top cap color as 3 instead of 2. A fact listing 'items = groups of components separated by blank rows, with tier counts 1,2,3' would expose the progression. This is a guess, so confidence is low.",
+   "lever_confidence": "low",
+   "narrative_ja": "k3（0.853）は train の解読に思考の約 3/4 を使った。0.56 地点（91966）で『マーカー bbox は列を延長した次項の位置と大きさ』と ex2 で気づき、ex0 でも検証した。test では 2 行バンドを幅 5/9/13/17 の入れ子として正しく把握した。しかしバンドの区切りを B1｜B2-B3｜B4-B6 と誤ってまとめたため、本来の『1,2,3 段のピラミッドが空行で区切られて並ぶ』構造を見落とした。その結果、次項の色を『W5 3, W9 3, W13 2, W17 3』と推定し、正解（先頭 cap は 2）を外した。強制出力ではさらに自分の計画からもずれた（W13 段上辺を 3、最下段を 1 列右にずらし）。k1（0.662）は ex0 で『次の C 形』に一度触れたが、テンプレート拡大縮小などの仮説を渡り歩いた。test は『マーカーに合わせた対角の括弧列』という誤った構成で出力した。",
+   "quotes": [
+    {
+     "file": "20a9e565_1_exp069b_k3.txt",
+     "offset": 91966,
+     "text": "So the output is the ladder that would be at the marker bbox position if the sequence continued!"
+    },
+    {
+     "file": "20a9e565_1_exp069b_k3.txt",
+     "offset": 148469,
+     "text": "Group1: B1 (gap) B2-B3"
+    },
+    {
+     "file": "20a9e565_1_exp069b_k3.txt",
+     "offset": 161995,
+     "text": "So group3: W5 3, W9 3, W13 2, W17 3."
+    },
+    {
+     "file": "20a9e565_1_exp069b_k1.txt",
+     "offset": 139151,
+     "text": "This would be a diagonal cascade from left margin top to right margin bottom"
+    }
+   ],
+   "metrics": {
+    "task": "20a9e565",
+    "j": 1,
+    "n": 4,
+    "forced": 4,
+    "size_ok": 3,
+    "best": 0.8529411764705882,
+    "in_hw": "29x29",
+    "out_hw": "8x17",
+    "ntrain": 3,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "269e22fb",
+   "j": 0,
+   "true_rule": "Every output is the SAME fixed 20x20 two-colour pattern up to one of the 8 rotations/reflections and a colour mapping (Ex0=base, Ex1=rot180, Ex2/Ex4=rot270 (identical outputs), Ex3=rot270+transpose); each input is a rectangular crop of its output (Ex0/Ex2 top-left, Ex1 at (0,6), Ex3 at (2,0), Ex4 bottom-right (12,10)). Solve by finding the orientation+colour map+offset at which the test input occurs inside the pattern and emitting the whole pattern in that orientation/colours. Test0: input = top-left 10x10 of the base pattern rotated 90deg clockwise with colours swapped (base fg 7 -> 8, bg 8 -> 7); this orientation is not shown in any train pair.",
+   "samples_read": [
+    "269e22fb_0_exp069a_k3.txt",
+    "269e22fb_0_exp069a_k0.txt"
+   ],
+   "failure_type": "never_found_rule",
+   "secondary": "never_found_rule",
+   "correct_rule_first_pos": null,
+   "phase_split": {
+    "understanding_train": 95,
+    "applying_to_test": 2,
+    "reverify_test_grid": 0,
+    "other_meta": 3
+   },
+   "wait_count": 38,
+   "facts_use": "cited_misleading",
+   "facts_quote": "In training outputs, there is always 1 object of size 169 (k3 @16881) -> spawned long 169=13^2 / Life / parity / 1D-CA hypotheses",
+   "lever": "fact_test_input_as_crop_of_D4_transformed_train_output",
+   "lever_note": "A CPU fact like 'train outputs are identical up to rotation/reflection+colour swap, and the test input occurs at offset (0,0) of train-0 output rotated 90deg CW with colours swapped' hands over the answer; the model already got halfway (input is a crop of the output) but never compared outputs with each other. A weaker fact 'outputs pairwise D4-equivalent' would still leave a mental 8-orientation crop search (med).",
+   "lever_confidence": "high",
+   "narrative_ja": "k3（cell_acc 0.545）は序盤から 2x2 ブロック・パリティ・1D CA・Life など生成則の仮説を次々試し、66k 付近で「入力は出力の部分切り出し」であることを Ex3/Ex4/Ex2 で確認した。しかし『出力どうしが回転・反転＋色交換で同一の 1 枚の絵』という核心には一度も到達せず、「But outputs differ, so not fixed.」(@117099) と各出力は別物だと断定したまま、局所生成則探しで 61k 上限に達した。強制出力は入力すら左上に置いていないほぼランダムな格子。k0（0.507）も同様で、冒頭 @5097 で「Maybe all outputs are the same shape (count 169) but shifted/rotated? No patterns differ.」と正解の入口に触れながら目視で即却下し、以後は crop 発見後も生成則探索に終始した。facts の「出力は常に 169 セル 1 物体」は本来同一パターンの強い手掛かりだが、13^2 仮説群へ誘導する方向に使われた。",
+   "quotes": [
+    {
+     "file": "269e22fb_0_exp069a_k3.txt",
+     "offset": 66018,
+     "text": "So input is a contiguous subgrid (crop) of output: top offset 2, left offset 0, size 13x12."
+    },
+    {
+     "file": "269e22fb_0_exp069a_k3.txt",
+     "offset": 117099,
+     "text": "But outputs differ, so not fixed."
+    },
+    {
+     "file": "269e22fb_0_exp069a_k0.txt",
+     "offset": 5097,
+     "text": "Maybe all outputs are the same shape (count 169) but shifted/rotated? No patterns differ."
+    }
+   ],
+   "metrics": {
+    "task": "269e22fb",
+    "j": 0,
+    "n": 4,
+    "forced": 4,
+    "size_ok": 4,
+    "best": 0.545,
+    "in_hw": "10x10",
+    "out_hw": "20x20",
+    "ntrain": 5,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "269e22fb",
+   "j": 1,
+   "true_rule": "Every output is the SAME fixed 20x20 two-colour pattern up to one of the 8 rotations/reflections and a colour mapping (Ex0=base, Ex1=rot180, Ex2/Ex4=rot270 (identical outputs), Ex3=rot270+transpose); each input is a rectangular crop of its output (Ex0/Ex2 top-left, Ex1 at (0,6), Ex3 at (2,0), Ex4 bottom-right (12,10)). Solve by finding the orientation+colour map+offset at which the test input occurs inside the pattern and emitting the whole pattern in that orientation/colours. Test1: input = crop at rows 4-14, cols 10-19 of the base pattern under rot180+transpose (anti-diagonal reflection) with fg 7 -> 5, bg 8 -> 6; also an orientation not shown in train.",
+   "samples_read": [
+    "269e22fb_1_exp069a_k1.txt",
+    "269e22fb_1_exp069a_k2.txt"
+   ],
+   "failure_type": "wrong_rule_committed",
+   "secondary": "never_found_rule",
+   "correct_rule_first_pos": 0.6,
+   "phase_split": {
+    "understanding_train": 93,
+    "applying_to_test": 5,
+    "reverify_test_grid": 0,
+    "other_meta": 2
+   },
+   "wait_count": 33,
+   "facts_use": "cited_misleading",
+   "facts_quote": "In all outputs non-bg count 169 (k1 early) -> later '169 is 13^2 ... 13x13 square with rows/columns permuted' hypotheses at the end",
+   "lever": "fact_test_input_as_crop_of_D4_transformed_train_output",
+   "lever_note": "k1 found Ex2==Ex4 output and tested 'P_C = P_A rotated 90' but rejected it because of a hand transcription error (P_A col19 row16 copied as 1) plus reading the column reversed; a CPU fact stating the D4 equivalence of train outputs (and where the test crop sits) removes exactly that error-prone step. program_execution of a D4 crop search would also work.",
+   "lever_confidence": "high",
+   "narrative_ja": "k1（cell_acc 0.573）は @70325 で「Ex4 の出力は Ex2 の出力と完全に同じ二値パターン」と気付き、入力が出力の切り出しであることも把握した。続いて @87233 付近で『P_C(Ex1 出力) は P_A を 90° 回転したものか』を検証したが、P_A の 19 列目を手で書き写す際に row16 を 1 と誤記し、さらに逆順に読んで「Rotated row0 = [1,1,1,1,...]? Not P_C row0. 180? no.」(@87898) と却下した（実際は P_A の 19 列目を上から読むと P_C の 0 行目と完全一致する）。@129229 では『各入力は 8 対称のどれかで変換した基本パターンの左上切り出し』という正解に近い仮説も出したが、Ex4 の出力が回転されていない点に引っかかって捨て、最後は 13x13 置換仮説のまま上限に達し、P_A 風の格子を強制出力した。k2（0.552）は crop 関係すら全例では掴めず never_found_rule。",
+   "quotes": [
+    {
+     "file": "269e22fb_1_exp069a_k1.txt",
+     "offset": 70325,
+     "text": "Wait Example4 output is exactly the same binary pattern as Example2 output"
+    },
+    {
+     "file": "269e22fb_1_exp069a_k1.txt",
+     "offset": 87898,
+     "text": "Rotated row0 = [1,1,1,1,0,0,0,0,0,0,1,0,0,0,0,0,1,1,1,1]? Not P_C row0. 180? no."
+    },
+    {
+     "file": "269e22fb_1_exp069a_k1.txt",
+     "offset": 129229,
+     "text": "So maybe each input is the top-left crop of some transformed (rotated/flipped) version of a base pattern."
+    }
+   ],
+   "metrics": {
+    "task": "269e22fb",
+    "j": 1,
+    "n": 4,
+    "forced": 4,
+    "size_ok": 4,
+    "best": 0.5725,
+    "in_hw": "11x10",
+    "out_hw": "20x20",
+    "ntrain": 5,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "28a6681f",
+   "j": 0,
+   "true_rule": "Color 1 behaves like a liquid whose total count is conserved: all 1 cells are lifted out and re-poured from the bottom up into background cells that are horizontally walled in (between non-background cells or a wall and the grid edge), filling the lowest level first. A level (a walled horizontal run) is filled only if the remaining 1s cover the whole run. Test: 5 ones -> (9,8), (8,3),(8,4),(8,8), then (7,8). The 4-cell run (7,2-5) does not fit, so it stays empty.",
+   "samples_read": [
+    "28a6681f_0_exp072c_k1.txt",
+    "28a6681f_0_exp072c_k0.txt"
+   ],
+   "failure_type": "wrong_rule_committed",
+   "secondary": "rule_ok_no_converge",
+   "correct_rule_first_pos": 0.43,
+   "phase_split": {
+    "understanding_train": 60,
+    "applying_to_test": 33,
+    "reverifying_test_grid": 0,
+    "other_meta": 7
+   },
+   "wait_count": {
+    "k1": 16,
+    "k0": 25
+   },
+   "facts_use": "cited_neutral",
+   "facts_quote": "k1@1211: \"Facts: output objects: color 1 size 16 rows2-9 cols8-9; color1 size4 rows5-8 col6\"; k1@97820 also reads the object split of the 5s as meaningful: \"They intentionally separate 5 objects\", which pushed it toward the wrong 'gaps between same-color 5 objects' answer.",
+   "lever": "program_execution",
+   "lever_note": "Both samples ended up with several candidate rules that each fit 2 of the 3 train pairs, and neither could check them all against the train pairs by hand within budget. Running each candidate as code on train would have kept only the 'bottom-up walled runs, whole runs only' rule, and k1 had in fact already listed the correct test cells as one of its candidates at 186265. A fact stating that the total count of color 1 is conserved and that it settles from the bottom would also help k0, which never worked out how many cells move.",
+   "lever_confidence": "med",
+   "narrative_ja": "k1（cell_acc 0.96）は 1 を上から取って下の隙間に詰める現象を早くに捉え、80.8k 付近で『下から順に、行の中で非背景に挟まれた背景 run を埋める』と Ex1 の 7 セルを正確に再現した。ところが Ex2 で、同じ行の 2 セル run (7,1-2) を飛ばして (7,4) を埋める理由（run 全体が収まる場合だけ満たす）が分からず、『同色に挟まれた隙間』『同色 5 オブジェクト間の隙間＋縦の隙間 (6,7)』へ流れた。facts が 5 を別オブジェクトに分けていたことも、この誤った仮説を後押しした。終盤の 186265 では正解と同じ 5 セル『Source 5: fill row9 c8, row8 c8, row8 c3, row8 c4, row7 c8 =5』を候補として計算していたが、そこで cap に達し、強制回答には同色ギャップ案 (5,8),(6,7),(7,8),(8,8),(9,8) を書いた。k0（0.90）も 63k 付近で水を注ぐ比喩と『最下段の候補セルから K 個』の配置則まで到達した。しかし既存の 1（Ex0 の右端の列）も液体として再配置されるという保存則に気づけず、K を決められないまま cap に達し、入力をそのまま出力した。",
+   "quotes": [
+    {
+     "file": "28a6681f_0_exp072c_k1.txt",
+     "offset": 80857,
+     "text": "Exactly destination! Great!"
+    },
+    {
+     "file": "28a6681f_0_exp072c_k1.txt",
+     "offset": 103207,
+     "text": "This is very promising"
+    },
+    {
+     "file": "28a6681f_0_exp072c_k1.txt",
+     "offset": 186265,
+     "text": "Source 5: fill row9 c8, row8 c8, row8 c3, row8 c4, row7 c8 =5"
+    },
+    {
+     "file": "28a6681f_0_exp072c_k0.txt",
+     "offset": 181011,
+     "text": "This is a much simpler and consistent rule!"
+    }
+   ],
+   "metrics": {
+    "task": "28a6681f",
+    "j": 0,
+    "n": 2,
+    "forced": 2,
+    "size_ok": 2,
+    "best": 0.96,
+    "in_hw": "10x10",
+    "out_hw": "10x10",
+    "ntrain": 3,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "291dc1e1",
+   "j": 0,
+   "true_rule": "The 0 cell marks a corner; the 1-edge and 2-edge give the reading axes. The interior holds 2-thick bands of colored blocks separated by background. Bands are read starting from the 0 side; within a band, blocks are read along the band starting from the 0 / 2-edge side. Each block is turned into a horizontal 2-row strip and the strips are stacked vertically, each centered in a width equal to the longest block (padding with 8). Vertical bands (Ex0, test) are rotated with the same rotation as Ex0: output columns follow the original top-to-bottom order and the top row is the band's right column. In the test this puts col5 above col4 (e.g. 3333 over 6633, 33333733 over 33333377, 7977 over 7797).",
+   "samples_read": [
+    "291dc1e1_0_exp044_k0.txt"
+   ],
+   "failure_type": "rule_ok_test_extension",
+   "secondary": null,
+   "correct_rule_first_pos": 0.45,
+   "phase_split": {
+    "understanding_train": 55,
+    "applying_to_test": 25,
+    "reverifying_test_grid": 15,
+    "other_meta": 5
+   },
+   "wait_count": 36,
+   "facts_use": "cited_helpful",
+   "facts_quote": "@2043: \"6 object size10 rows6-11 cols2-3; separate 6 size2 rows14-15 col3\" and @10432: \"Precomp input 13 objects including borders\"; it also checked conservation of color counts against the facts.",
+   "lever": "second_sample",
+   "lever_note": "The test's layout (0 top-right, 2 on top, 1 on the right, vertical bands) appears in no training pair: Ex0 is the closest, but mirrored. Within each 2-wide block there are two orientation choices, and the model used a mirror-symmetry argument to pick the wrong one ('top = left column'), while simply copying Ex0's rotation sense would have been right. Everything else — order, centering, size 18x8, color counts — was correct. Submitting the other orientation as attempt 2 (top-2) would have solved it. No train-derived fact or check can settle this choice.",
+   "lever_confidence": "med",
+   "narrative_ja": "モデルは 0.35〜0.45 の地点（43883『Great. So left column blocks rotated and stacked.』、56008 のスライス軸の一般化）で、境界色 0/1/2 による読み順、ブロックを 2 行の帯にして中央寄せで縦に積む、という訓練の規則を正しく確立した。テストは 0 が右上で縦スライスという、訓練にない配置（Ex0 の左右反転）だった。95208 以降、入力を鏡映して Ex0 の規則を当て、出力は鏡映し戻さないという対称性の議論から『top=original col4 (farther left)』（96933）を選んだ。正解は Ex0 と同じ回転方向（右列が上）で、2 列ブロックの上下 2 行だけが逆になった（4 ブロック、14 セル誤り、cell_acc 0.90）。順序・サイズ・色数の保存はすべて正しく、cap には達していない。2 択の向きの判断を誤った test 外挿の失敗である。",
+   "quotes": [
+    {
+     "file": "291dc1e1_0_exp044_k0.txt",
+     "offset": 43883,
+     "text": "Great. So left column blocks rotated and stacked."
+    },
+    {
+     "file": "291dc1e1_0_exp044_k0.txt",
+     "offset": 95208,
+     "text": "For 0 right vertical slices, by symmetry"
+    },
+    {
+     "file": "291dc1e1_0_exp044_k0.txt",
+     "offset": 96933,
+     "text": "So output patch: top=original col4 (farther left), bottom=original col5 (closer right)"
+    }
+   ],
+   "metrics": {
+    "task": "291dc1e1",
+    "j": 0,
+    "n": 1,
+    "forced": 0,
+    "size_ok": 1,
+    "best": 0.9027777777777778,
+    "in_hw": "28x8",
+    "out_hw": "18x8",
+    "ntrain": 4,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "38007db0",
+   "j": 0,
+   "true_rule": "The input is a grid of equal panels separated by lines; in each row of panels all panels are identical except one. Output keeps the row structure but only one panel column: for each panel row, the odd-one-out panel (with its separators).",
+   "samples_read": [
+    "38007db0_0_exp044_k0.txt"
+   ],
+   "failure_type": "rule_ok_execution",
+   "secondary": null,
+   "correct_rule_first_pos": 0.128,
+   "phase_split": {
+    "understanding_train": 27,
+    "applying_test": 43,
+    "reverify_test_grid": 25,
+    "other_meta": 5
+   },
+   "wait_count": 43,
+   "facts_use": "cited_helpful",
+   "facts_quote": "Size B: row0 2,row1 2,row2 4,row3 2=10 (matches facts size10).",
+   "lever": "program_execution",
+   "lever_note": "Rule and panel selection were correct; the only error is decoding the run 'row26: ...22=8,23-24=1,25=8,26=1' as D=1001 instead of 1101 (repeated in the re-check). Cropping the odd panel programmatically would be exact; an output_check comparing the written panel's 1-count (10) against the facts block's 'color 1 size 11 rows 23-26 cols 23-26' would also have caught it.",
+   "lever_confidence": "high",
+   "narrative_ja": "12.8% で『各パネル行で他と異なる 1 枚（odd one out）を選ぶ』という正しい規則を見つけ、Ex1 でも検証、テストの 4 行それぞれで正しいパネル（B, C, B, D）を選んだ。facts の object サイズ（size 10）でも選択を裏付けている。しかし最終行のパネル D の 4 行目を、正しく書き写した run『22=8,23-24=1,25=8,26=1』から 1001 と誤って読み下し（正しくは 1101）、95% の再確認でも『row26: all 1001』と同じ誤りを繰り返した。結果は 1 セルだけの誤り（cell_acc 0.996）。",
+   "quotes": [
+    {
+     "file": "38007db0_0_exp044_k0.txt",
+     "offset": 9528,
+     "text": "So rule: in each row of three panels, choose the panel that is different from the other two (the odd one out)."
+    },
+    {
+     "file": "38007db0_0_exp044_k0.txt",
+     "offset": 42512,
+     "text": "row26: 0=4,1=8,2=1,3-4=8,5=1,6=8,7=4,8=8,9=1,10-11=8,12=1,13=8,14=4,15=8,16=1,17-18=8,19=1,20=8,21=4,22=8,23-24=1,25=8,26=1,27=8,28=4."
+    },
+    {
+     "file": "38007db0_0_exp044_k0.txt",
+     "offset": 46848,
+     "text": "row26 D: 1001"
+    },
+    {
+     "file": "38007db0_0_exp044_k0.txt",
+     "offset": 68106,
+     "text": "row26: all 1001."
+    }
+   ],
+   "metrics": {
+    "task": "38007db0",
+    "j": 0,
+    "n": 1,
+    "forced": 0,
+    "size_ok": 1,
+    "best": 0.9956896551724138,
+    "in_hw": "29x29",
+    "out_hw": "29x8",
+    "ntrain": 2,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "446ef5d2",
+   "j": 0,
+   "true_rule": "The scattered pieces (removing the small L-shaped marker of a unique color) are fragments of one framed picture. Assemble them by translation only into one solid rectangle whose frame border is continuous. Place the rectangle so that the corner at the L marker's elbow is diagonally adjacent to the marker, then delete the marker. In the test the 10 pieces form a 22x10 rectangle (three stacked framed panels with interiors of 3, 6 and 7), with its bottom-left corner at (23,2) next to the 2-marker.",
+   "samples_read": [
+    "446ef5d2_0_exp069b_k0.txt",
+    "446ef5d2_0_exp069b_k2.txt"
+   ],
+   "failure_type": "rule_ok_test_extension",
+   "secondary": "rule_ok_no_converge",
+   "correct_rule_first_pos": 0.512,
+   "phase_split": {
+    "understanding_train": 0.55,
+    "applying_test_constructing": 0.42,
+    "reverifying_test_grid": 0.0,
+    "meta": 0.03
+   },
+   "wait_count": 47,
+   "facts_use": "cited_neutral",
+   "facts_quote": "Precomputed says output color2 size12 (k0 @23070) — the model had miscounted 11 and the fact was right; mostly used for color totals/area",
+   "lever": "program_execution",
+   "lever_note": "The test needs a 10-piece jigsaw with a continuous frame border, far beyond the 4-piece 2x2 layouts in train. A search program checking the area (220 = 22x10) and frame continuity would solve it. k2 reached exactly this edge-constraint search by hand but ran out of budget.",
+   "lever_confidence": "low",
+   "narrative_ja": "k0（cell_acc 0.725、ただし背景がほとんどなので見かけほど良くない）は、Ex0/Ex1 の破片が詰めて組み直されて 1 つの矩形になることを見抜いた。思考の 51% 地点で、L 字マーカーの角を anchor にするという train に整合する規則に達した: \"anchor at the marked corner. The small L color is removed.\"（@89009）。ただし配置を「2x2 のタイルを anchor の周りで時計回りに 1 つずらす」という巡回置換として定式化した。テストは 10 片で 3 枚のパネルが縦に積まれる構成で、この置換規則を一般化できなかった。最後に \"The final rectangle is a jigsaw of 10 pieces\"（@170806）と気づいたところで上限に達し、出力は破片をほぼ元の配置で並べただけだった。k2（0.618）は「周囲が全部 1 の枠」という制約から 10x22 / 11x20 のタイリング探索に入った。これは正しい方向だったが、縦横を取り違え（正解は 22x10）、探索の途中で上限に達した。",
+   "quotes": [
+    {
+     "file": "446ef5d2_0_exp069b_k0.txt",
+     "offset": 89009,
+     "text": "anchor at the marked corner. The small L color is removed."
+    },
+    {
+     "file": "446ef5d2_0_exp069b_k0.txt",
+     "offset": 170806,
+     "text": "The final rectangle is a jigsaw of 10 pieces, not four solid quadrants."
+    },
+    {
+     "file": "446ef5d2_0_exp069b_k2.txt",
+     "offset": 163143,
+     "text": "This is a full tiling problem. Let's attempt to find a 10x22 tiling with border 1."
+    }
+   ],
+   "metrics": {
+    "task": "446ef5d2",
+    "j": 0,
+    "n": 4,
+    "forced": 4,
+    "size_ok": 3,
+    "best": 0.7248520710059172,
+    "in_hw": "26x26",
+    "out_hw": "26x26",
+    "ntrain": 2,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "5545f144",
+   "j": 0,
+   "true_rule": "Panels (split by separator columns) are successive frames: one multi-cell 'arrow' shape (fixed shape, any rotation) hops between single dots, its single-cell tip landing on a dot that was present in the previous frame; the output is one panel-sized frame containing only the shape at its next position, tip on the target dot and body trailing back toward where it came from (Ex1 tips: (5,1)->(1,1)->(1,4)->(4,4)->out (6,4)). Test is a single 15x15 panel: the 6-cell arrow (tip up at (5,7)) rotates 90 deg CCW and lands with its tip on the dot (6,4), body at cols 5-6. My own derivation of WHICH dot is chosen in the single-panel test is not fully certain (it lies on the shape's middle row).",
+   "samples_read": [
+    "5545f144_0_exp069b_k0.txt",
+    "5545f144_0_exp069b_k1.txt"
+   ],
+   "failure_type": "never_found_rule",
+   "secondary": "rule_ok_test_extension",
+   "correct_rule_first_pos": null,
+   "phase_split": {
+    "understanding_train": 95,
+    "applying_to_test": 3,
+    "reverifying_test_grid": 0,
+    "other_meta": 2
+   },
+   "wait_count": 51,
+   "facts_use": "cited_helpful",
+   "facts_quote": "k0@7005: \"Let's list input color6 objects from precompute:\" (object list used to enumerate shapes; k1 also used the precomputed 'size6 rows5-7 cols6-8' and singleton list to pick its anchor)",
+   "lever": "fact_object_correspondence_across_panels",
+   "lever_note": "Neither sample tracked the arrow as the same object moving frame-to-frame with its tip landing on a previous-frame dot; a fact listing, per panel, the shape's rotation + tip position and which dots disappear/persist between consecutive panels would expose the hopping trajectory. Even then the single-panel test target choice is ambiguous, so confidence is low.",
+   "lever_confidence": "low",
+   "narrative_ja": "k0（cell_acc 0.973, 上限到達）は「パネルの論理演算」「一意な形を選ぶ」「最初のパネルの物体を回転して単独点に合わせる」など仮説を次々に試し、138k 付近で Ex1 については正解に近い『物体を回転して単独点に stem を合わせる』に到達したが Ex0/Ex2 で一般化できず、テストグリッドを構築しないまま上限に達して全背景を出力した（6 セルの欠落だけで acc が高いのは見かけ）。k1（acc 0.947）は 114k〜126k で『全パネル共通の単独点のうち最上のものをアンカーにし、最頻の小物体を回転して先端を置く』という訓練 3 例すべてに合う代替規則を得たが、分離線の無い単一パネルのテストでは全単独点が「共通」になり最上の (1,7) を選んでしまい、正解の (6,4)（左向き）とずれた。両者とも『フレーム間で物体がドットを渡り歩く』軌跡の解釈には至っていない。",
+   "quotes": [
+    {
+     "file": "5545f144_0_exp069b_k0.txt",
+     "offset": 138760,
+     "text": "Great! This is a much better rule: In the first panel, take the main object and a particular single; rotate the object so that a specific part (maybe its center/anchor) aligns with the single"
+    },
+    {
+     "file": "5545f144_0_exp069b_k1.txt",
+     "offset": 114270,
+     "text": " So rule might be: choose the topmost common singleton anchor? Ex0 topmost common singleton anchor (1,1) yes."
+    },
+    {
+     "file": "5545f144_0_exp069b_k1.txt",
+     "offset": 136127,
+     "text": " If no separators, is it one panel? The rule for anchor: common singleton positions across all panels. With one panel, all singletons are common. Choose topmost, leftmost: row1 col7 and col12"
+    }
+   ],
+   "metrics": {
+    "task": "5545f144",
+    "j": 0,
+    "n": 4,
+    "forced": 1,
+    "size_ok": 4,
+    "best": 0.9733333333333334,
+    "in_hw": "15x15",
+    "out_hw": "15x15",
+    "ntrain": 3,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "6e4f6532",
+   "j": 0,
+   "true_rule": "Fixed bars (full-length stripes) stay. Each movable piece (8-body with a 9 'hole' and single-cell markers whose colours equal bar colours) is matched to the free-standing 9 cluster of the same shape; it is rotated/reflected so every marker lies on the side facing the bar of its colour, then translated so its 9 cells coincide with that 9 cluster; original piece cells (and its own 9s) are erased. Test0: 2x2-9 piece (right) -> 90deg CCW onto 9s at (18-19,7-8); single-9 piece (top-left) -> transpose onto 9 at (20,20); diagonal-9 piece (middle) -> horizontal flip onto 9s at (25,4),(26,5).",
+   "samples_read": [
+    "6e4f6532_0_exp044_k0.txt"
+   ],
+   "failure_type": "rule_ok_no_converge",
+   "secondary": "rule_ok_execution",
+   "correct_rule_first_pos": 0.57,
+   "phase_split": {
+    "understanding_train": 57,
+    "applying_to_test": 32,
+    "reverify_test_grid": 3,
+    "other_meta": 8
+   },
+   "wait_count": 55,
+   "facts_use": "cited_helpful",
+   "facts_quote": "Precomputed objects: 3 size1 row6 c3, 3 size2 row6 c6-7. (@119659, used to decide the 3s belong to the cluster)",
+   "lever": "more_think_budget",
+   "lever_note": "The thinking contains a complete and correct cell-by-cell placement list for all three pieces (e.g. rows 25/26 at @125683) and was cut off while writing row 21 of the final grid; the forced answer then emitted 31 rows and shifted the bottom piece 1 column. A few thousand more tokens (or program_execution of the already-specified placements) would very likely produce the exact grid.",
+   "lever_confidence": "high",
+   "narrative_ja": "モデルは @63616 で『部品内の 9 が孤立 9（アンカー）にちょうど重なる』ことを Ex0 で確認し、@86990 で『マーカー色は同色の壁の方向を向く』向き規則も見つけ、思考の約 57% 時点で規則を完成させた。テストでは 3 部品それぞれについて 8 対称を総当たりで検討し、訓練に無い transpose も採用（「Thus Cluster A transpose is logical.」@139676）、配置先と行ごとの書き換えリストを正しく作った（@125683 の row25/26 は正解と一致）。しかし最終グリッドを 1 行ずつ書き下している途中（row21）で 61k 上限に達し、強制出力では行数が 31 行になり、左下部品（対角 9）が 1 列右にずれた。規則も適用も正しく、打ち切りによる書き出しの乱れが唯一の失敗要因。",
+   "quotes": [
+    {
+     "file": "6e4f6532_0_exp044_k0.txt",
+     "offset": 63616,
+     "text": "So the 9s from input right cluster land exactly on the isolated 9s at (5,9),(6,9)! Great."
+    },
+    {
+     "file": "6e4f6532_0_exp044_k0.txt",
+     "offset": 125683,
+     "text": "row25: c3=8, c4=9 (anchor)\nrow26: c2=1, c3=8, c4=8, c5=9 (anchor)"
+    }
+   ],
+   "metrics": {
+    "task": "6e4f6532",
+    "j": 0,
+    "n": 1,
+    "forced": 1,
+    "size_ok": 0,
+    "best": null,
+    "in_hw": "30x28",
+    "out_hw": "30x28",
+    "ntrain": 2,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "6e4f6532",
+   "j": 1,
+   "true_rule": "Same rule: pieces are matched to free-standing 9 clusters by 9-shape, rotated/reflected so markers face the same-coloured bar (for the horizontal 7 bar the facing side depends on whether the anchor is above or below it), and translated so their 9s land on the anchor; originals erased. Test1: 2x2-9 piece -> 90deg CCW onto (17-18,4-5) (1 left, 2s at (20,3),(20,5) facing bottom); vertical-9 piece -> vertical flip onto (24-25,5) (7s on top facing the bar); single-9 piece -> 90deg CCW onto (6,12) (7 at bottom facing the bar, 1 at top-left).",
+   "samples_read": [
+    "6e4f6532_1_exp044_k0.txt"
+   ],
+   "failure_type": "rule_ok_no_converge",
+   "secondary": "rule_ok_execution",
+   "correct_rule_first_pos": 0.73,
+   "phase_split": {
+    "understanding_train": 70,
+    "applying_to_test": 20,
+    "reverify_test_grid": 6,
+    "other_meta": 4
+   },
+   "wait_count": 65,
+   "facts_use": "cited_misleading",
+   "facts_quote": "Precomputed output objects in training: border objects remained size unchanged, and marker objects separate. (@152686, used to invent a spurious 'marker must not touch same-colour bar' constraint at the very end)",
+   "lever": "more_think_budget",
+   "lever_note": "The model had computed the exact correct placement (row 20: 2s at (20,3),(20,5), @146653) and wrote rows 0-19 explicitly; it then started doubting the placement because the 1-marker touches the left bar (a constraint it derived from the facts' object sizes) and hit the cap; the forced answer shifted the two 2s one column right (4 wrong cells). More budget, or program_execution of the already-derived placement, would very likely fix it.",
+   "lever_confidence": "med",
+   "narrative_ja": "モデルは @84k 付近で『マーカー色が同色の壁を向くように回転・反転する』規則を見つけ、@112571 で「So the stationary 9s are anchors: movable 9 holes are placed onto stationary 9 objects.」とアンカー照合を確立、思考の約 73% で規則が揃った。テスト適用も正しく、横長の 7 バーでは上下どちら側に置かれるかで向く面が変わる点まで扱い、各部品の変換と平行移動を算出、row20 の 2 を (20,3),(20,5) に置くと正しく書いていた（@146653）。ところが最終グリッドの書き下し中に、facts の『出力では壁オブジェクトのサイズが不変』から『同色マーカーは壁に接してはならない』という偽の制約を作り、「Thus our placement causing 1 marker adjacent to left border is suspect.」(@154127) と配置を疑い始めたところで上限到達。強制出力では row20 の 2 が 1 列右にずれ、4 セルだけ誤った（cell_acc 0.992）。",
+   "quotes": [
+    {
+     "file": "6e4f6532_1_exp044_k0.txt",
+     "offset": 112571,
+     "text": "So the stationary 9s are anchors: movable 9 holes are placed onto stationary 9 objects."
+    },
+    {
+     "file": "6e4f6532_1_exp044_k0.txt",
+     "offset": 146653,
+     "text": "j1=2 ->(20,3); j3=2 ->(20,5)."
+    },
+    {
+     "file": "6e4f6532_1_exp044_k0.txt",
+     "offset": 154127,
+     "text": "Thus our placement causing 1 marker adjacent to left border is suspect."
+    }
+   ],
+   "metrics": {
+    "task": "6e4f6532",
+    "j": 1,
+    "n": 1,
+    "forced": 1,
+    "size_ok": 1,
+    "best": 0.9916666666666667,
+    "in_hw": "30x16",
+    "out_hw": "30x16",
+    "ntrain": 2,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "7666fa5d",
+   "j": 0,
+   "true_rule": "The input has '/' anti-diagonal line segments (constant s=r+c). A background cell becomes 2 iff some line on its upper-left side (smaller s) and some line on its lower-right side (larger s) each have a v-range (v=r-c along the line) that contains the cell's v. In other words, fill the cell if it is sandwiched between two parallel diagonals within their extents. Verified exactly on both train pairs and the test.",
+   "samples_read": [
+    "7666fa5d_0_exp044_k0.txt"
+   ],
+   "failure_type": "never_found_rule",
+   "secondary": "wrong_rule_committed",
+   "correct_rule_first_pos": null,
+   "phase_split": {
+    "understanding_train": 0.97,
+    "applying_test_constructing": 0.0,
+    "reverifying_test_grid": 0.0,
+    "meta": 0.03
+   },
+   "wait_count": 55,
+   "facts_use": "cited_neutral",
+   "facts_quote": "The precomputed facts mention objects in input and output. (@1616); later used the listed 2-object sizes/bboxes for Ex0",
+   "lever": "program_execution",
+   "lever_note": "The model kept proposing geometric hypotheses (pairwise (s,v) rectangles, convex hulls, polygons, flood fill) and checking them by hand on Ex1's 96 cells, which is slow and error-prone. Being able to run each hypothesis on train would have pushed it from 'intersection of adjacent pair' (correct on Ex0) to 'some line on each side covers v'. A fact giving segments in (r+c, r-c) coordinates would also help.",
+   "lever_confidence": "med",
+   "narrative_ja": "モデルは早い段階で斜め線を s=r+c, v=c-r の座標に直し、11% 地点で「隣り合う線分の間を、行範囲が重なるところだけ塗る」というほぼ正しい仮説を出した（\"So rule might be: For each adjacent pair of segments (in order of s), fill the region between them...\" @21452）。51% 地点では、隣接ペアの v 範囲の共通部分が Ex0 では成り立つことを確かめた。しかし Ex1 で外れたため（\"We found for ex0 v=c-r intersection worked. Why ex1 differs?\" @91626）、「どちら側にも v を覆う線がある」という一般形には進まなかった。凸包・六角形・迷路のフラッドフィルへと仮説を広げ続け、テストに一度も手を付けないまま上限に達した。強制出力は入力をそのままコピーしたもので、2 が 1 つもない。",
+   "quotes": [
+    {
+     "file": "7666fa5d_0_exp044_k0.txt",
+     "offset": 21452,
+     "text": "So rule might be: For each adjacent pair of segments (in order of s), fill the region between them if the segments overlap in row interval?"
+    },
+    {
+     "file": "7666fa5d_0_exp044_k0.txt",
+     "offset": 91626,
+     "text": "We found for ex0 v=c-r intersection worked. Why ex1 differs?"
+    },
+    {
+     "file": "7666fa5d_0_exp044_k0.txt",
+     "offset": 141478,
+     "text": "This is getting complex."
+    }
+   ],
+   "metrics": {
+    "task": "7666fa5d",
+    "j": 0,
+    "n": 1,
+    "forced": 1,
+    "size_ok": 1,
+    "best": 0.79296875,
+    "in_hw": "16x16",
+    "out_hw": "16x16",
+    "ntrain": 2,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "78332cb0",
+   "j": 0,
+   "true_rule": "The input is a set of 5x5 panels separated by lines of 6. Each panel's shape touches one or two panel edges; reorder the panels into a single strip (with 6 separators) so that each shape continues into the next panel across the separator at the same row/column (a chained path). The strip orientation follows the direction in which the shapes touch edges: top/bottom contacts give a vertical strip, left/right contacts a horizontal strip. In the test the shapes touch left/right edges, so the output is 5x23 in the order BL, BR, TR, TL.",
+   "samples_read": [
+    "78332cb0_0_exp069a_k0.txt",
+    "78332cb0_0_exp069a_k2.txt"
+   ],
+   "failure_type": "wrong_rule_committed",
+   "secondary": "never_found_rule",
+   "correct_rule_first_pos": 0.58,
+   "phase_split": {
+    "understanding_train": 0.95,
+    "applying_test_constructing": 0.03,
+    "reverifying_test_grid": 0.01,
+    "other_meta": 0.01
+   },
+   "wait_count": 33,
+   "facts_use": "cited_misleading",
+   "facts_quote": "But precomputed object sizes: Ex2 input objects color8 size6, color1 size5, color9 size4. (k0 @14182; the size ordering that happens to match Ex0 sent both samples into long size/position-sorting detours)",
+   "lever": "fact_panel_edge_contact_cells",
+   "lever_note": "A fact listing, for each panel, which of its object's cells touch which panel border (e.g. 'TL: bottom edge col 2; BR: top col 2, bottom col 1') makes the chain visible directly and removes the misread that killed k2's correct hypothesis. It also shows that the test contacts are left/right, which implies a horizontal output. program_execution of k2's chain hypothesis would also have caught the misread.",
+   "lever_confidence": "med",
+   "narrative_ja": "両サンプルとも出力の向きを縦（23x5）と決め打ちし、パネルの並び順の規則探しに思考の大半を使った（サイズ順、色順、位置の対角順など）。k0 は分離線をまたぐ連続性を一度だけ見たが、即座に「6 の行で分断されているので連続しない」と退け（@71562）、最後は Ex0 と同じ配置を流用して TL,BR,TR,BL を出力した。k2 は 58% 地点で「形が端点でつながるように並べる」という正解の規則に到達し（@117784）、Ex1/Ex2 では完全に一致することまで確かめた。ところが Ex0 の BR パネルの上端の列を 2 ではなく 1 と読み違え（@118169）、Ex0 には連鎖がないと誤って判断して仮説を捨てた（@131858）。その後は first-pixel ソートに乗り換え、上限に達して強制回答になった。テストではさらに出力を横向きにする拡張が必要で、どちらのサンプルもこれに気づかなかった。",
+   "quotes": [
+    {
+     "file": "78332cb0_0_exp069a_k2.txt",
+     "offset": 117784,
+     "text": "This is promising! The output order may be chosen so that the objects connect end-to-end when stacked"
+    },
+    {
+     "file": "78332cb0_0_exp069a_k2.txt",
+     "offset": 118169,
+     "text": "TL bottom col2, BR top col1."
+    },
+    {
+     "file": "78332cb0_0_exp069a_k2.txt",
+     "offset": 131858,
+     "text": "The endpoint connection observation may be coincidental for Example1/2 because shapes were simple (staircase, vertical, T)."
+    },
+    {
+     "file": "78332cb0_0_exp069a_k0.txt",
+     "offset": 71562,
+     "text": "Do these shapes align across separators to form something? The 6 separator rows separate them, so no continuity."
+    }
+   ],
+   "metrics": {
+    "task": "78332cb0",
+    "j": 0,
+    "n": 5,
+    "forced": 3,
+    "size_ok": 0,
+    "best": null,
+    "in_hw": "11x11",
+    "out_hw": "5x23",
+    "ntrain": 3,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "7b5033c1",
+   "j": 0,
+   "true_rule": "All non-background cells form one 8-connected multicolor chain (a snake). Walk it from one end to the other and output a 1-column grid listing each cell's color in path order. In the test the chain goes 1x5, 3x3, 8x6, 4x6, then continues through the separate 1-object (1x3) and ends at the 3-object (3x2). So the last two runs are 1,1,1,3,3, not 3,3,1,1,1.",
+   "samples_read": [
+    "7b5033c1_0_exp044_k0.txt"
+   ],
+   "failure_type": "rule_ok_test_extension",
+   "secondary": "never_found_rule",
+   "correct_rule_first_pos": 0.049,
+   "phase_split": {
+    "understanding_train": 0.3,
+    "applying_test_constructing": 0.15,
+    "reverifying_test_grid": 0.5,
+    "meta": 0.05
+   },
+   "wait_count": 8,
+   "facts_use": "cited_misleading",
+   "facts_quote": "That seems to be the expected order? It lists in top-row order (and left for tie). (@19784) — the model took the facts block's object enumeration order (top row, then left) as the target ordering",
+   "lever": "fact_multicolor_chain_path_order",
+   "lever_note": "A fact saying that all non-background cells form a single 8-connected chain across colors, with its two endpoints and the order of color runs along it, would have made the test's tie at row 10 obvious (4 → 1 → 3 by adjacency). The per-color object list in the facts block hid this cross-color connectivity and anchored the model on a top-row sort.",
+   "lever_confidence": "med",
+   "narrative_ja": "モデルは 5% 地点で「物体を上から順に並べ、サイズ分だけ縦に並べる」という train に整合する規則に到達した（@1598）。いったん「行優先で非背景セルを読む」案も検討したが（@7619）、facts の物体数と食い違うため退けた。テストでは row 10 に開始する物体が 2 つあり（4 と 3）、その順序づけを延々と検討した。最終的に facts block の物体列挙順を正解の順序とみなした（\"That seems to be the expected order? It lists in top-row order (and left for tie).\" @19784）。「物体が色をまたいで 1 本の鎖としてつながっており、その経路順に並べる」という真の規則は一度も出てこなかった。上限には達しておらず（9.4k tokens）、自信を持って 3,3,1,1,1 と答え、末尾 4 セルを誤った。",
+   "quotes": [
+    {
+     "file": "7b5033c1_0_exp044_k0.txt",
+     "offset": 1598,
+     "text": "So likely output is a one-column vector where for each object in input, sorted by vertical position top-to-bottom, repeated as many times as object size."
+    },
+    {
+     "file": "7b5033c1_0_exp044_k0.txt",
+     "offset": 19784,
+     "text": "That seems to be the expected order? It lists in top-row order (and left for tie)."
+    }
+   ],
+   "metrics": {
+    "task": "7b5033c1",
+    "j": 0,
+    "n": 1,
+    "forced": 0,
+    "size_ok": 1,
+    "best": 0.84,
+    "in_hw": "16x16",
+    "out_hw": "25x1",
+    "ntrain": 2,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "800d221b",
+   "j": 0,
+   "true_rule": "The largest non-background color is a wire network with a 3x3 solid hub. Removing the hub splits the wire into 4-connected arms, each ending at a terminal patch of two payload colors. Recolor every arm cell (including the wire walls around its terminal) with the dominant payload color of its terminal. The hub keeps its border, and its center takes a payload color (test: arms TL=3, TR=2, BL=3, BR=2, center 3).",
+   "samples_read": [
+    "800d221b_0_exp044_k0.txt"
+   ],
+   "failure_type": "rule_ok_no_converge",
+   "secondary": "rule_ok_execution",
+   "correct_rule_first_pos": 0.11,
+   "phase_split": {
+    "understanding_train": 0.4,
+    "applying_test_constructing": 0.57,
+    "reverifying_test_grid": 0.0,
+    "other_meta": 0.03
+   },
+   "wait_count": 25,
+   "facts_use": "cited_helpful",
+   "facts_quote": "@2196: \"8 count reduces from 72 to 8; exactly the 8 remaining form some shape?\" (count/object facts led directly to spotting the surviving 3x3 hub ring)",
+   "lever": "program_execution",
+   "lever_note": "The model had the full algorithm (remove hub, 4-connected components, majority adjacent payload color per component, center = majority) and had already derived the correct component colors A=3,B=2,C=3,D=2. It spent ~57% of the budget hand-enumerating 152 wire cells and components on a 30x30 grid and never wrote the grid before the cap. Executing that algorithm as code would almost certainly produce the exact answer. more_think_budget is a weaker alternative, since the forced output also dropped a row.",
+   "lever_confidence": "high",
+   "narrative_ja": "思考の 11% 地点で、ワイヤを各端子パッチの色で枝ごとに塗り分けるという正しい規則に到達した（@16796）。中央の 3x3 ハブが残ることも、残りの訓練例で確かめた。テストでは 30x30 の 4 色セル 152 個を手で列挙し、4 連結成分 A〜D を割り出して『A=3, B=2, C=3, D=2』と正しく結論した（@139015）。ただし 8 連結か 4 連結かの検討などで予算を使い果たし、思考中にグリッドを一度も書かないまま上限に達した。強制回答は左上と左下の枝こそ 3 で正しく塗っていたが、右上の枝と端子の壁を 4 のまま残し、右下の枝を 2 ではなく 3 で塗り、ハブの中心も変えず、さらに 1 行欠けて 29x30 になった。規則と適用はほぼ完成しており、典型的な未収束型の失敗だった。",
+   "quotes": [
+    {
+     "file": "800d221b_0_exp044_k0.txt",
+     "offset": 16796,
+     "text": "The output recolors branches according to which terminal cluster they connect to?"
+    },
+    {
+     "file": "800d221b_0_exp044_k0.txt",
+     "offset": 139015,
+     "text": "Thus 4-connectivity yields targets: A=3, B=2, C=3, D=2."
+    }
+   ],
+   "metrics": {
+    "task": "800d221b",
+    "j": 0,
+    "n": 1,
+    "forced": 1,
+    "size_ok": 0,
+    "best": null,
+    "in_hw": "30x30",
+    "out_hw": "30x30",
+    "ntrain": 3,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "88e364bc",
+   "j": 0,
+   "true_rule": "Each small 5x5 legend box of color C holds arrows (a tail of 1s, or other filler, ending in a head of 2s) giving a direction. Every 4 lying inside the big shape of color C slides that way until the wall of C stops it. Test: the 5-box gives down-right and the 1-box gives up. The extension that train never exercises: a diagonal slide stops as soon as a wall is orthogonally in the way, so the 4 at (3,11) stops at (4,12) because (4,13)=5; it does not ride the free diagonal to (8,16).",
+   "samples_read": [
+    "88e364bc_0_exp069a_k0.txt",
+    "88e364bc_0_exp069a_k1.txt"
+   ],
+   "failure_type": "rule_ok_test_extension",
+   "secondary": null,
+   "correct_rule_first_pos": 0.33,
+   "phase_split": {
+    "understanding_train": 61,
+    "applying_to_test": 32,
+    "reverifying_test_grid": 6,
+    "other_meta": 1
+   },
+   "wait_count": 13,
+   "facts_use": "cited_helpful",
+   "facts_quote": "k1@133771: \"But precomputed says 5. I will trust precomputed.\" (k1 misremembered an extra 4 at (16,16) and the object list corrected it; k0@~75.7k re-listed the precomputed test objects to assign 4s to containers)",
+   "lever": "none_plausible",
+   "lever_note": "Both samples applied the train-consistent 'step along the diagonal ray until the next ray cell is a wall' rule. In every train example that stop coincides with orthogonal wall contact, so train cannot tell the two readings apart. Only a prior that a sliding object stops on touching a wall face (or a hint that the test has this case) would fix it. A program or output check against train invariants would pass the wrong answer too.",
+   "lever_confidence": "low",
+   "narrative_ja": "k0（acc 0.995）は 16k で『4 は一定方向に壁の手前まで直進する』を掴み、32k で『5x5 の凡例の 1→2 が方向を示す』と規則を完成させた。テストは 5 個中 4 個を正しく動かした。唯一 (3,11) を右下へ斜めに (8,16) まで進めたが、正解は (4,13) の壁に側面で当たる (4,12) 止まり。k0 は 94k でまさにこの角抜けの可能性を検討したのに『diagonal movement in ARC usually just line』として退けた。k1（acc 0.995）も 69k で凡例規則を得て同じ 2 セルを誤った。さらに 110k〜137k は、自分の読み違いで (16,16) に余分な 4 があると思い込み、facts との食い違いの検討に約 2 割を費やした。",
+   "quotes": [
+    {
+     "file": "88e364bc_0_exp069a_k0.txt",
+     "offset": 32455,
+     "text": "The pattern of 1s and 2s vertical indicates direction down (from 1 to 2)."
+    },
+    {
+     "file": "88e364bc_0_exp069a_k0.txt",
+     "offset": 94536,
+     "text": "diagonal movement in ARC usually just line, no collision constraints. It doesn't matter."
+    },
+    {
+     "file": "88e364bc_0_exp069a_k1.txt",
+     "offset": 133771,
+     "text": "But precomputed says 5. I will trust precomputed."
+    }
+   ],
+   "metrics": {
+    "task": "88e364bc",
+    "j": 0,
+    "n": 5,
+    "forced": 0,
+    "size_ok": 5,
+    "best": 0.995,
+    "in_hw": "20x20",
+    "out_hw": "20x20",
+    "ntrain": 3,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "89565ca0",
+   "j": 0,
+   "true_rule": "Each non-noise color draws a rectangular frame subdivided by internal walls into compartments (noise color 5/7/9 is scattered and may occlude walls). Count compartments per color; output one row per color sorted by count ascending, each row = count cells of that color padded with the noise color; output width = the maximum count (4 in all train, 6 in test: 1->1, 8->2, 2->3, 4->5, 3->6).",
+   "samples_read": [
+    "89565ca0_0_exp044_k0.txt"
+   ],
+   "failure_type": "rule_ok_test_extension",
+   "secondary": "rule_ok_execution",
+   "correct_rule_first_pos": 0.104,
+   "phase_split": {
+    "understanding_train": 40,
+    "applying_test": 35,
+    "reverify_test_grid": 5,
+    "other_meta": 20
+   },
+   "wait_count": 36,
+   "facts_use": "cited_neutral",
+   "facts_quote": "Precomputed says 37 objects, objects are 8-connected same color. (input objects were 'too many to list', so facts only gave color counts)",
+   "lever": "fact_enclosed_regions",
+   "lever_note": "A per-color compartment count for train (e.g. Ex0 1:1, 3:2, 2:4 = output width 4) and test (6,5,3,2,1) would both fix the color-2 miscount and make it evident that output width equals the max count rather than a fixed 4 (the model correctly computed 3->6 and 4->5 but then capped them at 4).",
+   "lever_confidence": "med",
+   "narrative_ja": "10% 付近で『各色の枠が内部壁で区切る区画数 k を数え、k 個の色＋ノイズ色で行を作り k 昇順に並べる』という正しい規則に到達し、14% で Ex1 の 4 色枠（内部縦壁 2 本→3 区画）で確認した。テストでは 3 色を 6 区画、4 色を 5 区画と正しく数えたが、訓練の出力幅が常に 4 だったことから『4 で頭打ち』と判断し、幅 6 に広げる発想を退けた（size 不一致の主因）。さらに 2 色枠は 3 色枠と重なる下段（rows7-9）を見落として 2 区画と誤数し、1/2/8/3/4 の順で 5x4 を出力した。cap 前に自発的に終了しており、終盤の約 2 割は cap とタイブレークの思案に費やされた。",
+   "quotes": [
+    {
+     "file": "89565ca0_0_exp044_k0.txt",
+     "offset": 17598,
+     "text": "Output row [color]*k + [noise]*(4-k), where k = number of holes"
+    },
+    {
+     "file": "89565ca0_0_exp044_k0.txt",
+     "offset": 34215,
+     "text": "So two compartments: top (row2 c2-4) and bottom (rows4-5 c2-4). Thus k(2)=2?"
+    },
+    {
+     "file": "89565ca0_0_exp044_k0.txt",
+     "offset": 158251,
+     "text": "Could the output count be the number of 0 components touching C *but capped at 4*. Yes."
+    }
+   ],
+   "metrics": {
+    "task": "89565ca0",
+    "j": 0,
+    "n": 1,
+    "forced": 0,
+    "size_ok": 0,
+    "best": null,
+    "in_hw": "29x30",
+    "out_hw": "5x6",
+    "ntrain": 3,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "8b7bacbf",
+   "j": 0,
+   "true_rule": "Closed 'cups' (walls of color 2/3/5, test 9) enclose background holes; thin 'wire' lines (color 1 or 3) link cups into networks, with a unique-colored dot attached to one wire. Every cup belonging to the dot's network (dot -> wire -> cup -> wire -> cup ..., cups act as nodes) gets its hole filled with the dot's color; cups not reachable from a dot stay empty. Test: 6 (top-left) feeds the 1-wire network (top-left ring, top-middle ring, bottom diamond -> 6); 8 (top-right) feeds the 3-wire network (right ring, vertical ring, bottom-left ring -> 8); the middle-left ring on the 0-ended 3 stub stays unfilled.",
+   "samples_read": [
+    "8b7bacbf_0_exp069a_k0.txt",
+    "8b7bacbf_0_exp069a_k3.txt"
+   ],
+   "failure_type": "never_found_rule",
+   "secondary": "wrong_rule_committed",
+   "correct_rule_first_pos": null,
+   "phase_split": {
+    "understanding_train": 25,
+    "applying_to_test": 55,
+    "reverifying_test_grid": 15,
+    "other_meta": 5
+   },
+   "wait_count": 17,
+   "facts_use": "cited_helpful",
+   "facts_quote": "Example 0: input counts background 0, colors 1,2,3,5,7 (one 7 at (17,23)). Output: 24 cells 0 -> 7. (k0, start of thinking; the changed-cell list was used to locate the filled holes)",
+   "lever": "fact_enclosed_regions_fill_status_and_connectivity_to_singleton",
+   "lever_note": "k0 assumed 'fill every enclosed hole' and never checked that 2 of 6 holes in Ex0 and 3 of 6 in Ex2 stay empty; a fact listing each train hole with filled/unfilled plus whether its wall is linked to the singleton through the wire+wall 8-connected graph would both refute that and point at the reachability rule. k3 reached the rule only at ~95% of budget and dropped it after a wrong Ex0 connectivity check, which the same fact would have settled.",
+   "lever_confidence": "med",
+   "narrative_ja": "k0（cell_acc 0.953）は 23% 地点で『外周に繋がらない背景領域をすべてマーカー色で塗る』と確定し、Ex0/Ex2 で塗られていない穴があることを確認しなかった。test に単色点が 6・8（と 0×2）複数あるため、残りの思考の大半を『最寄りのマーカー色で塗る』（横方向距離・Voronoi）の検討に費やし、中央左の穴まで 6 で塗り、穴ごとの色も誤った。k3（0.937）は未充填の穴に早くから気づき、76% 地点で『非背景の連結成分がマーカーに繋がる穴だけ塗る』を、95% 地点で『ワイヤーが cup を経由して点と繋がる cup を塗る』という正解に近い規則を出したが、Ex0 の 3 の cup がワイヤーだけでは繋がらないとして棄却し、上限に達して雑な出力（0 で塗る等）になった。",
+   "quotes": [
+    {
+     "file": "8b7bacbf_0_exp069a_k0.txt",
+     "offset": 38027,
+     "text": "Thus core: flood fill background components not touching border with marker color."
+    },
+    {
+     "file": "8b7bacbf_0_exp069a_k0.txt",
+     "offset": 33934,
+     "text": "If assign by nearest horizontal"
+    },
+    {
+     "file": "8b7bacbf_0_exp069a_k3.txt",
+     "offset": 135586,
+     "text": "This is promising! In Ex2, fill holes in objects that are 8-connected to the special marker through a connected component of *non-background cells*"
+    },
+    {
+     "file": "8b7bacbf_0_exp069a_k3.txt",
+     "offset": 169610,
+     "text": "Aha! The rule might be: A cup is filled if there is a path of *wire color (not wall)* from the dot to the cup's interior/hole?"
+    },
+    {
+     "file": "8b7bacbf_0_exp069a_k3.txt",
+     "offset": 172638,
+     "text": "So dot's 1 network not connected to filled 3."
+    }
+   ],
+   "metrics": {
+    "task": "8b7bacbf",
+    "j": 0,
+    "n": 4,
+    "forced": 4,
+    "size_ok": 3,
+    "best": 0.9533333333333334,
+    "in_hw": "30x30",
+    "out_hw": "30x30",
+    "ntrain": 4,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "9385bd28",
+   "j": 0,
+   "true_rule": "A 2-column legend (bottom-left cluster) lists rows (source color s, fill color t). For each s, the two L-triominoes of color s outside the legend define a bounding box; every non-source cell in that box is painted t (t = background/0 means 'clear to background'), keeping the s-colored L cells. Overlaps are resolved by legend row order: the upper legend row wins (test: 2 > 5 > 3 > 1 > 4, so the vertical 2-bar crosses the horizontal 4-bar, and the 5/3 rows clear the vertical 6-bar but not the 2-bar).",
+   "samples_read": [
+    "9385bd28_0_exp069b_k0.txt",
+    "9385bd28_0_exp069b_k2.txt"
+   ],
+   "failure_type": "wrong_rule_committed",
+   "secondary": "rule_ok_test_extension",
+   "correct_rule_first_pos": 0.31,
+   "phase_split": {
+    "understanding_train": 45,
+    "applying_to_test": 38,
+    "reverifying_test_grid": 12,
+    "other_meta": 5
+   },
+   "wait_count": 43,
+   "facts_use": "cited_helpful",
+   "facts_quote": "precomputed says color3 size22 rows0-7 cols3-7, and color3 size1 rows9-9 col1. (k0 @3620)",
+   "lever": "fact_overlap_layer_order_vs_legend_row",
+   "lever_note": "Train overlaps (Ex1 1-over-4, Ex2 1-over-2-over-4) are consistent with both 'smaller box wins' and 'upper legend row wins'; only Ex2's 4->0 box separates them, and the model special-cased it. A CPU fact listing, for each overlapping pair of fill boxes in train, which one won and their legend rows/areas would have exposed that area-priority needs an exception while legend order needs none. Second samples did not help (all 4 samples wrong).",
+   "lever_confidence": "low",
+   "narrative_ja": "両サンプルとも凡例（左下の2列表: 元色→塗り色）とL字ペアの外接矩形を塗る規則は早期に発見した（k0 は 31% 地点、k2 は 22% 地点）。失敗は重なりの優先順位: k0 は「凡例の上の行が勝つ」案を 44% 地点で明示し、その案で test を計算すると正解と一致する格子まで書いたが、『Less symmetric』として退け『小さい矩形が勝つ』を採用した（Ex2 の 4→0 矩形で面積優先が破綻することにも気づいたが、0 を特例扱いして済ませた）。k2 は面積優先に加えて、凡例右側が背景の行（5, 3）を『塗らない』と解釈したため、縦の 6 帯が 5/3 の L を上書きした。両者とも行3-4 の列7-8 を 4 にした点が共通の誤り。",
+   "quotes": [
+    {
+     "file": "9385bd28_0_exp069b_k0.txt",
+     "offset": 50799,
+     "text": "Thus puzzle likely: Identify a 2-column \"mapping table\" of colors in the input"
+    },
+    {
+     "file": "9385bd28_0_exp069b_k0.txt",
+     "offset": 71534,
+     "text": "So priority could be table row order from top to bottom"
+    },
+    {
+     "file": "9385bd28_0_exp069b_k0.txt",
+     "offset": 105037,
+     "text": "Area priority fails unless background target rectangles are ignored for priority."
+    },
+    {
+     "file": "9385bd28_0_exp069b_k0.txt",
+     "offset": 159157,
+     "text": "Smaller area gives clean full horizontal strips. Likely."
+    },
+    {
+     "file": "9385bd28_0_exp069b_k2.txt",
+     "offset": 177081,
+     "text": "I lean minimal is correct."
+    }
+   ],
+   "metrics": {
+    "task": "9385bd28",
+    "j": 0,
+    "n": 4,
+    "forced": 3,
+    "size_ok": 4,
+    "best": 0.951417004048583,
+    "in_hw": "19x13",
+    "out_hw": "19x13",
+    "ntrain": 4,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "d35bdbdc",
+   "j": 0,
+   "true_rule": "Grid has several 3x3 frames (ring color B, single center color C) plus one gray(5) snake. The two frames touching the two ENDPOINTS of the 5-snake are kept; every other frame (ring+center) is erased to 0. Each kept frame's center becomes the center color of the frame whose ring color equals the kept frame's current center (its 'pointer' target). Test 0: snake runs from (3,7) [touching the 2-plus] to (9,1) [touching the 7-plus]; keep 2-plus (center 3 -> center of the 3-plus = 3, unchanged) and 7-plus (center 1 -> 1-plus center 9); erase 4-, 1-, 3-plus.",
+   "samples_read": [
+    "d35bdbdc_0_exp044_k0.txt"
+   ],
+   "failure_type": "never_found_rule",
+   "secondary": "wrong_rule_committed",
+   "correct_rule_first_pos": null,
+   "phase_split": {
+    "understanding_train": 30,
+    "applying_to_test": 45,
+    "reverifying_test_grid": 20,
+    "other_meta": 5
+   },
+   "wait_count": 39,
+   "facts_use": "cited_neutral",
+   "facts_quote": "Let's look at test precomputed object counts: color3 count 6: one singleton at (1,7), five plus cells. (@82725)",
+   "lever": "fact_path_endpoints_adjacent_objects",
+   "lever_note": "The model's selection rule (follow the ring->center color chain from its source and keep every other frame) fits all three train pairs, so program execution would not have flagged it; only a fact like 'the 5-object is a simple path whose two endpoint cells touch frames X and Y' (true for exactly the kept frames in every train pair) separates the two rules. It even observed in the test that the path connects A and E but never tested that on train.",
+   "lever_confidence": "med",
+   "narrative_ja": "6% 地点で『枠色→中心色の有向チェーン』を発見し、中心の置換（保持枠の中心＝指す先の枠の中心色）は正しく捉えた。選択規則は『ソースから1つおきに保持』とし、これは訓練3例すべてと整合するが真の規則（5 の蛇の両端に接する枠を保持）とは別物。test で 5 の経路が 2 枠と 7 枠を結ぶこと（=正解の保持枠）に 35% 地点で気づいたが、訓練での検証は経路を『順序付け』として試すだけで、端点による選択は検討しなかった。結果、2 枠の代わりに 4 枠（中心 3）を残し、10 セル誤り。",
+   "quotes": [
+    {
+     "file": "d35bdbdc_0_exp044_k0.txt",
+     "offset": 8308,
+     "text": "So yes: In a directed chain formed by frame color -> center color"
+    },
+    {
+     "file": "d35bdbdc_0_exp044_k0.txt",
+     "offset": 49597,
+     "text": "So path connects A to E."
+    },
+    {
+     "file": "d35bdbdc_0_exp044_k0.txt",
+     "offset": 80511,
+     "text": "Spatial selection might be \"keep frames that are not on the same side of the 5-object\"? But chain rule is more specific"
+    }
+   ],
+   "metrics": {
+    "task": "d35bdbdc",
+    "j": 0,
+    "n": 1,
+    "forced": 0,
+    "size_ok": 1,
+    "best": 0.9,
+    "in_hw": "10x10",
+    "out_hw": "10x10",
+    "ntrain": 3,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "d35bdbdc",
+   "j": 1,
+   "true_rule": "Grid has several 3x3 frames (ring color B, single center color C) plus one gray(5) snake. The two frames touching the two ENDPOINTS of the 5-snake are kept; every other frame (ring+center) is erased to 0. Each kept frame's center becomes the center color of the frame whose ring color equals the kept frame's current center (its 'pointer' target). Test 1: snake endpoints touch the 4-ring (top-middle) and the 2-ring (top-right); keep 4-ring (center 2 -> 2-ring center 3) and 2-ring (center 3 -> 3-ring center 6); erase 1-, 3-, 6-rings.",
+   "samples_read": [
+    "d35bdbdc_1_exp044_k0.txt"
+   ],
+   "failure_type": "wrong_rule_committed",
+   "secondary": "rule_ok_test_extension",
+   "correct_rule_first_pos": 0.078,
+   "phase_split": {
+    "understanding_train": 20,
+    "applying_to_test": 60,
+    "reverifying_test_grid": 15,
+    "other_meta": 5
+   },
+   "wait_count": 46,
+   "facts_use": "cited_neutral",
+   "facts_quote": "Test input has no background? But still 0 is present. It lists 16 objects because no background? (@8652)",
+   "lever": "fact_path_endpoints_adjacent_objects",
+   "lever_note": "It proposed exactly the right selection rule at 8% but mis-located the Ex0 snake endpoints ('(4,0) and (5,6)?' instead of (1,6) and (5,6)) and dropped it; then spent most of the budget on a test-only ambiguity of its chain rule (two frames point to the 3-ring) and resolved it with 'choose longest'. A CPU fact giving the snake's endpoint cells and the frames they touch would have confirmed the hypothesis immediately.",
+   "lever_confidence": "high",
+   "narrative_ja": "7.8% 地点で『5 の経路の端点に接する 2 枠が残るのでは？』と正解の選択規則を提案したが、Ex0 の端点を誤って推定し（(1,6) を見落とし）『3 枠は端点に隣接しない』として棄却した。以後はチェーン（枠色→中心色）を辿り 1 つおきに残す規則を採用。test では 1 枠と 2 枠がともに 3 枠を指す分岐があり、その解消に思考の大半を使った末『最長チェーンを選ぶ』で 4 枠と 3 枠を残した（正解は 4 枠と 2 枠）。18 セル誤り。",
+   "quotes": [
+    {
+     "file": "d35bdbdc_1_exp044_k0.txt",
+     "offset": 13457,
+     "text": "In output, two frames survive: those adjacent to the endpoints of the color5 path? Let's check."
+    },
+    {
+     "file": "d35bdbdc_1_exp044_k0.txt",
+     "offset": 13746,
+     "text": "Output keeps color6 (adjacent to one endpoint?) and color3? Not adjacent."
+    },
+    {
+     "file": "d35bdbdc_1_exp044_k0.txt",
+     "offset": 164463,
+     "text": "Choose longest."
+    },
+    {
+     "file": "d35bdbdc_1_exp044_k0.txt",
+     "offset": 166082,
+     "text": "Thus final output F4,F3 is my best guess."
+    }
+   ],
+   "metrics": {
+    "task": "d35bdbdc",
+    "j": 1,
+    "n": 1,
+    "forced": 0,
+    "size_ok": 1,
+    "best": 0.82,
+    "in_hw": "10x10",
+    "out_hw": "10x10",
+    "ntrain": 3,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "da515329",
+   "j": 0,
+   "true_rule": "The input is a plus with arm length L and an empty center. Each of the four arms is the start of a 1-cell-wide rectangular spiral path. Every arm turns 90 degrees in the same rotational sense at its tip and keeps winding outward, leaving 1-cell gaps between turns, so the four paths interleave into one pinwheel spiral that is not mirror-symmetric. The paths continue until they leave the grid; the 8s are the paths, the center cell stays 0, and cells are only ever added (0->8).",
+   "samples_read": [
+    "da515329_0_exp072c_k1.txt",
+    "da515329_0_exp072c_k0.txt"
+   ],
+   "failure_type": "never_found_rule",
+   "secondary": "rule_ok_no_converge",
+   "correct_rule_first_pos": null,
+   "phase_split": {
+    "understanding_train": 92,
+    "applying_to_test": 3,
+    "reverifying_test_grid": 0,
+    "other_meta": 5
+   },
+   "wait_count": {
+    "k1": 24,
+    "k0": 22
+   },
+   "facts_use": "cited_neutral",
+   "facts_quote": "k1: \"Precomputed changes only 0->8, so 8s never cancel. If the rule were XOR, initial cells could become 0\" — this correctly ruled out XOR rules but did not point toward the spiral; it also noted the Ex0 output background=8 as meaningless.",
+   "lever": "fact_line_segments_and_path_topology",
+   "lever_note": "Neither sample saw early that the output 8s are 1-wide straight segments joined at right-angle turns with no 2x2 blocks (a path or spiral). k0 got the rotational turn rule only after listing horizontal and vertical runs of length>=3 by hand. A fact listing maximal straight runs per output, plus the endpoints and degrees of the 8-cell graph, would very likely have exposed the spiral. Even with the rule, a 26x26 grid is hard to write by hand, so program_execution would probably also be needed.",
+   "lever_confidence": "low",
+   "narrative_ja": "k1（cell_acc 0.655）は序盤の 23k で『出力は入力中心について対称』と仮定してしまい、F_L(|u|,|v|) の数式化、Pascal mod 2、rule 90、迷路、Hilbert 曲線と数値的な当てはめを繰り返した。渦巻き（回転方向に曲がる腕）には一度も到達せず、最後は Ex1 の出力を流用したような 26x26 を書いた。k0 は思考本体（〜170k）では規則を見つけられず、思考上限後の回答フェーズで出力の長い直線 run を列挙した。そこで『各腕の先端が同じ回転方向に 90° 曲がる』という正しい核心にようやく到達した（175212 'This matches! Great. The asymmetry is rotational'）が、その直後に打ち切られて回答は未パースだった。どちらも、対称性の前提と式の当てはめに予算のほぼ全部を使った。",
+   "quotes": [
+    {
+     "file": "da515329_0_exp072c_k1.txt",
+     "offset": 23001,
+     "text": "So output is a symmetric pattern centered at input center"
+    },
+    {
+     "file": "da515329_0_exp072c_k1.txt",
+     "offset": 129619,
+     "text": "Thus output likely has a formula out[u,v] = F_L(|u|,|v|)"
+    },
+    {
+     "file": "da515329_0_exp072c_k0.txt",
+     "offset": 175212,
+     "text": "This matches! Great. The asymmetry is rotational"
+    },
+    {
+     "file": "da515329_0_exp072c_k0.txt",
+     "offset": 179649,
+     "text": "Ex2 output contains nested rectangular spirals anchored at corners"
+    }
+   ],
+   "metrics": {
+    "task": "da515329",
+    "j": 0,
+    "n": 2,
+    "forced": 2,
+    "size_ok": 1,
+    "best": 0.6553254437869822,
+    "in_hw": "26x26",
+    "out_hw": "26x26",
+    "ntrain": 3,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "dbff022c",
+   "j": 0,
+   "true_rule": "A solid 2xN (or Nx2) key block sits on a grid edge; along its short dimension it pairs colors (edge-side cell, inner cell). For every shape whose color is the edge-side color of a pair, fill its 4-enclosed background holes with the paired inner color. In train the key touches the top/left edge (so top/left = shape color); in the test it touches the bottom edge, so bottom = shape color: 1->7, 3->6, 2->8 (both diamond centers), and 9->5 is unused, so the 5-spiral stays empty.",
+   "samples_read": [
+    "dbff022c_0_exp072c_k1.txt",
+    "dbff022c_0_exp072c_k0.txt"
+   ],
+   "failure_type": "never_found_rule",
+   "secondary": "rule_ok_test_extension",
+   "correct_rule_first_pos": null,
+   "phase_split": {
+    "understanding_train": 0.93,
+    "applying_test_constructing": 0.05,
+    "reverifying_test_grid": 0.0,
+    "other_meta": 0.02
+   },
+   "wait_count": 17,
+   "facts_use": "cited_neutral",
+   "facts_quote": "k0 @13854: \"In Example0 output, 3 object size increases from 13 to 20 (filled 7 cells with 3).\" (used the diff/object summary to see that only holes change; neutral)",
+   "lever": "fact_key_block_border_side",
+   "lever_note": "The decisive ambiguity (which side of the key is the 'from' color) is fixed by noticing that the from-side is the one touching the grid border. A fact like 'solid multi-color 2x5 block at rows 11-12, cols 0-4, touching the bottom edge; train keys touch the top/left edge' would plausibly flip k0, which already had the full rule and explicitly computed the correct alternative. k1 mainly needed more budget, since it found the column pairing at 91% and hit the cap.",
+   "lever_confidence": "low",
+   "narrative_ja": "cell_acc が高い k1（0.959）は、穴を埋める色の規則を 90% 地点まで見つけられなかった（9 の補数や最寄り色など）。91% でようやくキーの列ペアに気づき、テスト用の 3->6, 1->7, 2->8 まで書いた（@165141）。しかし Ex0 の 7 フレームや Ex1 の横向きペアとの整合を取れないまま上限に達し、強制回答では 3 だけを 6 で埋め、1 は自色で塗り、ダイヤの中心は空のまま残った。k0（0.893）は 59% 地点で正しい train 規則（2xN キーの縦ペア／Nx2 キーの横ペアで、上・左が from 側）を完全に述べている（@88936）。テストでは下側を from にすれば正解になることを自分で計算した（@138926）。それでも『train では常に上が from』という添字の順序を優先して『So top source.』と結論し（@142410）、5 のスパイラルを 9 で埋めた。本質はテストでのキーの位置（下端）という新しい配置への拡張の誤りで、k1 は予算切れのニアミスである。",
+   "quotes": [
+    {
+     "file": "dbff022c_0_exp072c_k1.txt",
+     "offset": 164815,
+     "text": "This is a pairing! It pairs colors: (5,9), (4,8), (6,3), (7,1), (8,2)."
+    },
+    {
+     "file": "dbff022c_0_exp072c_k1.txt",
+     "offset": 165141,
+     "text": "For 3 ->6 (col2). For 1 ->7 (col3). For 2 ->8 (col4)."
+    },
+    {
+     "file": "dbff022c_0_exp072c_k0.txt",
+     "offset": 138926,
+     "text": "If bottom source, mappings 1->7,2->8,3->6,8->4,9->5."
+    },
+    {
+     "file": "dbff022c_0_exp072c_k0.txt",
+     "offset": 142410,
+     "text": "So top source."
+    }
+   ],
+   "metrics": {
+    "task": "dbff022c",
+    "j": 0,
+    "n": 2,
+    "forced": 1,
+    "size_ok": 2,
+    "best": 0.9585798816568047,
+    "in_hw": "13x13",
+    "out_hw": "13x13",
+    "ntrain": 3,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "dd6b8c4b",
+   "j": 0,
+   "true_rule": "Color 6 is wall, 7 is floor, the 3x3 block (3s with center 2) is a container. Every 9 that can reach the 3x3 through 4-connected floor (7) cells, without crossing 6, is removed (becomes 7) and the container is filled with that many 9s in row-major order, the center 2 included, up to its capacity of 9 (nearest 9s first; Ex1 has 15 reachable, so the 6 farthest stay). Test: 6 reachable 9s at (2,0),(2,2),(2,8),(8,2),(8,5),(8,8) become 7, and rows 4-5 of the 3x3 (incl. the 2) become 9. The 9s at (0,2),(0,8) and col 10 are walled off by row 1 and col 9 of 6s.",
+   "samples_read": [
+    "dd6b8c4b_0_exp069b_k3.txt",
+    "dd6b8c4b_0_exp069b_k0.txt"
+   ],
+   "failure_type": "wrong_rule_committed",
+   "secondary": "rule_ok_test_extension",
+   "correct_rule_first_pos": 0.25,
+   "phase_split": {
+    "understanding_train": 85,
+    "applying_to_test": 13,
+    "reverifying_test_grid": 0,
+    "other_meta": 2
+   },
+   "wait_count": 15,
+   "facts_use": "cited_misleading",
+   "facts_quote": "k3@172835: \"The wall 7 object is not a simple frame; it's connected diagonally to many. The background 6 cells are the \\\"empty\\\" space.\" (facts block declared test background=6 by frequency, so both samples swapped the floor/wall roles that train had: 7 floor, 6 wall)",
+   "lever": "fact_region_connectivity_to_target",
+   "lever_note": "A CPU fact listing, per 9 cell, whether it is 4-connected through floor cells to the 3x3 block (with wall=6 and floor=7 kept consistent with train rather than re-chosen by test frequency) gives the selection set directly. Row-major fill was already found by k0. The frequency-based 'background 6' label for test actively hurt, so fixing the role assignment matters as much as the connectivity fact.",
+   "lever_confidence": "med",
+   "narrative_ja": "k3（acc 0.942, 上限到達）は 44k 付近で「6 を壁、7 を通路として 3x3 に到達できる 9 が移動する」と正解の核心を出したが、Ex2 では全 9 が到達可能なのに位置の対応が取れないとして『reachability ではない』と誤って棄却した。その後は投影・鏡映・対向ペアなど幾何的仮説を延々と試し、最後の 1k 文字で再び連結成分の考えに戻ったところで打ち切られた。強制出力では除去したセルを 7 でなく 6 にし、中心 2 を残し、(8,5) を見落とした。k0（acc 0.926）は 62k で『3x3 を row-major で N 個埋める』を発見し、66k で『N＝3x3 と同じ背景成分にある 9 の数』まで到達したが、Ex1 の容量上限（15 個到達可能で 9 個だけ移動）を説明できず迷走した。両サンプルとも facts の「Test background 6」を受けて test の 7 を壁と読み替え、k0 は『3x3 is sealed ... N=0』とまで考えた。",
+   "quotes": [
+    {
+     "file": "dd6b8c4b_0_exp069b_k3.txt",
+     "offset": 47164,
+     "text": "Which 9s? All of them. So not reachability (all can reach)."
+    },
+    {
+     "file": "dd6b8c4b_0_exp069b_k0.txt",
+     "offset": 66370,
+     "text": "Could N be the *number of 9s in the same background component as the 3x3's nearest open gap*? Ex0 maybe 2; Ex1 maybe 9; Ex2 4."
+    },
+    {
+     "file": "dd6b8c4b_0_exp069b_k0.txt",
+     "offset": 168697,
+     "text": "In test, if 7 walls plus-shaped, the 3x3 is sealed except isolated corner pockets with no 9s, so N=0."
+    }
+   ],
+   "metrics": {
+    "task": "dd6b8c4b",
+    "j": 0,
+    "n": 4,
+    "forced": 4,
+    "size_ok": 4,
+    "best": 0.9421487603305785,
+    "in_hw": "11x11",
+    "out_hw": "11x11",
+    "ntrain": 3,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "e12f9a14",
+   "j": 0,
+   "true_rule": "Each 2x2 colored core sits in a 4x4 frame (3 in train, 8 in test) with missing frame cells; from each missing cell a ray of the core color shoots outward (orthogonal from a side gap, diagonal from a corner gap) to the grid edge. When two rays would meet/cross, both bend into the vector-sum direction of their two directions and continue side by side (e.g. NE+NW -> both go N in adjacent columns; E+N -> both NE; N+NE -> 2:1 staircase). (Ex2's 4-frame missing bottom-right corner emits no ray; I could not fully explain that exception.)",
+   "samples_read": [
+    "e12f9a14_0_exp072c_k0.txt",
+    "e12f9a14_0_exp072c_k1.txt"
+   ],
+   "failure_type": "never_found_rule",
+   "secondary": "rule_ok_no_converge",
+   "correct_rule_first_pos": 0.83,
+   "phase_split": {
+    "understanding_train": 85,
+    "applying_test": 10,
+    "reverify_test_grid": 0,
+    "other_meta": 5
+   },
+   "wait_count": 44,
+   "facts_use": "cited_helpful",
+   "facts_quote": "Precomputed facts for Example0 input: object color 3 size 4 rows 9-12 cols 17-17 ... It implies input 3s at col17 rows9-12, not col16. So my index off by 1? (k0 ~0.10; the object list exposed its own row-9 misread, though it concluded the prompt had a typo)",
+   "lever": "program_execution",
+   "lever_note": "The basic gap->ray rule was found at ~2%, but the collision/bending rule needed many hand-traced hypotheses on Ex0/Ex2 and the test has 4+ collisions on a 30x30 grid; being able to run candidate collision rules against the train outputs (and then render the test) would have collapsed ~80% of the budget. A per-color added-cell polyline/turn-point fact would be a weaker alternative.",
+   "lever_confidence": "low",
+   "narrative_ja": "両サンプルとも開始 2% 程度で「枠の欠けから芯の色の光線が出る（辺なら直交、角なら斜め）」までは掴んだが、光線同士がぶつかると両方が合成方向に曲がって並走する衝突規則を、Ex0/Ex2 の手作業トレースで延々探し続けた。k0 は 10% 付近で Ex0 の行を自分で読み違え、facts の object 一覧との矛盾を『問題文の typo』と解釈して時間を失い、94〜96% でようやく Ex2 の交差を『平行な斜め 2 本に変換』と局所的に記述したところで cap に達し、強制出力はほぼ入力のコピー（光線なし、行もずれている）だった。k1 は 83% で『逆向きの斜め光線は交差せず垂直に並走する』を見つけたが一般化前に cap、強制出力は衝突を無視した直線光線で cell_acc は低い（0.778）。高い cell_acc（0.834）は光線を描かなかった k0 の方で、正答への近さを反映していない。",
+   "quotes": [
+    {
+     "file": "e12f9a14_0_exp072c_k0.txt",
+     "offset": 6191,
+     "text": "Maybe each opening (corner gap) emits the interior color along a line in the direction of the missing corner"
+    },
+    {
+     "file": "e12f9a14_0_exp072c_k0.txt",
+     "offset": 19954,
+     "text": "Could there be a typo in problem statement?"
+    },
+    {
+     "file": "e12f9a14_0_exp072c_k1.txt",
+     "offset": 146980,
+     "text": "when two diagonal rays of different colors are moving in opposite horizontal directions and would cross"
+    },
+    {
+     "file": "e12f9a14_0_exp072c_k0.txt",
+     "offset": 165807,
+     "text": "Could we simplify by assuming straight beams with no deflection?"
+    }
+   ],
+   "metrics": {
+    "task": "e12f9a14",
+    "j": 0,
+    "n": 2,
+    "forced": 2,
+    "size_ok": 2,
+    "best": 0.8344444444444444,
+    "in_hw": "30x30",
+    "out_hw": "30x30",
+    "ntrain": 4,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "e12f9a14",
+   "j": 1,
+   "true_rule": "Same as key 0: rays of the core color exit every frame gap (side gap -> orthogonal, corner gap -> diagonal) to the edge; colliding rays both turn into the vector-sum of their directions and run side by side (W+N -> both NW, E+N -> both NE; S+SE -> 2:1 staircase pair, as in train Ex0's N+NE pair).",
+   "samples_read": [
+    "e12f9a14_1_exp072c_k1.txt",
+    "e12f9a14_1_exp072c_k0.txt"
+   ],
+   "failure_type": "rule_ok_no_converge",
+   "secondary": "rule_ok_test_extension",
+   "correct_rule_first_pos": 0.49,
+   "phase_split": {
+    "understanding_train": 80,
+    "applying_test": 15,
+    "reverify_test_grid": 0,
+    "other_meta": 5
+   },
+   "wait_count": 39,
+   "facts_use": "cited_neutral",
+   "facts_quote": "precomputed objects: color3 size5 rows5-6 cols3-6; size5 rows7-8 cols3-6 => total10 (k1 ~0.10; used for cross-checking 3-counts and later to motivate a wall-endpoint theory)",
+   "lever": "program_execution",
+   "lever_note": "Both samples reached a near-correct collision rule only at 97-98% of the budget (k1: 'Dcomb = sum of directions'; k0: 'shared cardinal component -> both turn to it, else diagonal') and were cut off before drawing; executing the rule as code on train+test would remove the hand-simulation cost. Even then both versions mishandle the S+SE case (true answer is a 2:1 staircase), so success is not assured.",
+   "lever_confidence": "low",
+   "narrative_ja": "k1（cell_acc 0.822）は 4.5% で『芯の色が枠の欠けから外へ伸びる』を掴み、49% で Ex2 の『水平と垂直の光線が交差する代わりに両方が斜めに迂回して並走する』を局所的に記述、97% で『交差する 2 本は方向ベクトルの和の方向に曲がる』という正解にかなり近い一般則に到達したが、そこで cap に達し、強制出力は入力にごく一部の光線を足しただけだった。k0（0.802）も 98% で『共通の基本方向があればそちらへ、無ければ斜めへ』と別の近似則を立てテストへ適用し始めたところで打ち切られ、出力は行がずれた雑なもの。どちらの近似則もテストの S+SE 衝突（正解は 2:1 の階段状並走）を SE や S と誤って予測しており、時間が足りても完全正解は危うい。",
+   "quotes": [
+    {
+     "file": "e12f9a14_1_exp072c_k1.txt",
+     "offset": 83699,
+     "text": "If two straight beams (horizontal right and vertical up) would cross, they are rerouted as diagonals around the crossing, preserving order"
+    },
+    {
+     "file": "e12f9a14_1_exp072c_k1.txt",
+     "offset": 163637,
+     "text": "Great! So rule: When two rays' straight paths cross at X, let Dcomb be the diagonal direction that is the \"sum\" of their directions"
+    },
+    {
+     "file": "e12f9a14_1_exp072c_k1.txt",
+     "offset": 164240,
+     "text": "For SE and S: x sign from SE = +, y sign from both = + => Dcomb=SE"
+    },
+    {
+     "file": "e12f9a14_1_exp072c_k0.txt",
+     "offset": 172691,
+     "text": "This rule: If two directions share a cardinal component"
+    }
+   ],
+   "metrics": {
+    "task": "e12f9a14",
+    "j": 1,
+    "n": 2,
+    "forced": 2,
+    "size_ok": 2,
+    "best": 0.8222222222222222,
+    "in_hw": "30x30",
+    "out_hw": "30x30",
+    "ntrain": 4,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "f560132c",
+   "j": 0,
+   "true_rule": "The frame object that contains the color key (2x2 in train, 3x3 in test with a 0 at its center), together with the key cells it encloses, is one piece; every other large object is another piece. Each piece is recolored with the key color at the position it ends up in. The pieces are rotated (no reflection) and fitted together like a jigsaw into a solid square (8x8, 10x10, 15x15). In the test the key is 3x3, so 9 pieces tile 15x15: the frame becomes color 4 (TL), and the 3x3 block becomes color 0 (center), so 0 is a real key color.",
+   "samples_read": [
+    "f560132c_0_exp069b_k1.txt",
+    "f560132c_0_exp069b_k2.txt"
+   ],
+   "failure_type": "rule_ok_no_converge",
+   "secondary": "rule_ok_test_extension",
+   "correct_rule_first_pos": 0.645,
+   "phase_split": {
+    "understanding_train": 0.64,
+    "applying_test_constructing": 0.33,
+    "reverifying_test_grid": 0.0,
+    "meta": 0.03
+   },
+   "wait_count": 62,
+   "facts_use": "cited_helpful",
+   "facts_quote": "But precomputed color2 size 11 rows1-5 cols1-5 (k1 @2790); matching object sizes (e.g. output color9 26 = input color4 26) let it pair pieces",
+   "lever": "program_execution",
+   "lever_note": "After the rule is found, the work left is a 9-piece rotation exact-cover tiling of 15x15, which is very hard to do by hand. A solver run on the model's piece masks (allowing any color assignment, including 0 at the center) would produce the grid directly. A fact listing each piece's cell count and rotations would help less.",
+   "lever_confidence": "med",
+   "narrative_ja": "k1（cell_acc 0.47）は序盤から、出力の各色領域が入力の大物体を回転させた形と同じセル数であることに気づいた（facts のサイズを利用）。思考の 64% 地点で「ジグソーとして組み立て、key の色で塗り直す」という正しい規則に到達した: \"This suggests a \\\"jigsaw\\\" puzzle: ...recolored by a palette (singletons).\"（@101707）。しかしテストの key は 3x3 で中央が 0 という train にない構成だった。モデルは中央を枠の色 1、ほかの piece は同色の位置という仮定を置き（\"anchor at center, not TL. Good.\" @139231）、15x15 の 9-piece タイリングを手作業で探索している途中で 61k の上限に達した。強制出力は帯状の雑な配置だった。k2（0.21）は 32% 地点で既に \"the four transformed shapes exactly tile a rectangle\" と述べていたが、回転の対応表探しに戻り、やはり中央を 1 と仮定したまま上限に達した。",
+   "quotes": [
+    {
+     "file": "f560132c_0_exp069b_k1.txt",
+     "offset": 101707,
+     "text": "This suggests a \"jigsaw\" puzzle: Input contains pieces (large objects) scattered; output is them assembled into a rectangle, with rotations, and recolored by a palette (singletons)."
+    },
+    {
+     "file": "f560132c_0_exp069b_k1.txt",
+     "offset": 139231,
+     "text": "anchor at center, not TL. Good."
+    },
+    {
+     "file": "f560132c_0_exp069b_k1.txt",
+     "offset": 146425,
+     "text": "Qwen no code execution. We can simulate with logical constraints."
+    },
+    {
+     "file": "f560132c_0_exp069b_k2.txt",
+     "offset": 64436,
+     "text": "In both examples, the four transformed shapes exactly tile a rectangle."
+    }
+   ],
+   "metrics": {
+    "task": "f560132c",
+    "j": 0,
+    "n": 4,
+    "forced": 4,
+    "size_ok": 4,
+    "best": 0.4711111111111111,
+    "in_hw": "30x30",
+    "out_hw": "15x15",
+    "ntrain": 2,
+    "check_rec": false
+   }
+  },
+  {
+   "task": "f931b4a8",
+   "j": 1,
+   "true_rule": "Split the input into four Q x Q quadrants. Output height = number of non-zero cells in the top-left quadrant, output width = number in the top-right quadrant. The bottom-right quadrant is tiled over the output as a foreground layer, and its 0 cells are filled from the bottom-left quadrant stretched to the output size (each BL cell becomes an (H/Q)x(W/Q) block). In the test, Q=2 and the output is 4x4, so the holes take BL[i//2][j//2]: 7773/7737/7678/6787.",
+   "samples_read": [
+    "f931b4a8_1_exp044_k0.txt"
+   ],
+   "failure_type": "rule_ok_test_extension",
+   "secondary": "wrong_rule_committed",
+   "correct_rule_first_pos": 0.76,
+   "phase_split": {
+    "understanding_train": 76,
+    "applying_to_test": 8,
+    "reverifying_test_grid": 12,
+    "other_meta": 4
+   },
+   "wait_count": 34,
+   "facts_use": "cited_helpful",
+   "facts_quote": "@120823 \"It lists three separate objects, not one size3!\" — reading the Ex4 object list let it fix output height = number of non-zero cells in the TL quadrant, not the number of objects.",
+   "lever": "second_sample",
+   "lever_note": "The model's rule, fill = BL[i//Q][j%Q] (BL indexed by the column within the tile), and the true rule, BL stretched to the output size, agree on every train pair; only the test (BL 2x2, output 4x4) tells them apart. No train-based check can resolve this. The model did consider the variant that gives the correct test answer, BL[i//Q][j//Q], at 127434 and 130433, but rejected it because of Ex3 (fill-by-j//Q fails Ex3, while 'stretch BL to the output size' does not). It also mis-evaluated that variant (rows 1 and 3). Submitting that runner-up as the second attempt, or a second sample that prefers it, would most plausibly have scored. program_execution would at least have removed the arithmetic slip.",
+   "lever_confidence": "low",
+   "narrative_ja": "モデルは約 100k（全体の 0.76）で、出力サイズ＝TL / TR 象限の非ゼロ数、BR をタイル、0 は BL で埋めるという枠組みを確立した。facts の Ex4 オブジェクト一覧（120823 'It lists three separate objects, not one size3!'）から、高さが『非ゼロセル数』であることも確かめた。埋め色の添字は BL[i//Q][j%Q] を採ったが、これは訓練の全例と矛盾しない一方で、正解の『BL を出力サイズへ拡大』とはテスト（BL 2x2→4x4）でだけ食い違う。127434 で正解と同じテスト出力になる BL[i//Q][j//Q] を検討したものの、『Could fill = BL[i//Q][j//Q]? Ex3 disproves.』と退けた。130433 の再計算でも行 1・3 を計算し損ね（本来 7737 / 6787）、正しい候補だと気づけなかった。cap には達しておらず、思考は自然に終わり、7373/7777/7878/6767（16 セル中 4 セル誤り）を出力した。",
+   "quotes": [
+    {
+     "file": "f931b4a8_1_exp044_k0.txt",
+     "offset": 101379,
+     "text": "Could be output cell (i,j) uses BR at (i mod Q, j mod Q) and BL at (i div Q, j mod Q)"
+    },
+    {
+     "file": "f931b4a8_1_exp044_k0.txt",
+     "offset": 127434,
+     "text": "Could fill = BL[i//Q][j//Q]? Ex3 disproves."
+    },
+    {
+     "file": "f931b4a8_1_exp044_k0.txt",
+     "offset": 130433,
+     "text": "Row0: BR [7,0,7,0], zero at j1 fill BL0,0=7, j3 fill BL0,1=3 -> [7,7,7,3]"
+    }
+   ],
+   "metrics": {
+    "task": "f931b4a8",
+    "j": 1,
+    "n": 1,
+    "forced": 0,
+    "size_ok": 1,
+    "best": 0.75,
+    "in_hw": "4x4",
+    "out_hw": "4x4",
+    "ntrain": 5,
+    "check_rec": false
+   }
+  }
+ ]
+}

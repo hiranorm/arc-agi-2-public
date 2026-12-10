@@ -1,0 +1,545 @@
+{
+ "s_pub": 2.95,
+ "s_priv": 3.23,
+ "arms": [
+  {
+   "arm": "exp009 hybrid v0",
+   "n": 2,
+   "base": "NVARC 本家 29.72 x5",
+   "n_base": 5,
+   "pub_arm": 29.31,
+   "priv_arm": 24.17,
+   "pub_base": 29.72,
+   "priv_base": 23.5,
+   "d_pub": -0.41,
+   "d_priv": 0.67,
+   "line_pub": 4.94,
+   "line_priv": 5.4,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp014 hybrid v1",
+   "n": 1,
+   "base": "NVARC 本家 29.72 x5",
+   "n_base": 5,
+   "pub_arm": 29.86,
+   "priv_arm": 24.58,
+   "pub_base": 29.72,
+   "priv_base": 23.5,
+   "d_pub": 0.14,
+   "d_priv": 1.08,
+   "line_pub": 6.46,
+   "line_priv": 7.08,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp012 ゲーム単体",
+   "n": 1,
+   "base": "exp007 1 回書き medium",
+   "n_base": 1,
+   "pub_arm": 16.11,
+   "priv_arm": 17.5,
+   "pub_base": 6.11,
+   "priv_base": 9.17,
+   "d_pub": 10.0,
+   "d_priv": 8.33,
+   "line_pub": 8.34,
+   "line_priv": 9.14,
+   "judge": "あった（public のみ・上げた）"
+  },
+  {
+   "arm": "exp017 SGLang ゲーム",
+   "n": 2,
+   "base": "exp012",
+   "n_base": 1,
+   "pub_arm": 16.25,
+   "priv_arm": 18.33,
+   "pub_base": 16.11,
+   "priv_base": 17.5,
+   "d_pub": 0.14,
+   "d_priv": 0.83,
+   "line_pub": 7.23,
+   "line_priv": 7.91,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp024 1 回書き xhigh",
+   "n": 1,
+   "base": "exp007",
+   "n_base": 1,
+   "pub_arm": 14.86,
+   "priv_arm": 15.42,
+   "pub_base": 6.11,
+   "priv_base": 9.17,
+   "d_pub": 8.75,
+   "d_priv": 6.25,
+   "line_pub": 8.34,
+   "line_priv": 9.14,
+   "judge": "あった（public のみ・上げた）"
+  },
+  {
+   "arm": "exp021 直答 xhigh",
+   "n": 1,
+   "base": "exp012 ゲーム",
+   "n_base": 1,
+   "pub_arm": 24.72,
+   "priv_arm": 18.61,
+   "pub_base": 16.11,
+   "priv_base": 17.5,
+   "d_pub": 8.61,
+   "d_priv": 1.11,
+   "line_pub": 8.34,
+   "line_priv": 9.14,
+   "judge": "あった（public のみ・上げた）"
+  },
+  {
+   "arm": "exp037+046 直答 MTP2",
+   "n": 2,
+   "base": "exp021",
+   "n_base": 1,
+   "pub_arm": 25.84,
+   "priv_arm": 21.74,
+   "pub_base": 24.72,
+   "priv_base": 18.61,
+   "d_pub": 1.12,
+   "d_priv": 3.13,
+   "line_pub": 7.23,
+   "line_priv": 7.91,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp042 lbl",
+   "n": 1,
+   "base": "exp037+046",
+   "n_base": 2,
+   "pub_arm": 28.19,
+   "priv_arm": 21.11,
+   "pub_base": 25.84,
+   "priv_base": 21.74,
+   "d_pub": 2.36,
+   "d_priv": -0.63,
+   "line_pub": 7.23,
+   "line_priv": 7.91,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp054 rescue",
+   "n": 1,
+   "base": "exp042",
+   "n_base": 1,
+   "pub_arm": 27.64,
+   "priv_arm": 18.47,
+   "pub_base": 28.19,
+   "priv_base": 21.11,
+   "d_pub": -0.55,
+   "d_priv": -2.64,
+   "line_pub": 8.34,
+   "line_priv": 9.14,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp058 事実のブロック",
+   "n": 1,
+   "base": "exp042+exp054",
+   "n_base": 2,
+   "pub_arm": 35.83,
+   "priv_arm": 29.03,
+   "pub_base": 27.91,
+   "priv_base": 19.79,
+   "d_pub": 7.91,
+   "d_priv": 9.24,
+   "line_pub": 7.23,
+   "line_priv": 7.91,
+   "judge": "あった（上げた）"
+  },
+  {
+   "arm": "exp068 fill x3",
+   "n": 3,
+   "base": "exp058",
+   "n_base": 1,
+   "pub_arm": 40.56,
+   "priv_arm": 30.88,
+   "pub_base": 35.83,
+   "priv_base": 29.03,
+   "d_pub": 4.73,
+   "d_priv": 1.85,
+   "line_pub": 6.81,
+   "line_priv": 7.46,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp071 並び",
+   "n": 1,
+   "base": "exp068 x3 (B)",
+   "n_base": 3,
+   "pub_arm": 39.03,
+   "priv_arm": 37.78,
+   "pub_base": 40.56,
+   "priv_base": 30.88,
+   "d_pub": -1.53,
+   "d_priv": 6.9,
+   "line_pub": 6.81,
+   "line_priv": 7.46,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp088 サーバ設定",
+   "n": 1,
+   "base": "exp068 x3 (B)",
+   "n_base": 3,
+   "pub_arm": 32.36,
+   "priv_arm": 37.22,
+   "pub_base": 40.56,
+   "priv_base": 30.88,
+   "d_pub": -8.2,
+   "d_priv": 6.34,
+   "line_pub": 6.81,
+   "line_priv": 7.46,
+   "judge": "あった（public のみ・下げた）"
+  },
+  {
+   "arm": "exp082 code3",
+   "n": 1,
+   "base": "exp068 x3 (B)",
+   "n_base": 3,
+   "pub_arm": 34.03,
+   "priv_arm": 35.97,
+   "pub_base": 40.56,
+   "priv_base": 30.88,
+   "d_pub": -6.53,
+   "d_priv": 5.09,
+   "line_pub": 6.81,
+   "line_priv": 7.46,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp103 MTP probabilistic",
+   "n": 1,
+   "base": "exp068 x3 (B)",
+   "n_base": 3,
+   "pub_arm": 36.53,
+   "priv_arm": 35.69,
+   "pub_base": 40.56,
+   "priv_base": 30.88,
+   "d_pub": -4.03,
+   "d_priv": 4.81,
+   "line_pub": 6.81,
+   "line_priv": 7.46,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp117 prefetch x2",
+   "n": 2,
+   "base": "exp068 x3 (B)",
+   "n_base": 3,
+   "pub_arm": 37.09,
+   "priv_arm": 32.84,
+   "pub_base": 40.56,
+   "priv_base": 30.88,
+   "d_pub": -3.47,
+   "d_priv": 1.96,
+   "line_pub": 5.39,
+   "line_priv": 5.9,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp127 sft126 LoRA",
+   "n": 1,
+   "base": "exp068 x3 (B)",
+   "n_base": 3,
+   "pub_arm": 44.86,
+   "priv_arm": 37.92,
+   "pub_base": 40.56,
+   "priv_base": 30.88,
+   "d_pub": 4.3,
+   "d_priv": 7.04,
+   "line_pub": 6.81,
+   "line_priv": 7.46,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp130 sft128",
+   "n": 1,
+   "base": "exp068 x3 (B)",
+   "n_base": 3,
+   "pub_arm": 44.44,
+   "priv_arm": 29.31,
+   "pub_base": 40.56,
+   "priv_base": 30.88,
+   "d_pub": 3.88,
+   "d_priv": -1.57,
+   "line_pub": 6.81,
+   "line_priv": 7.46,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp134 sft132",
+   "n": 1,
+   "base": "exp068 x3 (B)",
+   "n_base": 3,
+   "pub_arm": 39.72,
+   "priv_arm": 32.78,
+   "pub_base": 40.56,
+   "priv_base": 30.88,
+   "d_pub": -0.84,
+   "d_priv": 1.9,
+   "line_pub": 6.81,
+   "line_priv": 7.46,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp140 vLLM 0.32 (+sft132)",
+   "n": 1,
+   "base": "exp134",
+   "n_base": 1,
+   "pub_arm": 42.5,
+   "priv_arm": 33.61,
+   "pub_base": 39.72,
+   "priv_base": 32.78,
+   "d_pub": 2.78,
+   "d_priv": 0.83,
+   "line_pub": 8.34,
+   "line_priv": 9.14,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp144 sft138 r32 (+0.32)",
+   "n": 1,
+   "base": "exp140",
+   "n_base": 1,
+   "pub_arm": 35.69,
+   "priv_arm": 37.78,
+   "pub_base": 42.5,
+   "priv_base": 33.61,
+   "d_pub": -6.81,
+   "d_priv": 4.17,
+   "line_pub": 8.34,
+   "line_priv": 9.14,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp155 0.32+sft126+見捨て11.80h",
+   "n": 1,
+   "base": "exp127",
+   "n_base": 1,
+   "pub_arm": 39.31,
+   "priv_arm": 40.14,
+   "pub_base": 44.86,
+   "priv_base": 37.92,
+   "d_pub": -5.55,
+   "d_priv": 2.22,
+   "line_pub": 8.34,
+   "line_priv": 9.14,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp157 v2 焼き込み",
+   "n": 1,
+   "base": "exp127",
+   "n_base": 1,
+   "pub_arm": 50.56,
+   "priv_arm": 40.83,
+   "pub_base": 44.86,
+   "priv_base": 37.92,
+   "d_pub": 5.7,
+   "d_priv": 2.91,
+   "line_pub": 8.34,
+   "line_priv": 9.14,
+   "judge": "区別できない"
+  },
+  {
+   "arm": "exp157 v2 焼き込み（対 exp155）",
+   "n": 1,
+   "base": "exp155",
+   "n_base": 1,
+   "pub_arm": 50.56,
+   "priv_arm": 40.83,
+   "pub_base": 39.31,
+   "priv_base": 40.14,
+   "d_pub": 11.25,
+   "d_priv": 0.69,
+   "line_pub": 8.34,
+   "line_priv": 9.14,
+   "judge": "あった（public のみ・上げた）"
+  },
+  {
+   "arm": "exp161 見捨て +0.1h",
+   "n": 1,
+   "base": "exp157 v2",
+   "n_base": 1,
+   "pub_arm": 40.28,
+   "priv_arm": 46.25,
+   "pub_base": 50.56,
+   "priv_base": 40.83,
+   "d_pub": -10.28,
+   "d_priv": 5.42,
+   "line_pub": 8.34,
+   "line_priv": 9.14,
+   "judge": "あった（public のみ・下げた）"
+  },
+  {
+   "arm": "adapter の経路 8 本（exp127〜161）",
+   "n": 8,
+   "base": "exp068 x3 (B)",
+   "n_base": 3,
+   "pub_arm": 42.17,
+   "priv_arm": 37.33,
+   "pub_base": 40.56,
+   "priv_base": 30.88,
+   "d_pub": 1.61,
+   "d_priv": 6.45,
+   "line_pub": 3.99,
+   "line_priv": 4.37,
+   "judge": "あった（private のみ・上げた）"
+  },
+  {
+   "arm": "exp162 10 位 notebook（late）",
+   "n": 1,
+   "base": "exp157 v2",
+   "n_base": 1,
+   "pub_arm": 79.31,
+   "priv_arm": 89.17,
+   "pub_base": 50.56,
+   "priv_base": 40.83,
+   "d_pub": 28.75,
+   "d_priv": 48.34,
+   "line_pub": 8.34,
+   "line_priv": 9.14,
+   "judge": "あった（上げた）"
+  },
+  {
+   "arm": "exp162 10 位 notebook（late・対 adapter 8 本）",
+   "n": 1,
+   "base": "adapter の経路 8 本",
+   "n_base": 8,
+   "pub_arm": 79.31,
+   "priv_arm": 89.17,
+   "pub_base": 42.17,
+   "priv_base": 37.33,
+   "d_pub": 37.14,
+   "d_priv": 51.84,
+   "line_pub": 6.26,
+   "line_priv": 6.85,
+   "judge": "あった（上げた）"
+  }
+ ],
+ "exp068_derivs": {
+  "deriv_pub": [
+   32.36,
+   34.03,
+   36.53,
+   37.64,
+   36.53,
+   39.03
+  ],
+  "deriv_priv": [
+   37.22,
+   35.97,
+   35.69,
+   31.11,
+   34.58,
+   37.78
+  ],
+  "b068_pub": [
+   41.39,
+   41.67,
+   38.61
+  ],
+  "b068_priv": [
+   30.14,
+   32.22,
+   30.28
+  ],
+  "deriv_mean": [
+   36.02,
+   35.39
+  ],
+  "b068_mean": [
+   40.56,
+   30.88
+  ]
+ },
+ "projection_vs_lb": {
+  "rows": [
+   [
+    "exp012 ゲーム",
+    19.4,
+    16.11,
+    17.5,
+    -3.29
+   ],
+   [
+    "exp007 1 回書き medium",
+    8.9,
+    6.11,
+    9.17,
+    -2.79
+   ],
+   [
+    "exp024 1 回書き xhigh",
+    23.1,
+    14.86,
+    15.42,
+    -8.24
+   ],
+   [
+    "exp021 直答",
+    22.6,
+    24.72,
+    18.61,
+    2.12
+   ]
+  ],
+  "pearson_spearman_pub": [
+   0.832,
+   0.4
+  ],
+  "pearson_spearman_priv": [
+   0.897,
+   0.4
+  ],
+  "mean_lb_minus_proj_pub": -3.05
+ },
+ "h1_vs_lb": {
+  "rows": [
+   [
+    "素（exp068 x3 の平均）",
+    18.25,
+    40.56,
+    30.88
+   ],
+   [
+    "sft126 → exp127",
+    20.58,
+    44.86,
+    37.92
+   ],
+   [
+    "sft128 → exp130",
+    22.0,
+    44.44,
+    29.31
+   ],
+   [
+    "sft132 → exp134",
+    19.5,
+    39.72,
+    32.78
+   ],
+   [
+    "sft138 → exp144（vLLM 0.32）",
+    20.5,
+    35.69,
+    37.78
+   ]
+  ],
+  "pearson_spearman_pub": [
+   0.373,
+   0.5
+  ],
+  "pearson_spearman_priv": [
+   0.049,
+   0.0
+  ]
+ }
+}

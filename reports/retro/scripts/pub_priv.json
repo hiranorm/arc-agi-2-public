@@ -1,0 +1,401 @@
+{
+ "api_check": {
+  "n_api_scored": 66,
+  "n_ledger_scored": 66,
+  "mismatch": [],
+  "only_api": [],
+  "only_ledger": []
+ },
+ "corr": [
+  {
+   "name": "締切内の採点済み全部",
+   "n": 65,
+   "pearson": 0.93,
+   "spearman": 0.818,
+   "mean_pub": 27.41,
+   "mean_priv": 23.49,
+   "mean_priv_minus_pub": -3.93
+  },
+  {
+   "name": "締切内・0/0 を除く",
+   "n": 61,
+   "pearson": 0.892,
+   "spearman": 0.78,
+   "mean_pub": 29.21,
+   "mean_priv": 25.03,
+   "mean_priv_minus_pub": -4.19
+  },
+  {
+   "name": "締切前・〜09-30（公開 notebook の fork の時期）",
+   "n": 29,
+   "pearson": 0.927,
+   "spearman": 0.108,
+   "mean_pub": 25.94,
+   "mean_priv": 21.17,
+   "mean_priv_minus_pub": -4.77
+  },
+  {
+   "name": "締切前・10-01〜（再開後）",
+   "n": 32,
+   "pearson": 0.857,
+   "spearman": 0.817,
+   "mean_pub": 32.18,
+   "mean_priv": 28.52,
+   "mean_priv_minus_pub": -3.66
+  },
+  {
+   "name": "10-11〜（27B 直答の系統: exp021 以降）",
+   "n": 23,
+   "pearson": 0.721,
+   "spearman": 0.553,
+   "mean_pub": 36.66,
+   "mean_priv": 31.93,
+   "mean_priv_minus_pub": -4.73
+  },
+  {
+   "name": "〜09-30 の NVARC 系 fork（public ≥ 24）",
+   "n": 26,
+   "pearson": -0.192,
+   "spearman": -0.238,
+   "mean_pub": 28.32,
+   "mean_priv": 23.27,
+   "mean_priv_minus_pub": -5.05
+  },
+  {
+   "name": "10-26〜（adapter の経路: exp127〜161）",
+   "n": 8,
+   "pearson": -0.031,
+   "spearman": 0.095,
+   "mean_pub": 42.17,
+   "mean_priv": 37.33,
+   "mean_priv_minus_pub": -4.84
+  },
+  {
+   "name": "late を含む全部（0/0 を除く）",
+   "n": 62,
+   "pearson": 0.922,
+   "spearman": 0.791,
+   "mean_pub": 30.02,
+   "mean_priv": 26.06,
+   "mean_priv_minus_pub": -3.96
+  }
+ ],
+ "same_config": {
+  "exp068 x3（同じ version 1）": {
+   "ids": [
+    "57291598",
+    "57376106",
+    "57619018"
+   ],
+   "pub": [
+    41.39,
+    41.67,
+    38.61
+   ],
+   "priv": [
+    30.14,
+    32.22,
+    30.28
+   ],
+   "sd_pub": 1.69,
+   "sd_priv": 1.16,
+   "range_pub": 3.06,
+   "range_priv": 2.08,
+   "pub_argmax_is_priv_argmax": true
+  },
+  "exp017 x2（SGLang ゲーム単体・同じ版）": {
+   "ids": [
+    "56952049",
+    "57015059"
+   ],
+   "pub": [
+    15.0,
+    17.5
+   ],
+   "priv": [
+    14.58,
+    22.08
+   ],
+   "sd_pub": 1.77,
+   "sd_priv": 5.3,
+   "range_pub": 2.5,
+   "range_priv": 7.5,
+   "pub_argmax_is_priv_argmax": true
+  },
+  "exp117 v2 x2（同じ版）": {
+   "ids": [
+    "57543620",
+    "57578412"
+   ],
+   "pub": [
+    37.64,
+    36.53
+   ],
+   "priv": [
+    31.11,
+    34.58
+   ],
+   "sd_pub": 0.78,
+   "sd_priv": 2.45,
+   "range_pub": 1.11,
+   "range_priv": 3.47,
+   "pub_argmax_is_priv_argmax": false
+  },
+  "exp009 hybrid v0 x2（出し直し）": {
+   "ids": [
+    "56835218",
+    "56862787"
+   ],
+   "pub": [
+    30.56,
+    28.06
+   ],
+   "priv": [
+    21.67,
+    26.67
+   ],
+   "sd_pub": 1.77,
+   "sd_priv": 3.54,
+   "range_pub": 2.5,
+   "range_priv": 5.0,
+   "pub_argmax_is_priv_argmax": false
+  },
+  "exp037 / exp046 rerun（同じ物）": {
+   "ids": [
+    "57088597",
+    "57160574"
+   ],
+   "pub": [
+    21.39,
+    30.28
+   ],
+   "priv": [
+    19.17,
+    24.31
+   ],
+   "sd_pub": 6.29,
+   "sd_priv": 3.63,
+   "range_pub": 8.89,
+   "range_priv": 5.14,
+   "pub_argmax_is_priv_argmax": true
+  }
+ },
+ "near_same": {
+  "exp157 v2 / exp161（見捨て +0.1h）": {
+   "ids": [
+    "57861092",
+    "57888294"
+   ],
+   "pub": [
+    50.56,
+    40.28
+   ],
+   "priv": [
+    40.83,
+    46.25
+   ],
+   "sd_pub": 7.27,
+   "sd_priv": 3.83,
+   "range_pub": 10.28,
+   "range_priv": 5.42,
+   "pub_argmax_is_priv_argmax": false
+  }
+ },
+ "pub2972": {
+  "ids": [
+   "52207176",
+   "53969389",
+   "54072858",
+   "54592282",
+   "55069213"
+  ],
+  "pub": [
+   29.72,
+   29.72,
+   29.72,
+   29.72,
+   29.72
+  ],
+  "priv": [
+   22.78,
+   21.53,
+   21.11,
+   27.08,
+   25.0
+  ],
+  "sd_pub": 0.0,
+  "sd_priv": 2.51,
+  "range_pub": 0.0,
+  "range_priv": 5.97,
+  "pub_argmax_is_priv_argmax": false
+ },
+ "pooled_sd_same_config": {
+  "pub": [
+   2.95,
+   6
+  ],
+  "priv": [
+   3.23,
+   6
+  ]
+ },
+ "pooled_sd_same_plus_near": {
+  "pub": [
+   3.87,
+   7
+  ],
+  "priv": [
+   3.32,
+   7
+  ]
+ },
+ "medal_lines": {
+  "GOLD": {
+   "min_score": 78.33,
+   "n": 17,
+   "last_rank": 17
+  },
+  "SILVER": {
+   "min_score": 27.5,
+   "n": 160,
+   "last_rank": 177
+  },
+  "BRONZE": {
+   "min_score": 25.42,
+   "n": 177,
+   "last_rank": 354
+  }
+ },
+ "me": {
+  "PrivateRank": "93",
+  "Medal": "SILVER",
+  "PrivateScore": "40.83",
+  "PrivateSubmissionId": "57861092",
+  "PublicRank": "69",
+  "PublicScore": "50.56",
+  "SubmissionCount": "65"
+ },
+ "n_teams": 3544,
+ "choice": {
+  "public 最大（締切内）": [
+   "57861092",
+   "exp157",
+   50.56,
+   40.83,
+   [
+    92,
+    93
+   ]
+  ],
+  "public 上位 2 本の private の max": [
+   [
+    "57861092",
+    "exp157",
+    50.56,
+    40.83
+   ],
+   [
+    "57646173",
+    "exp127",
+    44.86,
+    37.92
+   ]
+  ],
+  "private 最大（締切内）": [
+   "57888294",
+   "exp161",
+   40.28,
+   46.25,
+   [
+    80,
+    80
+   ]
+  ],
+  "late exp162 の private を仮に入れた場合": [
+   "58015175",
+   79.31,
+   89.17,
+   [
+    3,
+    3
+   ]
+  ]
+ },
+ "top5_priv_in_deadline": [
+  [
+   "57888294",
+   "2026-11-02 00:09",
+   "exp161",
+   40.28,
+   46.25
+  ],
+  [
+   "57861092",
+   "2026-11-01 05:12",
+   "exp157",
+   50.56,
+   40.83
+  ],
+  [
+   "57824214",
+   "2026-10-31 02:38",
+   "exp155",
+   39.31,
+   40.14
+  ],
+  [
+   "57646173",
+   "2026-10-26 00:03",
+   "exp127",
+   44.86,
+   37.92
+  ],
+  [
+   "57790993",
+   "2026-10-30 03:21",
+   "exp144",
+   35.69,
+   37.78
+  ]
+ ],
+ "top5_pub_in_deadline": [
+  [
+   "57861092",
+   "2026-11-01 05:12",
+   "exp157",
+   50.56,
+   40.83
+  ],
+  [
+   "57646173",
+   "2026-10-26 00:03",
+   "exp127",
+   44.86,
+   37.92
+  ],
+  [
+   "57684535",
+   "2026-10-27 01:13",
+   "exp130",
+   44.44,
+   29.31
+  ],
+  [
+   "57755789",
+   "2026-10-29 02:21",
+   "exp140",
+   42.5,
+   33.61
+  ],
+  [
+   "57376106",
+   "2026-10-19 01:11",
+   "exp068",
+   41.67,
+   32.22
+  ]
+ ],
+ "private_best_public_rank_among_own": 7,
+ "n_in_deadline_scored": 65,
+ "n_late_scored": 1
+}

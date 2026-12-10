@@ -1,0 +1,124 @@
+{
+ "mtp_all": {
+  "n": 175,
+  "kaggle_correct": 61,
+  "colab_expected_correct": 62.8,
+  "kaggle_cap1": 78,
+  "colab_expected_cap": 98.9,
+  "kaggle_retry_rows": 0
+ },
+ "mtp_first_key": {
+  "n": 163,
+  "kaggle_correct": 57,
+  "colab_expected_correct": 57.4,
+  "kaggle_cap1": 73,
+  "colab_expected_cap": 91.7,
+  "kaggle_retry_rows": 0
+ },
+ "mtp_later_key": {
+  "n": 12,
+  "kaggle_correct": 4,
+  "colab_expected_correct": 5.4,
+  "kaggle_cap1": 5,
+  "colab_expected_cap": 7.2,
+  "kaggle_retry_rows": 0
+ },
+ "nomtp_all": {
+  "n": 23,
+  "kaggle_correct": 9,
+  "colab_expected_correct": 8.1,
+  "kaggle_cap1": 15,
+  "colab_expected_cap": 14.7,
+  "kaggle_retry_rows": 3
+ },
+ "_by_exp": {
+  "exp021/commit_v1": {
+   "mtp": false,
+   "n": 23,
+   "k_correct": 9,
+   "c_exp": 8.1,
+   "k_cap": 15,
+   "c_cap": 14.7
+  },
+  "exp037/commit_v1": {
+   "mtp": true,
+   "n": 19,
+   "k_correct": 10,
+   "c_exp": 8.6,
+   "k_cap": 10,
+   "c_cap": 10.4
+  },
+  "exp042/commit_v1": {
+   "mtp": true,
+   "n": 20,
+   "k_correct": 7,
+   "c_exp": 9.1,
+   "k_cap": 6,
+   "c_cap": 8.0
+  },
+  "exp046/commit_v2": {
+   "mtp": true,
+   "n": 1,
+   "k_correct": 1,
+   "c_exp": 1.0,
+   "k_cap": 0,
+   "c_cap": 0.0
+  },
+  "exp051/commit_v1": {
+   "mtp": true,
+   "n": 16,
+   "k_correct": 5,
+   "c_exp": 6.3,
+   "k_cap": 8,
+   "c_cap": 8.7
+  },
+  "exp054/commit_v1": {
+   "mtp": true,
+   "n": 15,
+   "k_correct": 5,
+   "c_exp": 6.1,
+   "k_cap": 7,
+   "c_cap": 7.0
+  },
+  "exp058/commit_v1": {
+   "mtp": true,
+   "n": 16,
+   "k_correct": 7,
+   "c_exp": 3.9,
+   "k_cap": 10,
+   "c_cap": 10.5
+  },
+  "exp065/commit_v1": {
+   "mtp": true,
+   "n": 19,
+   "k_correct": 6,
+   "c_exp": 7.2,
+   "k_cap": 9,
+   "c_cap": 9.8
+  },
+  "exp068/commit_v1": {
+   "mtp": true,
+   "n": 17,
+   "k_correct": 5,
+   "c_exp": 3.9,
+   "k_cap": 10,
+   "c_cap": 11.5
+  },
+  "exp078/commit_v1": {
+   "mtp": true,
+   "n": 24,
+   "k_correct": 9,
+   "c_exp": 9.5,
+   "k_cap": 7,
+   "c_cap": 14.2
+  },
+  "exp082/commit_v1": {
+   "mtp": true,
+   "n": 28,
+   "k_correct": 6,
+   "c_exp": 7.3,
+   "k_cap": 11,
+   "c_cap": 18.7
+  }
+ }
+}

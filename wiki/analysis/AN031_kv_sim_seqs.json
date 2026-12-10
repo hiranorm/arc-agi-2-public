@@ -1,0 +1,67 @@
+{
+ "cur_21": {
+  "delta_mean": 0.0,
+  "delta_min": 0.0,
+  "delta_max": 0.0,
+  "kv_bound": 0.11,
+  "preempt": 57,
+  "r0": 0.742
+ },
+ "cap107_21": {
+  "delta_mean": 1.18,
+  "delta_min": 0.91,
+  "delta_max": 1.39,
+  "kv_bound": 0.038,
+  "preempt": 21,
+  "r0": 0.773
+ },
+ "cap107_22": {
+  "delta_mean": 1.81,
+  "delta_min": 1.61,
+  "delta_max": 2.0,
+  "kv_bound": 0.081,
+  "preempt": 44,
+  "r0": 0.779
+ },
+ "cap107_23": {
+  "delta_mean": 2.13,
+  "delta_min": 1.83,
+  "delta_max": 2.43,
+  "kv_bound": 0.139,
+  "preempt": 77,
+  "r0": 0.784
+ },
+ "cap107_24": {
+  "delta_mean": 1.94,
+  "delta_min": 1.59,
+  "delta_max": 2.27,
+  "kv_bound": 0.21,
+  "preempt": 121,
+  "r0": 0.779
+ },
+ "cap107_26": {
+  "delta_mean": 0.82,
+  "delta_min": 0.59,
+  "delta_max": 1.08,
+  "kv_bound": 0.369,
+  "preempt": 221,
+  "r0": 0.743
+ },
+ "_seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "_params": {
+  "worlds": 12,
+  "runs": 3,
+  "kv_cap": 1194372,
+  "o_req": 9400,
+  "re": 0.35,
+  "dt": 15.0,
+  "V21": 18.7,
+  "p_forced_ok": 0.09
+ }
+}

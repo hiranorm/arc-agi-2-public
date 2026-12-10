@@ -1,0 +1,101 @@
+{
+ "base_stop9.0": {
+  "r0_done": 195.572,
+  "keys": 341.975,
+  "r1_done": 0.0,
+  "abandoned": 0.0,
+  "idle_slot_h_after_stop": 34.852,
+  "t2_started": 0.0,
+  "t2_done": 0.0,
+  "last_end_h": 9.953,
+  "score_mean_w": 23.445,
+  "score_sd_within_w": 2.017,
+  "r0_unstarted_p10_p90": [
+   130,
+   162
+  ],
+  "delta_vs_base_mean": 0.0
+ },
+ "turn2_stop9.0": {
+  "r0_done": 195.392,
+  "keys": 341.975,
+  "r1_done": 80.589,
+  "abandoned": 3.95,
+  "idle_slot_h_after_stop": 0.649,
+  "t2_started": 84.059,
+  "t2_done": 80.589,
+  "last_end_h": 11.15,
+  "score_mean_w": 25.171,
+  "score_sd_within_w": 2.19,
+  "r0_unstarted_p10_p90": [
+   131,
+   161
+  ],
+  "delta_vs_base_mean": 1.726
+ },
+ "base_stop10.0": {
+  "r0_done": 211.956,
+  "keys": 341.975,
+  "r1_done": 0.0,
+  "abandoned": 1.014,
+  "idle_slot_h_after_stop": 12.871,
+  "t2_started": 0.0,
+  "t2_done": 0.0,
+  "last_end_h": 11.012,
+  "score_mean_w": 24.897,
+  "score_sd_within_w": 2.046,
+  "r0_unstarted_p10_p90": [
+   115,
+   145
+  ],
+  "delta_vs_base_mean": 1.452
+ },
+ "fill_stop9.0": {
+  "r0_done": 225.553,
+  "keys": 341.975,
+  "r1_done": 0.0,
+  "abandoned": 0.092,
+  "idle_slot_h_after_stop": 2.5,
+  "t2_started": 0.0,
+  "t2_done": 0.0,
+  "last_end_h": 11.085,
+  "score_mean_w": 25.289,
+  "score_sd_within_w": 2.194,
+  "r0_unstarted_p10_p90": [
+   101,
+   133
+  ],
+  "delta_vs_base_mean": 1.844
+ },
+ "fill_turn2_stop9.0": {
+  "r0_done": 225.594,
+  "keys": 341.975,
+  "r1_done": 6.937,
+  "abandoned": 0.663,
+  "idle_slot_h_after_stop": 0.738,
+  "t2_started": 7.007,
+  "t2_done": 6.937,
+  "last_end_h": 11.133,
+  "score_mean_w": 25.367,
+  "score_sd_within_w": 2.116,
+  "r0_unstarted_p10_p90": [
+   101,
+   132
+  ],
+  "delta_vs_base_mean": 1.922
+ },
+ "_params": {
+  "worlds": 40,
+  "runs": 30,
+  "node_sd": 0.05,
+  "V21": 15.0,
+  "prefill": 1400.0,
+  "p_forced_ok": 0.095,
+  "P_T2": {
+   "1": 0.087,
+   "0": 0.125
+  },
+  "cap_p": null,
+  "t2_tokens_mean": 15473
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "cur_21": {
+  "score": 29.8264,
+  "kv_bound_frac": 0.0451,
+  "preempts": 24.9722,
+  "stall_h": 0.5503,
+  "r0_frac": 0.8109,
+  "gen_Mtok": 15.3679,
+  "delta_vs_cur": 0.0,
+  "delta_se": 0.0
+ },
+ "min12288": {
+  "score": 29.8495,
+  "kv_bound_frac": 0.0452,
+  "preempts": 25.0,
+  "stall_h": 0.5533,
+  "r0_frac": 0.8129,
+  "gen_Mtok": 15.3829,
+  "delta_vs_cur": 0.02,
+  "delta_se": 0.02
+ },
+ "min8192": {
+  "score": 29.8611,
+  "kv_bound_frac": 0.0453,
+  "preempts": 25.0556,
+  "stall_h": 0.557,
+  "r0_frac": 0.8163,
+  "gen_Mtok": 15.396,
+  "delta_vs_cur": 0.03,
+  "delta_se": 0.03
+ },
+ "min4096": {
+  "score": 29.9653,
+  "kv_bound_frac": 0.0454,
+  "preempts": 25.1389,
+  "stall_h": 0.561,
+  "r0_frac": 0.8198,
+  "gen_Mtok": 15.4038,
+  "delta_vs_cur": 0.14,
+  "delta_se": 0.06
+ },
+ "mult0.85": {
+  "score": 29.6181,
+  "kv_bound_frac": 0.0441,
+  "preempts": 24.3611,
+  "stall_h": 0.5464,
+  "r0_frac": 0.813,
+  "gen_Mtok": 15.2692,
+  "delta_vs_cur": -0.21,
+  "delta_se": 0.1
+ },
+ "mult1.15": {
+  "score": 29.8727,
+  "kv_bound_frac": 0.0453,
+  "preempts": 25.0,
+  "stall_h": 0.5517,
+  "r0_frac": 0.8021,
+  "gen_Mtok": 15.4184,
+  "delta_vs_cur": 0.05,
+  "delta_se": 0.1
+ },
+ "mult1.3": {
+  "score": 29.7801,
+  "kv_bound_frac": 0.0453,
+  "preempts": 25.1111,
+  "stall_h": 0.5529,
+  "r0_frac": 0.7901,
+  "gen_Mtok": 15.4331,
+  "delta_vs_cur": -0.05,
+  "delta_se": 0.11
+ },
+ "min8192_mult1.15": {
+  "score": 29.838,
+  "kv_bound_frac": 0.0456,
+  "preempts": 25.25,
+  "stall_h": 0.5581,
+  "r0_frac": 0.8037,
+  "gen_Mtok": 15.4381,
+  "delta_vs_cur": 0.01,
+  "delta_se": 0.11
+ },
+ "stop8.0": {
+  "score": 29.8264,
+  "kv_bound_frac": 0.0451,
+  "preempts": 24.9722,
+  "stall_h": 0.5503,
+  "r0_frac": 0.8109,
+  "gen_Mtok": 15.3679,
+  "delta_vs_cur": 0.0,
+  "delta_se": 0.0
+ },
+ "stop10.0": {
+  "score": 29.8264,
+  "kv_bound_frac": 0.0451,
+  "preempts": 24.9722,
+  "stall_h": 0.5503,
+  "r0_frac": 0.8109,
+  "gen_Mtok": 15.3679,
+  "delta_vs_cur": 0.0,
+  "delta_se": 0.0
+ },
+ "_params": {
+  "worlds": 12,
+  "runs": 3,
+  "kv_cap": 1194372,
+  "o_req": 9400,
+  "re": 0.35,
+  "dt": 15.0,
+  "V21": 18.7,
+  "p_forced_ok": 0.09
+ }
+}

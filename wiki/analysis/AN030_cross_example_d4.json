@@ -1,0 +1,2978 @@
+{
+ "evaluation": {
+  "tasks": {
+   "269e22fb": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot180"
+     ],
+     [
+      0,
+      2,
+      "rot270+perm"
+     ],
+     [
+      0,
+      3,
+      "rot0+flipLR"
+     ],
+     [
+      0,
+      4,
+      "rot270"
+     ],
+     [
+      1,
+      2,
+      "rot90+perm"
+     ],
+     [
+      1,
+      3,
+      "rot180+flipLR"
+     ],
+     [
+      1,
+      4,
+      "rot90"
+     ],
+     [
+      2,
+      3,
+      "rot90+flipLR+perm"
+     ],
+     [
+      2,
+      4,
+      "rot0+perm"
+     ],
+     [
+      3,
+      4,
+      "rot90+flipLR"
+     ]
+    ],
+    "n_train": 5,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot90+perm"
+      ],
+      [
+       1,
+       "rot270+perm"
+      ],
+      [
+       2,
+       "rot180+perm"
+      ],
+      [
+       3,
+       "rot270+flipLR+perm"
+      ],
+      [
+       4,
+       "rot180+perm"
+      ]
+     ],
+     [
+      [
+       0,
+       "rot270+flipLR+perm"
+      ],
+      [
+       1,
+       "rot90+flipLR+perm"
+      ],
+      [
+       2,
+       "rot0+flipLR+perm"
+      ],
+      [
+       3,
+       "rot90+perm"
+      ],
+      [
+       4,
+       "rot0+flipLR+perm"
+      ]
+     ]
+    ]
+   }
+  },
+  "n_tasks": 120,
+  "train_outs_d4_related": 1,
+  "test_keys_from_train_out": 2,
+  "test_keys": 172
+ },
+ "training": {
+  "tasks": {
+   "00576224": {
+    "train_out_pairs": [],
+    "n_train": 2,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "05269061": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot180"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "0d3d703e": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      0,
+      3,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      3,
+      "rot0+perm"
+     ],
+     [
+      2,
+      3,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ],
+      [
+       3,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "11852cab": {
+    "train_out_pairs": [],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       1,
+       "rot90+flipLR+perm"
+      ]
+     ]
+    ]
+   },
+   "17cae0c1": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      0,
+      3,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      3,
+      "rot0+perm"
+     ],
+     [
+      2,
+      3,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ],
+      [
+       3,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "19bb5feb": {
+    "train_out_pairs": [
+     [
+      0,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "1a2e2828": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      0,
+      3,
+      "rot0+perm"
+     ],
+     [
+      0,
+      4,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      3,
+      "rot0+perm"
+     ],
+     [
+      1,
+      4,
+      "rot0+perm"
+     ],
+     [
+      2,
+      3,
+      "rot0+perm"
+     ],
+     [
+      2,
+      4,
+      "rot0"
+     ],
+     [
+      3,
+      4,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 5,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ],
+      [
+       3,
+       "rot0+perm"
+      ],
+      [
+       4,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "1b2d62fb": {
+    "train_out_pairs": [
+     [
+      3,
+      4,
+      "rot0"
+     ]
+    ],
+    "n_train": 5,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "1bfc4729": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 2,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "1fad071e": {
+    "train_out_pairs": [
+     [
+      0,
+      2,
+      "rot0"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       1,
+       "rot0+flipLR+perm"
+      ]
+     ]
+    ]
+   },
+   "239be575": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0"
+     ],
+     [
+      0,
+      3,
+      "rot0+perm"
+     ],
+     [
+      0,
+      4,
+      "rot0+perm"
+     ],
+     [
+      0,
+      5,
+      "rot0"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      3,
+      "rot0"
+     ],
+     [
+      1,
+      4,
+      "rot0"
+     ],
+     [
+      1,
+      5,
+      "rot0+perm"
+     ],
+     [
+      2,
+      3,
+      "rot0+perm"
+     ],
+     [
+      2,
+      4,
+      "rot0+perm"
+     ],
+     [
+      2,
+      5,
+      "rot0"
+     ],
+     [
+      3,
+      4,
+      "rot0"
+     ],
+     [
+      3,
+      5,
+      "rot0+perm"
+     ],
+     [
+      4,
+      5,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 6,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0"
+      ],
+      [
+       3,
+       "rot0+perm"
+      ],
+      [
+       4,
+       "rot0+perm"
+      ],
+      [
+       5,
+       "rot0"
+      ]
+     ],
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ],
+      [
+       3,
+       "rot0"
+      ],
+      [
+       4,
+       "rot0"
+      ],
+      [
+       5,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "23b5c85d": {
+    "train_out_pairs": [
+     [
+      1,
+      2,
+      "rot90+perm"
+     ]
+    ],
+    "n_train": 5,
+    "test_from_train_out": [
+     [
+      [
+       4,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "25d8a9c8": {
+    "train_out_pairs": [
+     [
+      0,
+      2,
+      "rot180+perm"
+     ],
+     [
+      0,
+      3,
+      "rot0+perm"
+     ],
+     [
+      2,
+      3,
+      "rot180"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     [
+      [
+       1,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "25ff71a9": {
+    "train_out_pairs": [
+     [
+      0,
+      2,
+      "rot90+perm"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     [],
+     []
+    ]
+   },
+   "27a28665": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      0,
+      3,
+      "rot0+perm"
+     ],
+     [
+      0,
+      4,
+      "rot0+perm"
+     ],
+     [
+      0,
+      5,
+      "rot0+perm"
+     ],
+     [
+      0,
+      6,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      3,
+      "rot0+perm"
+     ],
+     [
+      1,
+      4,
+      "rot0+perm"
+     ],
+     [
+      1,
+      5,
+      "rot0+perm"
+     ],
+     [
+      1,
+      6,
+      "rot0+perm"
+     ],
+     [
+      2,
+      3,
+      "rot0+perm"
+     ],
+     [
+      2,
+      4,
+      "rot0+perm"
+     ],
+     [
+      2,
+      5,
+      "rot0+perm"
+     ],
+     [
+      2,
+      6,
+      "rot0+perm"
+     ],
+     [
+      3,
+      4,
+      "rot0"
+     ],
+     [
+      3,
+      5,
+      "rot0+perm"
+     ],
+     [
+      3,
+      6,
+      "rot0+perm"
+     ],
+     [
+      4,
+      5,
+      "rot0+perm"
+     ],
+     [
+      4,
+      6,
+      "rot0+perm"
+     ],
+     [
+      5,
+      6,
+      "rot0"
+     ]
+    ],
+    "n_train": 7,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ],
+      [
+       3,
+       "rot0+perm"
+      ],
+      [
+       4,
+       "rot0+perm"
+      ],
+      [
+       5,
+       "rot0"
+      ],
+      [
+       6,
+       "rot0"
+      ]
+     ],
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0"
+      ],
+      [
+       3,
+       "rot0+perm"
+      ],
+      [
+       4,
+       "rot0+perm"
+      ],
+      [
+       5,
+       "rot0+perm"
+      ],
+      [
+       6,
+       "rot0+perm"
+      ]
+     ],
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ],
+      [
+       3,
+       "rot0"
+      ],
+      [
+       4,
+       "rot0"
+      ],
+      [
+       5,
+       "rot0+perm"
+      ],
+      [
+       6,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "29623171": {
+    "train_out_pairs": [
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot270+perm"
+      ]
+     ]
+    ]
+   },
+   "29c11459": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot180+perm"
+     ]
+    ],
+    "n_train": 2,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "3194b014": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "31aa019c": {
+    "train_out_pairs": [
+     [
+      1,
+      2,
+      "rot270+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "358ba94e": {
+    "train_out_pairs": [],
+    "n_train": 4,
+    "test_from_train_out": [
+     [
+      [
+       1,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "3979b1a8": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 2,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "3b4c2228": {
+    "train_out_pairs": [
+     [
+      0,
+      2,
+      "rot0"
+     ],
+     [
+      1,
+      4,
+      "rot0"
+     ]
+    ],
+    "n_train": 5,
+    "test_from_train_out": [
+     [
+      [
+       3,
+       "rot0"
+      ]
+     ],
+     [
+      [
+       1,
+       "rot0"
+      ],
+      [
+       4,
+       "rot0"
+      ]
+     ]
+    ]
+   },
+   "445eab21": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "44f52bb0": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      0,
+      3,
+      "rot0+perm"
+     ],
+     [
+      0,
+      4,
+      "rot0"
+     ],
+     [
+      0,
+      5,
+      "rot0"
+     ],
+     [
+      1,
+      2,
+      "rot0"
+     ],
+     [
+      1,
+      3,
+      "rot0"
+     ],
+     [
+      1,
+      4,
+      "rot0+perm"
+     ],
+     [
+      1,
+      5,
+      "rot0+perm"
+     ],
+     [
+      2,
+      3,
+      "rot0"
+     ],
+     [
+      2,
+      4,
+      "rot0+perm"
+     ],
+     [
+      2,
+      5,
+      "rot0+perm"
+     ],
+     [
+      3,
+      4,
+      "rot0+perm"
+     ],
+     [
+      3,
+      5,
+      "rot0+perm"
+     ],
+     [
+      4,
+      5,
+      "rot0"
+     ]
+    ],
+    "n_train": 6,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0"
+      ],
+      [
+       2,
+       "rot0"
+      ],
+      [
+       3,
+       "rot0"
+      ],
+      [
+       4,
+       "rot0+perm"
+      ],
+      [
+       5,
+       "rot0+perm"
+      ]
+     ],
+     [
+      [
+       0,
+       "rot0"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ],
+      [
+       3,
+       "rot0+perm"
+      ],
+      [
+       4,
+       "rot0"
+      ],
+      [
+       5,
+       "rot0"
+      ]
+     ]
+    ]
+   },
+   "4522001f": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot180"
+     ]
+    ],
+    "n_train": 2,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot180+flipLR"
+      ],
+      [
+       1,
+       "rot0+flipLR"
+      ]
+     ]
+    ]
+   },
+   "48d8fb45": {
+    "train_out_pairs": [],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       2,
+       "rot180+flipLR+perm"
+      ]
+     ]
+    ]
+   },
+   "4be741c5": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot90+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       2,
+       "rot90+perm"
+      ]
+     ]
+    ]
+   },
+   "4cd1b7b2": {
+    "train_out_pairs": [
+     [
+      1,
+      2,
+      "rot0+flipLR+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "54d9e175": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "5582e5ca": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "5783df64": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "6350f1f4": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot90+perm"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "642d658d": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "652646ff": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "668eec9a": {
+    "train_out_pairs": [
+     [
+      0,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "66e6c45b": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 2,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "6773b310": {
+    "train_out_pairs": [
+     [
+      0,
+      3,
+      "rot270"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "68bc2e87": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      2,
+      3,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "6e02f1e3": {
+    "train_out_pairs": [
+     [
+      0,
+      2,
+      "rot0"
+     ],
+     [
+      1,
+      3,
+      "rot0+flipLR"
+     ],
+     [
+      1,
+      4,
+      "rot0+flipLR"
+     ],
+     [
+      3,
+      4,
+      "rot0"
+     ]
+    ],
+    "n_train": 5,
+    "test_from_train_out": [
+     [
+      [
+       1,
+       "rot0"
+      ],
+      [
+       3,
+       "rot0+flipLR"
+      ],
+      [
+       4,
+       "rot0+flipLR"
+      ]
+     ]
+    ]
+   },
+   "746b3537": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot90+perm"
+     ],
+     [
+      2,
+      3,
+      "rot90+perm"
+     ]
+    ],
+    "n_train": 5,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "794b24be": {
+    "train_out_pairs": [
+     [
+      0,
+      3,
+      "rot0"
+     ],
+     [
+      0,
+      4,
+      "rot0"
+     ],
+     [
+      1,
+      5,
+      "rot0"
+     ],
+     [
+      2,
+      6,
+      "rot0"
+     ],
+     [
+      2,
+      7,
+      "rot0"
+     ],
+     [
+      3,
+      4,
+      "rot0"
+     ],
+     [
+      6,
+      7,
+      "rot0"
+     ],
+     [
+      8,
+      9,
+      "rot0"
+     ]
+    ],
+    "n_train": 10,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0"
+      ],
+      [
+       3,
+       "rot0"
+      ],
+      [
+       4,
+       "rot0"
+      ]
+     ],
+     [
+      [
+       2,
+       "rot0"
+      ],
+      [
+       6,
+       "rot0"
+      ],
+      [
+       7,
+       "rot0"
+      ]
+     ]
+    ]
+   },
+   "833966f4": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 2,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "8597cfd7": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0"
+     ],
+     [
+      0,
+      2,
+      "rot0"
+     ],
+     [
+      0,
+      3,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0"
+     ],
+     [
+      1,
+      3,
+      "rot0+perm"
+     ],
+     [
+      2,
+      3,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ],
+      [
+       3,
+       "rot0"
+      ]
+     ]
+    ]
+   },
+   "87ab05b8": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+flipLR"
+     ],
+     [
+      0,
+      2,
+      "rot0"
+     ],
+     [
+      1,
+      2,
+      "rot0+flipLR"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot180"
+      ],
+      [
+       1,
+       "rot90"
+      ],
+      [
+       2,
+       "rot180"
+      ]
+     ]
+    ]
+   },
+   "88a62173": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot90+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "8d5021e8": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "9110e3c5": {
+    "train_out_pairs": [
+     [
+      0,
+      6,
+      "rot0"
+     ],
+     [
+      1,
+      4,
+      "rot0"
+     ],
+     [
+      2,
+      3,
+      "rot0"
+     ],
+     [
+      2,
+      5,
+      "rot0"
+     ],
+     [
+      3,
+      5,
+      "rot0"
+     ]
+    ],
+    "n_train": 7,
+    "test_from_train_out": [
+     [
+      [
+       1,
+       "rot0"
+      ],
+      [
+       4,
+       "rot0"
+      ]
+     ],
+     [
+      [
+       0,
+       "rot0"
+      ],
+      [
+       6,
+       "rot0"
+      ]
+     ]
+    ]
+   },
+   "93b581b8": {
+    "train_out_pairs": [
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "94414823": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot270+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+flipLR+perm"
+     ],
+     [
+      1,
+      2,
+      "rot90+flipLR+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot90+perm"
+      ],
+      [
+       1,
+       "rot180+perm"
+      ],
+      [
+       2,
+       "rot270+perm"
+      ]
+     ]
+    ]
+   },
+   "992798f6": {
+    "train_out_pairs": [],
+    "n_train": 4,
+    "test_from_train_out": [
+     [
+      [
+       2,
+       "rot0+flipLR"
+      ]
+     ]
+    ]
+   },
+   "995c5fa3": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      3,
+      "rot0+perm"
+     ],
+     [
+      1,
+      3,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       3,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "996ec1f3": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "9ba4a9aa": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "a416fc5b": {
+    "train_out_pairs": [],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot270"
+      ]
+     ]
+    ]
+   },
+   "a61ba2ce": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 2,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "a680ac02": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot90+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       2,
+       "rot90+perm"
+      ]
+     ]
+    ]
+   },
+   "a6953f00": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "a85d4709": {
+    "train_out_pairs": [
+     [
+      0,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     [
+      [
+       3,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "a9f96cdd": {
+    "train_out_pairs": [
+     [
+      2,
+      3,
+      "rot0+flipLR+perm"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "af24b4cc": {
+    "train_out_pairs": [
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "b0c4d837": {
+    "train_out_pairs": [
+     [
+      0,
+      5,
+      "rot0"
+     ],
+     [
+      2,
+      4,
+      "rot0"
+     ]
+    ],
+    "n_train": 6,
+    "test_from_train_out": [
+     [
+      [
+       3,
+       "rot0"
+      ]
+     ]
+    ]
+   },
+   "b1fc8b8e": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0"
+     ],
+     [
+      2,
+      3,
+      "rot0"
+     ],
+     [
+      2,
+      4,
+      "rot0"
+     ],
+     [
+      3,
+      4,
+      "rot0"
+     ]
+    ],
+    "n_train": 5,
+    "test_from_train_out": [
+     [
+      [
+       2,
+       "rot0"
+      ],
+      [
+       3,
+       "rot0"
+      ],
+      [
+       4,
+       "rot0"
+      ]
+     ],
+     [
+      [
+       0,
+       "rot0"
+      ],
+      [
+       1,
+       "rot0"
+      ]
+     ]
+    ]
+   },
+   "b5bb5719": {
+    "train_out_pairs": [
+     [
+      0,
+      3,
+      "rot0+perm"
+     ],
+     [
+      1,
+      5,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 7,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "b9b7f026": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "ba26e723": {
+    "train_out_pairs": [
+     [
+      1,
+      2,
+      "rot180+flipLR"
+     ]
+    ],
+    "n_train": 5,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "bbb1b8b6": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      3,
+      6,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 7,
+    "test_from_train_out": [
+     [],
+     []
+    ]
+   },
+   "bda2d7a6": {
+    "train_out_pairs": [
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ]
+     ],
+     [
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "bdad9b1f": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot180"
+     ]
+    ],
+    "n_train": 2,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot270+perm"
+      ],
+      [
+       1,
+       "rot90+perm"
+      ]
+     ]
+    ]
+   },
+   "be03b35f": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+flipLR"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot180"
+      ],
+      [
+       1,
+       "rot90"
+      ]
+     ]
+    ]
+   },
+   "bf699163": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 2,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "c8b7cc0f": {
+    "train_out_pairs": [
+     [
+      0,
+      2,
+      "rot180+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot180+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "c920a713": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "ca8de6ea": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "cbded52d": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot270+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "d10ecb37": {
+    "train_out_pairs": [
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "d13f3404": {
+    "train_out_pairs": [
+     [
+      0,
+      2,
+      "rot90+flipLR+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "d4469b4b": {
+    "train_out_pairs": [
+     [
+      0,
+      3,
+      "rot0"
+     ],
+     [
+      1,
+      5,
+      "rot0"
+     ],
+     [
+      1,
+      6,
+      "rot0"
+     ],
+     [
+      2,
+      4,
+      "rot0"
+     ],
+     [
+      5,
+      6,
+      "rot0"
+     ]
+    ],
+    "n_train": 7,
+    "test_from_train_out": [
+     [
+      [
+       2,
+       "rot0"
+      ],
+      [
+       4,
+       "rot0"
+      ]
+     ],
+     [
+      [
+       0,
+       "rot0"
+      ],
+      [
+       3,
+       "rot0"
+      ]
+     ]
+    ]
+   },
+   "d4b1c2b1": {
+    "train_out_pairs": [
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 7,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "d5c634a2": {
+    "train_out_pairs": [],
+    "n_train": 7,
+    "test_from_train_out": [
+     [],
+     [
+      [
+       6,
+       "rot0"
+      ]
+     ]
+    ]
+   },
+   "d89b689b": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "d9fac9be": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      0,
+      3,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0"
+     ],
+     [
+      1,
+      3,
+      "rot0+perm"
+     ],
+     [
+      2,
+      3,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ],
+      [
+       3,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "dc433765": {
+    "train_out_pairs": [
+     [
+      2,
+      6,
+      "rot0+flipLR"
+     ]
+    ],
+    "n_train": 7,
+    "test_from_train_out": [
+     [
+      [
+       2,
+       "rot90"
+      ],
+      [
+       6,
+       "rot180"
+      ]
+     ],
+     []
+    ]
+   },
+   "de1cd16c": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      0,
+      3,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      3,
+      "rot0+perm"
+     ],
+     [
+      2,
+      3,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ],
+      [
+       3,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "e133d23d": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot90+flipLR"
+     ]
+    ],
+    "n_train": 5,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "e7a25a18": {
+    "train_out_pairs": [],
+    "n_train": 2,
+    "test_from_train_out": [
+     [
+      [
+       1,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "e872b94a": {
+    "train_out_pairs": [],
+    "n_train": 4,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0"
+      ]
+     ]
+    ]
+   },
+   "e9afcf9a": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 2,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "ed74f2f2": {
+    "train_out_pairs": [],
+    "n_train": 6,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot180+flipLR+perm"
+      ]
+     ]
+    ]
+   },
+   "f3e62deb": {
+    "train_out_pairs": [
+     [
+      0,
+      3,
+      "rot180+perm"
+     ],
+     [
+      0,
+      4,
+      "rot270+flipLR+perm"
+     ],
+     [
+      1,
+      2,
+      "rot270+flipLR+perm"
+     ],
+     [
+      1,
+      5,
+      "rot90+perm"
+     ],
+     [
+      2,
+      5,
+      "rot180+flipLR"
+     ],
+     [
+      3,
+      4,
+      "rot90+flipLR+perm"
+     ]
+    ],
+    "n_train": 6,
+    "test_from_train_out": [
+     [
+      [
+       1,
+       "rot270+perm"
+      ],
+      [
+       2,
+       "rot0+flipLR+perm"
+      ],
+      [
+       5,
+       "rot180+perm"
+      ]
+     ],
+     [
+      [
+       0,
+       "rot180+flipLR+perm"
+      ],
+      [
+       3,
+       "rot0+flipLR"
+      ],
+      [
+       4,
+       "rot90+perm"
+      ]
+     ]
+    ]
+   },
+   "f8b3ba0a": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      0,
+      3,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      3,
+      "rot0+perm"
+     ],
+     [
+      2,
+      3,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ],
+      [
+       3,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "f8ff0b80": {
+    "train_out_pairs": [
+     [
+      0,
+      1,
+      "rot0+perm"
+     ],
+     [
+      0,
+      2,
+      "rot0+perm"
+     ],
+     [
+      1,
+      2,
+      "rot0+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     [
+      [
+       0,
+       "rot0+perm"
+      ],
+      [
+       1,
+       "rot0+perm"
+      ],
+      [
+       2,
+       "rot0+perm"
+      ]
+     ]
+    ]
+   },
+   "f9012d9b": {
+    "train_out_pairs": [
+     [
+      1,
+      2,
+      "rot0+flipLR+perm"
+     ]
+    ],
+    "n_train": 3,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "fd02da9e": {
+    "train_out_pairs": [
+     [
+      0,
+      2,
+      "rot0+flipLR+perm"
+     ],
+     [
+      1,
+      3,
+      "rot0+flipLR+perm"
+     ]
+    ],
+    "n_train": 4,
+    "test_from_train_out": [
+     []
+    ]
+   },
+   "ff28f65a": {
+    "train_out_pairs": [
+     [
+      0,
+      4,
+      "rot0"
+     ],
+     [
+      2,
+      6,
+      "rot0"
+     ],
+     [
+      3,
+      7,
+      "rot0"
+     ]
+    ],
+    "n_train": 8,
+    "test_from_train_out": [
+     [
+      [
+       2,
+       "rot0"
+      ],
+      [
+       6,
+       "rot0"
+      ]
+     ],
+     [
+      [
+       5,
+       "rot0"
+      ]
+     ],
+     [
+      [
+       1,
+       "rot0"
+      ]
+     ]
+    ]
+   }
+  },
+  "n_tasks": 1000,
+  "train_outs_d4_related": 84,
+  "test_keys_from_train_out": 82,
+  "test_keys": 1076
+ }
+}

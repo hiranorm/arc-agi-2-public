@@ -1,0 +1,76 @@
+{
+ "material": {
+  "keys": 46,
+  "samples": 184,
+  "p_forced_ok": 0.09,
+  "mean_tok": 51720
+ },
+ "order": {
+  "pt": {
+   "score": 28.99,
+   "delta_vs_pt": 0.0,
+   "delta_sd_worlds": 0.0,
+   "r0_done_frac": 0.79,
+   "keys_with_2plus_frac": 0.0
+  },
+  "in_test": {
+   "score": 38.49,
+   "delta_vs_pt": 9.51,
+   "delta_sd_worlds": 2.75,
+   "r0_done_frac": 0.815,
+   "keys_with_2plus_frac": 0.0
+  }
+ },
+ "speed": {
+  "1.0": {
+   "score": 28.99,
+   "delta_vs_pt": 0.0,
+   "delta_sd_worlds": 0.0,
+   "r0_done_frac": 0.79,
+   "keys_with_2plus_frac": 0.0
+  },
+  "1.5": {
+   "score": 42.24,
+   "delta_vs_pt": 0.0,
+   "delta_sd_worlds": 0.0,
+   "r0_done_frac": 0.999,
+   "keys_with_2plus_frac": 0.145
+  },
+  "2.0": {
+   "score": 46.55,
+   "delta_vs_pt": 0.0,
+   "delta_sd_worlds": 0.0,
+   "r0_done_frac": 1.0,
+   "keys_with_2plus_frac": 0.492
+  },
+  "3.0": {
+   "score": 51.91,
+   "delta_vs_pt": 0.0,
+   "delta_sd_worlds": 0.0,
+   "r0_done_frac": 1.0,
+   "keys_with_2plus_frac": 0.982
+  },
+  "5.0": {
+   "score": 52.16,
+   "delta_vs_pt": 0.0,
+   "delta_sd_worlds": 0.0,
+   "r0_done_frac": 1.0,
+   "keys_with_2plus_frac": 1.0
+  }
+ },
+ "_params": {
+  "worlds": 30,
+  "runs": 8,
+  "V21": 18.7,
+  "stop_h": 9.0,
+  "fill": true,
+  "cap": 67564
+ },
+ "order_task_boot": {
+  "n": 40,
+  "median": 9.1,
+  "p05": 0.73,
+  "p95": 14.58,
+  "neg": 1
+ }
+}

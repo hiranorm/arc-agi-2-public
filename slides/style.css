@@ -1,0 +1,146 @@
+:root {
+  --c-bg-1: #0b1022;
+  --c-bg-2: #16204a;
+  --c-accent: #5eead4;
+  --c-accent-2: #fbbf24;
+  --c-good: #34d399;
+  --c-bad: #f87171;
+  --c-mute: #94a3b8;
+}
+
+.slidev-layout, .slidev-layout.cover, .slidev-layout.end, .slidev-layout.section {
+  background:
+    radial-gradient(1200px 600px at 100% 0%, rgba(94, 234, 212, 0.10), transparent 60%),
+    radial-gradient(900px 500px at 0% 100%, rgba(129, 140, 248, 0.14), transparent 60%),
+    linear-gradient(160deg, var(--c-bg-1), var(--c-bg-2));
+  color: #e2e8f0 !important;
+  font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+}
+
+.slidev-layout h1 {
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  /* 文字のグラデーション（background-clip: text）は macOS の Preview（PDFKit）で白い箱になるので使わない（2026-12-10） */
+  color: #ecfdf5;
+  margin-bottom: 0.6rem;
+}
+
+.slidev-layout h1 + p { color: var(--c-mute); opacity: 1; }
+
+.slidev-layout strong { color: var(--c-accent); }
+
+/* tables */
+.slidev-layout table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(15, 23, 42, 0.55);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  font-size: 0.92em;
+}
+.slidev-layout th {
+  background: rgba(94, 234, 212, 0.14);
+  color: var(--c-accent);
+  font-weight: 700;
+  text-align: left;
+}
+.slidev-layout th, .slidev-layout td {
+  padding: 0.5rem 0.9rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+}
+.slidev-layout tr:last-child td { border-bottom: none; }
+
+/* cards */
+.card {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 14px;
+  padding: 0.9rem 1.1rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+.card .ttl { font-weight: 700; font-size: 1.05em; display: flex; align-items: center; gap: 0.5rem; }
+.card .sub { color: var(--c-mute); font-size: 0.85em; margin-top: 0.25rem; line-height: 1.5; }
+/* card accents */
+.card.c-good { border-left: 4px solid var(--c-good); }
+.card.c-bad { border-left: 4px solid var(--c-bad); }
+.card.c-mid { border-left: 4px solid var(--c-accent-2); }
+
+.chip {
+  display: inline-block;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(94, 234, 212, 0.12);
+  border: 1px solid rgba(94, 234, 212, 0.35);
+  color: var(--c-accent);
+  font-size: 0.9em;
+  margin: 0 0.3rem;
+}
+
+.big { font-size: 4.2rem; font-weight: 900; line-height: 1; color: var(--c-accent-2); }
+.mute { color: var(--c-mute); }
+.good { color: var(--c-good); }
+.bad { color: var(--c-bad); }
+
+.callout {
+  margin-top: 1rem;
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  background: linear-gradient(90deg, rgba(251, 191, 36, 0.16), rgba(251, 191, 36, 0.04));
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  color: #fde68a;
+  font-weight: 600;
+}
+
+/* bar chart */
+.bars { display: flex; align-items: flex-end; gap: 14px; height: 210px; padding: 0 0.5rem; }
+.bar { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+.bar .col {
+  width: 100%;
+  border-radius: 8px 8px 0 0;
+  background: linear-gradient(180deg, var(--c-accent), rgba(94, 234, 212, 0.25));
+}
+.bar.top .col { background: linear-gradient(180deg, var(--c-accent-2), rgba(251, 191, 36, 0.25)); }
+.bar .v { font-weight: 800; margin-bottom: 4px; }
+.bar .p { color: var(--c-mute); font-size: 0.8em; margin-top: 6px; }
+
+/* timeline */
+.tl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 1.2rem; }
+.tl .step { position: relative; }
+.tl .date { color: var(--c-accent); font-weight: 700; font-size: 0.9em; }
+.tl .score { font-size: 1.6rem; font-weight: 800; margin-top: 0.3rem; }
+
+.slidev-layout.cover h1 { font-size: 3.4rem !important; line-height: 1.15 !important; }
+.slidev-layout.cover, .slidev-layout.end, .slidev-layout.section {
+  background:
+    radial-gradient(1200px 600px at 100% 0%, rgba(94, 234, 212, 0.16), transparent 60%),
+    radial-gradient(900px 500px at 0% 100%, rgba(129, 140, 248, 0.22), transparent 60%),
+    linear-gradient(160deg, var(--c-bg-1), var(--c-bg-2)) !important;
+}
+.slidev-layout h1, .slidev-layout.cover h1 {
+  background: none !important;
+  -webkit-background-clip: border-box !important; background-clip: border-box !important;
+  -webkit-text-fill-color: #ecfdf5 !important; color: #ecfdf5 !important;
+}
+
+/* ---- ARC-AGI-2 additions ---- */
+.tl.tl5 { grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.tl.tl5 .score { font-size: 1.35rem; }
+.tl .note { color: var(--c-mute); font-size: 0.75em; margin-top: 0.2rem; line-height: 1.4; }
+.chart { margin-top: 0.6rem; }
+.chart svg text { font-family: "Hiragino Sans", "Noto Sans JP", sans-serif; }
+.compact table { font-size: 0.78em; }
+.compact th, .compact td { padding: 0.32rem 0.7rem; }
+.matrix { display: grid; grid-template-columns: 7.5rem 1fr 1fr; gap: 10px; align-items: stretch; }
+.matrix .hd { color: var(--c-accent); font-weight: 700; display: flex; align-items: center; justify-content: center; text-align: center; }
+.matrix .cell { min-height: 6.2rem; }
+.matrix .num { font-size: 1.7rem; font-weight: 900; line-height: 1.1; margin-top: 0.2rem; }
+.lessons .card { padding: 0.5rem 0.9rem; }
+.lessons .ttl { font-size: 0.98em; }
+.lessons .sub { font-size: 0.74em; margin-top: 0.1rem; }
+.big2 { font-size: 3.4rem; font-weight: 900; line-height: 1; }
+.tl.tl5 .ttl { font-size: 0.92em; }
+.tl.tl5 .score { font-size: 1.0rem; white-space: nowrap; }
+.tl.tl5 { gap: 10px; }
+.tl.tl5 .step { padding: 0.8rem 0.8rem; }

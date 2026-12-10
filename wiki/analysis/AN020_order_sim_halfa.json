@@ -1,0 +1,39 @@
+{
+ "pt": {
+  "score": 31.89,
+  "delta_vs_pt": 0.0,
+  "delta_se": 0.0,
+  "r0_done_frac": 0.791
+ },
+ "in_test": {
+  "score": 33.21,
+  "delta_vs_pt": 1.33,
+  "delta_se": 0.36,
+  "r0_done_frac": 0.798
+ },
+ "rank": {
+  "score": 33.38,
+  "delta_vs_pt": 1.5,
+  "delta_se": 0.23,
+  "r0_done_frac": 0.794
+ },
+ "out_train": {
+  "score": 31.46,
+  "delta_vs_pt": -0.43,
+  "delta_se": 0.23,
+  "r0_done_frac": 0.795
+ },
+ "size_known": {
+  "score": 29.04,
+  "delta_vs_pt": -2.85,
+  "delta_se": 0.47,
+  "r0_done_frac": 0.78
+ },
+ "_params": {
+  "worlds": 30,
+  "runs": 8,
+  "fill": true,
+  "stop_h": 9.0,
+  "half": "a"
+ }
+}

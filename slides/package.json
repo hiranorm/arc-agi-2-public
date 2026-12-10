@@ -1,0 +1,1 @@
+{"name":"arc-agi-2-retro-slides","private":true,"type":"module","scripts":{"dev":"slidev slides.md","build":"slidev build slides.md","export":"slidev export slides.md"},"dependencies":{"@iconify-json/carbon":"^1.2.30","@slidev/cli":"latest","@slidev/theme-default":"latest","@slidev/theme-seriph":"^0.25.0","playwright-chromium":"latest"}}
